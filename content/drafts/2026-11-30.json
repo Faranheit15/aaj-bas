@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "editionVersion": 1,
+  "status": "draft",
+  "publishedAt": "2026-11-30T08:47:59.385Z",
+  "updatedAt": "2026-11-30T08:47:59.385Z",
+  "estimatedMinutes": 4,
+  "coreStoryIds": [
+    "s-cluster-17cb24509e34fa5b",
+    "s-cluster-04d9410b8ca412bb",
+    "s-cluster-649070be0c503347",
+    "s-cluster-441ed20692ae8a6a",
+    "s-cluster-fbc61508a363e6ae",
+    "s-cluster-7cbdeba487d3cc4e",
+    "s-cluster-3e83961b7691735b",
+    "s-cluster-afaedb2d9e552646"
+  ],
+  "interestPools": {
+    "science-health-climate": [
+      "s-cluster-d37f9b2aa085b5fa",
+      "s-cluster-1d12917fe7f95c05",
+      "s-cluster-1573e53a54dd5b8d"
+    ],
+    "business-economy": [
+      "s-cluster-ffc897294c118459",
+      "s-cluster-8feafbea5594bd1d",
+      "s-cluster-b7208033d20e6c9a"
+    ],
+    "policy-geopolitics": [
+      "s-cluster-85337f1f13134598",
+      "s-cluster-7b86aa8a53f93f97",
+      "s-cluster-94cf9c5fda1a5946"
+    ],
+    "technology-ai": [
+      "s-cluster-03618dc37a577c8a",
+      "s-cluster-0f37ae2ac216caf6",
+      "s-cluster-1533f59c9fe7edca"
+    ]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-17cb24509e34fa5b",
+      "slug": "india-s-cluster-17cb24509e34fa5b",
+      "topic": "india",
+      "reportingType": "reporting",
+      "headline": "Netflix to debut first Pakistani original series amid a silent ban in India",
+      "deck": "Netflix’s first Urdu-language series faces an uncertain India release amid political pressure, boycott calls and a wider debate over the place of Pakistani artists and culture.",
+      "whatChanged": [
+        "Netflix’s first Urdu-language series faces an uncertain India release amid political pressure, boycott calls and a wider debate over the place of Pakistani artists and culture."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["global-voices-india"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-30T07:46:06.000Z",
+      "updatedAt": "2026-11-30T07:46:06.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-04d9410b8ca412bb",
+      "slug": "india-s-cluster-04d9410b8ca412bb",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Notice: Apply for the Heat Network Efficiency Scheme (HNES) Round 14",
+      "deck": "The Heat Network Efficiency Scheme supports performance improvements to existing district heating or communal heating projects.",
+      "whatChanged": [
+        "The Heat Network Efficiency Scheme supports performance improvements to existing district heating or communal heating projects."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-30T00:01:04.000Z",
+      "updatedAt": "2026-11-30T00:01:04.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-649070be0c503347",
+      "slug": "india-s-cluster-649070be0c503347",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "£10 million to turn thousands of tonnes of surplus food into extra family meals",
+      "deck": "Millions of extra meals for families as tens of thousands of tonnes of good surplus food will reach families and communities rather than going to waste, backed by a £10 million partnership between government and the National Lottery Comm...",
+      "whatChanged": [
+        "Millions of extra meals for families as tens of thousands of tonnes of good surplus food will reach families and communities rather than going to waste, backed by a £10 million partnership between government and the National Lottery Community fund"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-30T00:01:05.000Z",
+      "updatedAt": "2026-11-30T00:01:05.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-441ed20692ae8a6a",
+      "slug": "policy-geopolitics-s-cluster-441ed20692ae8a6a",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Transparency data: DSIT: workforce management information, October 2026",
+      "deck": "Reports on departmental staff numbers and costs.",
+      "whatChanged": ["Reports on departmental staff numbers and costs."],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo", "uk-dhsc", "uk-dsit"],
+      "sourceCount": 3,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-11-25T13:58:14.000Z",
+      "updatedAt": "2026-11-26T16:00:01.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fbc61508a363e6ae",
+      "slug": "world-s-cluster-fbc61508a363e6ae",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Joint statement by the Commission and the High Representative ahead of the International Day for the Elimination of Violence against Women",
+      "deck": "European Commission Statement Brussels, 25 Nov 2026 Every woman and girl has the right to live free from fear, violence, abuse and harm. And yet worldwide, one in three women, including in the EU, has been a vict...",
+      "whatChanged": [
+        "European Commission Statement Brussels, 25 Nov 2026 Every woman and girl has the right to live free from fear, violence, abuse and harm. And yet worldwide, one in three women, including in the EU, has been a vict..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner", "fcdo"],
+      "sourceCount": 2,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-11-24T14:21:29.000Z",
+      "updatedAt": "2026-11-26T15:37:48.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-7cbdeba487d3cc4e",
+      "slug": "policy-geopolitics-s-cluster-7cbdeba487d3cc4e",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Joint statement on the Falkland Islands from the Foreign Secretary and Attorney General",
+      "deck": "Joint statement from the Foreign Secretary Ed Miliband and Attorney General Ellie Reeves on ITLOS's decision on provisional measures relating to the Falkland Islands.",
+      "whatChanged": [
+        "Joint statement from the Foreign Secretary Ed Miliband and Attorney General Ellie Reeves on ITLOS's decision on provisional measures relating to the Falkland Islands."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-28T12:02:32.000Z",
+      "updatedAt": "2026-11-28T12:02:32.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3e83961b7691735b",
+      "slug": "policy-geopolitics-s-cluster-3e83961b7691735b",
+      "topic": "policy-geopolitics",
+      "reportingType": "reporting",
+      "headline": "How two elections reshaped the India–Bangladesh border",
+      "deck": "Since Bangladesh’s 2024 political transition, India-Bangladesh border “push-ins” have intensified, with thousands deported to Bangladesh outside agreed verification and repatriation procedures and ignoring disputed nationality claims.",
+      "whatChanged": [
+        "Since Bangladesh’s 2024 political transition, India-Bangladesh border “push-ins” have intensified, with thousands deported to Bangladesh outside agreed verification and repatriation procedures and ignoring disputed nationality claims."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["global-voices-india"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-09-20T14:30:33.000Z",
+      "updatedAt": "2026-09-20T14:30:33.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-afaedb2d9e552646",
+      "slug": "science-health-climate-s-cluster-afaedb2d9e552646",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Speech by Commissioner Hoekstra in the European Parliament's Plenary debate on the Outcome of the Antalya UN climate summit (COP 31)",
+      "deck": "European Commission Speech Strasbourg, 26 Nov 2026 Ladies and gentlemen, Good morning to all of you. In conversations and in negotiations you sometimes arrive at a moment where you simply have to say no. No, bec...",
+      "whatChanged": [
+        "European Commission Speech Strasbourg, 26 Nov 2026 Ladies and gentlemen, Good morning to all of you. In conversations and in negotiations you sometimes arrive at a moment where you simply have to say no. No, bec..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-26T10:23:20.000Z",
+      "updatedAt": "2026-11-26T10:23:20.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-d37f9b2aa085b5fa",
+      "slug": "science-health-climate-s-cluster-d37f9b2aa085b5fa",
+      "topic": "science-health-climate",
+      "reportingType": "reporting",
+      "headline": "Protecting Pangolins in India: When an armor is not enough",
+      "deck": "After 80 million years of evolution, and one group of species still fights for survival. This time, though, the threat is humans.",
+      "whatChanged": [
+        "After 80 million years of evolution, and one group of species still fights for survival. This time, though, the threat is humans."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["global-voices-india"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-07-25T00:00:00.000Z",
+      "updatedAt": "2026-07-25T00:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1d12917fe7f95c05",
+      "slug": "science-health-climate-s-cluster-1d12917fe7f95c05",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Policy paper: Water Environment Improvement Fund projects for 2026 to 2027",
+      "deck": "Projects funded by the Water Environment Improvement Fund (WEIF) for 2026 to 2027.",
+      "whatChanged": [
+        "Projects funded by the Water Environment Improvement Fund (WEIF) for 2026 to 2027."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-28T00:01:00.000Z",
+      "updatedAt": "2026-11-28T00:01:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1573e53a54dd5b8d",
+      "slug": "science-health-climate-s-cluster-1573e53a54dd5b8d",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: Determinations of the UK ETS carbon price",
+      "deck": "Determinations made by the UK ETS Authority under article 46 of the Greenhouse Gas Emission Trading Scheme Order 2020.",
+      "whatChanged": [
+        "Determinations made by the UK ETS Authority under article 46 of the Greenhouse Gas Emission Trading Scheme Order 2020."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-27T17:15:00.000Z",
+      "updatedAt": "2026-11-27T17:15:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-ffc897294c118459",
+      "slug": "business-economy-s-cluster-ffc897294c118459",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Pharmacy shake-up to save patients repeat trips for medicines",
+      "deck": "Everyday fix for patients as pharmacists able to supply alternative strength or form of medicine if stocks are short",
+      "whatChanged": [
+        "Everyday fix for patients as pharmacists able to supply alternative strength or form of medicine if stocks are short"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dhsc"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-28T06:00:02.000Z",
+      "updatedAt": "2026-11-28T06:00:02.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-8feafbea5594bd1d",
+      "slug": "business-economy-s-cluster-8feafbea5594bd1d",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "England 2014 to 2020 European Structural and Investment Funds",
+      "deck": "Information about the European Structural and Investment Funds programme for 2014 to 2020 in England.",
+      "whatChanged": [
+        "Information about the European Structural and Investment Funds programme for 2014 to 2020 in England."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-27T17:06:57.000Z",
+      "updatedAt": "2026-11-27T17:06:57.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-b7208033d20e6c9a",
+      "slug": "business-economy-s-cluster-b7208033d20e6c9a",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Huge trade boost for Northern Ireland as UK-EU trade deal tears down 90% of checks on goods from Great Britain",
+      "deck": "Baroness Hayman visits Creative Gardens and Lidl in Northern Ireland to see how fewer checks and less paperwork will help businesses of all sizes",
+      "whatChanged": [
+        "Baroness Hayman visits Creative Gardens and Lidl in Northern Ireland to see how fewer checks and less paperwork will help businesses of all sizes"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-27T15:49:42.000Z",
+      "updatedAt": "2026-11-27T15:49:42.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-85337f1f13134598",
+      "slug": "policy-geopolitics-s-cluster-85337f1f13134598",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Mauritius travel advice",
+      "deck": "FCDO travel advice for Mauritius. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Mauritius. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-26T16:39:27.000Z",
+      "updatedAt": "2026-11-27T16:40:32.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-7b86aa8a53f93f97",
+      "slug": "policy-geopolitics-s-cluster-7b86aa8a53f93f97",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Minister of State for International Development speech at the RSA-UK Bilateral Forum Reception",
+      "deck": "Minister Kirsty McNeill's speech at the RSA-UK Bilateral Forum Reception on Thursday 26 November 2026.",
+      "whatChanged": [
+        "Minister Kirsty McNeill's speech at the RSA-UK Bilateral Forum Reception on Thursday 26 November 2026."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-27T15:34:31.000Z",
+      "updatedAt": "2026-11-27T15:34:31.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-94cf9c5fda1a5946",
+      "slug": "policy-geopolitics-s-cluster-94cf9c5fda1a5946",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Transparency data: FCDO government procurement card spend over £500, March 2025",
+      "deck": "Data on Foreign, Commonwealth & Development Office spend over £500 with a government procurement card, covering March 2025.",
+      "whatChanged": [
+        "Data on Foreign, Commonwealth & Development Office spend over £500 with a government procurement card, covering March 2025."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-27T12:11:55.000Z",
+      "updatedAt": "2026-11-27T12:12:17.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-03618dc37a577c8a",
+      "slug": "technology-ai-s-cluster-03618dc37a577c8a",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Cyber Essentials management information",
+      "deck": "Figures showing the number of Cyber Essentials certificates awarded, by quarter.",
+      "whatChanged": [
+        "Figures showing the number of Cyber Essentials certificates awarded, by quarter."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dsit"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-25T10:00:03.000Z",
+      "updatedAt": "2026-11-25T10:00:03.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-0f37ae2ac216caf6",
+      "slug": "technology-ai-s-cluster-0f37ae2ac216caf6",
+      "topic": "technology-ai",
+      "reportingType": "reporting",
+      "headline": "Why gender diversity matters in technology",
+      "deck": "In the face of widespread oppression and commodification of the global south, our hope rests on the strength of our diversity as we move together imperfectly towards our collective liberations.",
+      "whatChanged": [
+        "In the face of widespread oppression and commodification of the global south, our hope rests on the strength of our diversity as we move together imperfectly towards our collective liberations."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["global-voices-india"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-06-30T17:33:41.000Z",
+      "updatedAt": "2026-06-30T17:33:41.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1533f59c9fe7edca",
+      "slug": "technology-ai-s-cluster-1533f59c9fe7edca",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
+      "deck": "European Commission Press release Strasbourg, 25 Nov 2026 The European Commission today proposed the Quantum Act, a new framework to help turn Europe's quantum research into products and services, strengthen supply chains and prepare Eur...",
+      "whatChanged": [
+        "European Commission Press release Strasbourg, 25 Nov 2026 The European Commission today proposed the Quantum Act, a new framework to help turn Europe's quantum research into products and services, strengthen supply chains and prepare Europe's digital systems for post-quantum cryptography. The proposal also lays the groundwork for the Sovereign Tech Equity Fund (STEF)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-24T23:00:00.000Z",
+      "updatedAt": "2026-11-24T23:00:00.000Z",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "global-voices-india",
+      "publisher": "Global Voices",
+      "attribution": "Global Voices; adapted from the linked original under CC BY 3.0.",
+      "authors": [
+        "Rai M Azlan",
+        "Zulker Naeen",
+        "Madhumay Mallik",
+        "Association for Progressive Communications"
+      ],
+      "termsUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
+      "url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
+      "sourceType": "publisher",
+      "publishedAt": "2026-06-01T08:00:15.000Z"
+    },
+    {
+      "id": "uk-desnz",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Notice: Apply for the Heat Network Efficiency Scheme (HNES) Round 14",
+      "url": "https://www.gov.uk/government/publications/heat-network-efficiency-scheme-hnes",
+      "sourceType": "official",
+      "publishedAt": "2026-11-26T09:30:22.000Z"
+    },
+    {
+      "id": "uk-defra",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "£10 million to turn thousands of tonnes of surplus food into extra family meals",
+      "url": "https://www.gov.uk/government/news/10-million-to-turn-thousands-of-tonnes-of-surplus-food-into-extra-family-meals",
+      "sourceType": "official",
+      "publishedAt": "2026-11-27T09:51:56.000Z"
+    },
+    {
+      "id": "fcdo",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Thailand: legal and prison systems",
+      "url": "https://www.gov.uk/government/publications/thailand-prisoner-pack",
+      "sourceType": "official",
+      "publishedAt": "2026-11-26T13:13:19.000Z"
+    },
+    {
+      "id": "uk-dhsc",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Pharmacy shake-up to save patients repeat trips for medicines",
+      "url": "https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines",
+      "sourceType": "official",
+      "publishedAt": "2026-11-24T11:19:35.000Z"
+    },
+    {
+      "id": "uk-dsit",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Accredited official statistics: Economic Estimates: Digital Sector Regional Gross Value Added (2010 to 2024)",
+      "url": "https://www.gov.uk/government/statistics/economic-estimates-digital-sector-regional-gross-value-added-2010-to-2024",
+      "sourceType": "official",
+      "publishedAt": "2026-10-23T14:56:15.000Z"
+    },
+    {
+      "id": "european-commission-press-corner",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commission prepares for temporary flexibility for plug-in hybrid electric vehicles",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604",
+      "sourceType": "official",
+      "publishedAt": "2026-11-20T23:00:00.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
