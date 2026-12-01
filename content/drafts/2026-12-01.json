@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "editionVersion": 1,
+  "status": "draft",
+  "publishedAt": "2026-12-01T16:21:24.606Z",
+  "updatedAt": "2026-12-01T16:21:24.606Z",
+  "estimatedMinutes": 4,
+  "coreStoryIds": [
+    "s-cluster-2753aac289f867be",
+    "s-cluster-2d11870daab0e532",
+    "s-cluster-32209b6b6e39ad71",
+    "s-cluster-4bd6d98db7a2da91",
+    "s-cluster-5130c23eb9c7f67d",
+    "s-cluster-b1133b29c6e4fc40",
+    "s-cluster-2f219d08b3c198dd",
+    "s-cluster-31092b91471c0783"
+  ],
+  "interestPools": {
+    "policy-geopolitics": [
+      "s-cluster-e2e0829dbfeae633",
+      "s-cluster-fa6ef49c90857f8c",
+      "s-cluster-fa6ef99c9085880b"
+    ],
+    "science-health-climate": [
+      "s-cluster-035ea927f28632b3",
+      "s-cluster-1190b4252813f640",
+      "s-cluster-41cf0e83c935be85"
+    ],
+    "business-economy": [
+      "s-cluster-750726b63e22c197",
+      "s-cluster-a6d5c92d9944b644",
+      "s-cluster-a6d9362d9947a552"
+    ],
+    "technology-ai": [
+      "s-cluster-78409709ed8dd16f",
+      "s-cluster-fa686b9c90802b13",
+      "s-cluster-afaeda2d9e552493"
+    ]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-2753aac289f867be",
+      "slug": "india-s-cluster-2753aac289f867be",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Official Statistics: Adult social care provider statistics, England: quarterly update to November 2026",
+      "deck": "Official statistics on the number of people receiving adult social care services, and information on adult social care settings. This release will not contain statistics relating to the 2026 to 2027 flu vaccination campaign in adult soci...",
+      "whatChanged": [
+        "Official statistics on the number of people receiving adult social care services, and information on adult social care settings. This release will not contain statistics relating to the 2026 to 2027 flu vaccination campaign in adult social care settings - these will be published after the campaign ends."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dhsc"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T10:05:00.000Z",
+      "updatedAt": "2026-12-01T10:05:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2d11870daab0e532",
+      "slug": "india-s-cluster-2d11870daab0e532",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Transparency data: Packaging waste data reported by reprocessors and exporters",
+      "deck": "Aggregated packaging waste data from reports by accredited reprocessors and exporters under extended producer responsibility (EPR) for packaging.",
+      "whatChanged": [
+        "Aggregated packaging waste data from reports by accredited reprocessors and exporters under extended producer responsibility (EPR) for packaging."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T14:41:49.000Z",
+      "updatedAt": "2026-12-01T14:41:49.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-32209b6b6e39ad71",
+      "slug": "india-s-cluster-32209b6b6e39ad71",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Transparency data: Bovine TB: compensation value tables",
+      "deck": "Compensation value tables for cattle culled to control spread of bovine TB, brucellosis or enzootic bovine leukosis.",
+      "whatChanged": [
+        "Compensation value tables for cattle culled to control spread of bovine TB, brucellosis or enzootic bovine leukosis."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T15:10:24.000Z",
+      "updatedAt": "2026-12-01T15:10:24.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-4bd6d98db7a2da91",
+      "slug": "policy-geopolitics-s-cluster-4bd6d98db7a2da91",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Official Statistics: DESNZ Public Attitudes Tracker: Winter 2026",
+      "deck": "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero.",
+      "whatChanged": [
+        "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T13:54:43.000Z",
+      "updatedAt": "2026-12-01T15:09:24.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-5130c23eb9c7f67d",
+      "slug": "policy-geopolitics-s-cluster-5130c23eb9c7f67d",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Official Statistics: DESNZ Public Attitudes Tracker: Spring 2027",
+      "deck": "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero.",
+      "whatChanged": [
+        "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T13:55:14.000Z",
+      "updatedAt": "2026-12-01T13:56:20.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-b1133b29c6e4fc40",
+      "slug": "policy-geopolitics-s-cluster-b1133b29c6e4fc40",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Statement: FCDO summons Russian Chargé d’Affaires",
+      "deck": "The Foreign, Commonwealth & Development Office summoned the Russian Chargé d’Affaires on Tuesday 1st December following attacks on Kyiv.",
+      "whatChanged": [
+        "The Foreign, Commonwealth & Development Office summoned the Russian Chargé d’Affaires on Tuesday 1st December following attacks on Kyiv."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T16:08:39.000Z",
+      "updatedAt": "2026-12-01T16:08:39.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2f219d08b3c198dd",
+      "slug": "business-economy-s-cluster-2f219d08b3c198dd",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Commissioner Roswall's speech during a Press Point at Umicore",
+      "deck": "European Commission Speech Antwerp, 01 Dec 2026 Ladies and gentlemen, Goedendag. I would like to thank Geert and the Umicore team for the warm welcome you have given us today. I am thrilled to be here at Umic...",
+      "whatChanged": [
+        "European Commission Speech Antwerp, 01 Dec 2026 Ladies and gentlemen, Goedendag. I would like to thank Geert and the Umicore team for the warm welcome you have given us today. I am thrilled to be here at Umic..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-29T23:00:00.000Z",
+      "updatedAt": "2026-12-01T16:04:06.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-31092b91471c0783",
+      "slug": "science-health-climate-s-cluster-31092b91471c0783",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "8. Harm reduction",
+      "deck": "How to deliver interventions to reduce health and social harms associated with a person's alcohol use. This includes assessing, planning and monitoring gradual alcohol reduction, and providing alcohol harm reduction advice across healthc...",
+      "whatChanged": [
+        "How to deliver interventions to reduce health and social harms associated with a person's alcohol use. This includes assessing, planning and monitoring gradual alcohol reduction, and providing alcohol harm reduction advice across healthcare settings."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dhsc"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T10:28:04.000Z",
+      "updatedAt": "2026-12-01T10:28:04.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-e2e0829dbfeae633",
+      "slug": "policy-geopolitics-s-cluster-e2e0829dbfeae633",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Readout of the meeting between Commissioner Šefčovič and Foreign Minister Quirno",
+      "deck": "European Commission Statement Buenos Aires, 01 Dec 2026 EU-Argentina: Commissioner Šefčovič and Foreign Minister Quirno reaffirm strong economic partnership and cooperation on sustainable trade - readout On the marg...",
+      "whatChanged": [
+        "European Commission Statement Buenos Aires, 01 Dec 2026 EU-Argentina: Commissioner Šefčovič and Foreign Minister Quirno reaffirm strong economic partnership and cooperation on sustainable trade - readout On the marg..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T12:08:24.000Z",
+      "updatedAt": "2026-12-01T12:08:24.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fa6ef49c90857f8c",
+      "slug": "policy-geopolitics-s-cluster-fa6ef49c90857f8c",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Commission concludes that Cyprus is ready to fully integrate into the Schengen Area",
+      "deck": "European Commission Press release Brussels, 01 Dec 2026 Today, the European Commission has concluded that Cyprus has taken all the measures needed to fulfil the conditions for full Schengen membership. With today's adoption, the Commissi...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 01 Dec 2026 Today, the European Commission has concluded that Cyprus has taken all the measures needed to fulfil the conditions for full Schengen membership. With today's adoption, the Commission is completing an important step necessary towards welcoming Cyprus to the Schengen area. It will now be for the Council to decide on the full application of the Schengen acquis in Cyprus and the lifting of internal border controls."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T10:58:05.000Z",
+      "updatedAt": "2026-12-01T10:58:05.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fa6ef99c9085880b",
+      "slug": "policy-geopolitics-s-cluster-fa6ef99c9085880b",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Commission welcomes political agreement on the strengthening of the Carbon Border Adjustment Mechanism",
+      "deck": "European Commission Press release Brussels, 01 Dec 2026 The European Commission welcomes the political agreement reached last night between the European Parliament and the Council on the revision of the EU's carbon border adjustment mech...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 01 Dec 2026 The European Commission welcomes the political agreement reached last night between the European Parliament and the Council on the revision of the EU's carbon border adjustment mechanism (CBAM)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T07:58:26.000Z",
+      "updatedAt": "2026-12-01T07:58:26.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-035ea927f28632b3",
+      "slug": "science-health-climate-s-cluster-035ea927f28632b3",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Corporate report: Advisory Committee on Releases to the Environment (ACRE) framework document: December 2026",
+      "deck": "This document sets out the broad framework within which the Advisory Committee on Releases to the Environment (ACRE) and Defra operate.",
+      "whatChanged": [
+        "This document sets out the broad framework within which the Advisory Committee on Releases to the Environment (ACRE) and Defra operate."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T14:51:47.000Z",
+      "updatedAt": "2026-12-01T14:51:47.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1190b4252813f640",
+      "slug": "science-health-climate-s-cluster-1190b4252813f640",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Check if you need a CITES permit to import or export endangered species",
+      "deck": "Check if your import, export or re-export needs a permit or certificate under the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES).",
+      "whatChanged": [
+        "Check if your import, export or re-export needs a permit or certificate under the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T10:16:35.000Z",
+      "updatedAt": "2026-12-01T10:17:08.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-41cf0e83c935be85",
+      "slug": "science-health-climate-s-cluster-41cf0e83c935be85",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Check if your item from an endangered species is a worked specimen",
+      "deck": "Check if your item is a ‘worked specimen’ and does not need an Article 10 certificate for commercial use of endangered species.",
+      "whatChanged": [
+        "Check if your item is a ‘worked specimen’ and does not need an Article 10 certificate for commercial use of endangered species."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T10:17:30.000Z",
+      "updatedAt": "2026-12-01T10:17:30.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-750726b63e22c197",
+      "slug": "business-economy-s-cluster-750726b63e22c197",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Trading or moving CITES-listed specimens through designated UK ports and airports",
+      "deck": "How to trade or move CITES-listed specimens through designated UK ports and airports.",
+      "whatChanged": [
+        "How to trade or move CITES-listed specimens through designated UK ports and airports."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T10:17:52.000Z",
+      "updatedAt": "2026-12-01T10:17:52.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a6d5c92d9944b644",
+      "slug": "business-economy-s-cluster-a6d5c92d9944b644",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Speech by Commissioner Albuquerque at the Kangaroo Group event on the Competitiveness of the Banking Sector and the Single Market in Banking",
+      "deck": "European Commission Speech Brussels, 01 Dec 2026 Good afternoon, many thanks to the Kangaroo group for organising this timely debate. It is a pleasure to be here. Happy to see so many familiar faces in the cro...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 01 Dec 2026 Good afternoon, many thanks to the Kangaroo group for organising this timely debate. It is a pleasure to be here. Happy to see so many familiar faces in the cro..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T15:25:10.000Z",
+      "updatedAt": "2026-12-01T15:25:10.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a6d9362d9947a552",
+      "slug": "business-economy-s-cluster-a6d9362d9947a552",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Speech by Commissioner Šefčovič at the EU Investment and Business Forum in Argentina",
+      "deck": "European Commission Speech Buenos Aires, 01 Dec 2026 Thank you Minister Quirno, and good morning, ladies and gentlemen. It is wonderful to be here in Buenos Aires, which for centuries has acted as a gateway to the...",
+      "whatChanged": [
+        "European Commission Speech Buenos Aires, 01 Dec 2026 Thank you Minister Quirno, and good morning, ladies and gentlemen. It is wonderful to be here in Buenos Aires, which for centuries has acted as a gateway to the..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T14:05:48.000Z",
+      "updatedAt": "2026-12-01T14:05:48.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-78409709ed8dd16f",
+      "slug": "technology-ai-s-cluster-78409709ed8dd16f",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Daily News 30 / 11 / 2026",
+      "deck": "European Commission Daily news Brussels, 30 Nov 2026 Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation Today, the European Commission sec...",
+      "whatChanged": [
+        "European Commission Daily news Brussels, 30 Nov 2026 Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation Today, the European Commission sec..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-30T10:59:20.000Z",
+      "updatedAt": "2026-12-01T10:43:15.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fa686b9c90802b13",
+      "slug": "technology-ai-s-cluster-fa686b9c90802b13",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation",
+      "deck": "European Commission Press release Brussels, 30 Nov 2026 Today, the European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action mechanisms and internal complaint...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 30 Nov 2026 Today, the European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action mechanisms and internal complaints handling systems, as required by the Digital Services Act (DSA)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-30T07:57:22.000Z",
+      "updatedAt": "2026-11-30T07:57:22.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-afaeda2d9e552493",
+      "slug": "technology-ai-s-cluster-afaeda2d9e552493",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Speech by Commissioner Lahbib at the European Parliament on Combating Gender-Based Violence in the Age of Digital Technology",
+      "deck": "European Commission Speech Strasbourg, 25 Nov 2026 Digital technologies are transforming every part of our lives. They are changing how we work, communicate and participate in public life. But while this digital...",
+      "whatChanged": [
+        "European Commission Speech Strasbourg, 25 Nov 2026 Digital technologies are transforming every part of our lives. They are changing how we work, communicate and participate in public life. But while this digital..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-25T16:18:22.000Z",
+      "updatedAt": "2026-11-25T16:18:22.000Z",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "uk-dhsc",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Clinical guidelines for alcohol treatment",
+      "url": "https://www.gov.uk/guidance/clinical-guidelines-for-alcohol-treatment",
+      "sourceType": "official",
+      "publishedAt": "2026-11-25T14:00:01.000Z"
+    },
+    {
+      "id": "uk-defra",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Developers: get environmental advice on your planning proposals",
+      "url": "https://www.gov.uk/guidance/developers-get-environmental-advice-on-your-planning-proposals",
+      "sourceType": "official",
+      "publishedAt": "2026-12-01T10:16:07.000Z"
+    },
+    {
+      "id": "uk-desnz",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Standards for official statistics published by DESNZ",
+      "url": "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz",
+      "sourceType": "official",
+      "publishedAt": "2026-11-27T17:15:00.000Z"
+    },
+    {
+      "id": "fcdo",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Statement: FCDO summons Russian Chargé d’Affaires",
+      "url": "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires",
+      "sourceType": "official",
+      "publishedAt": "2026-12-01T11:34:08.000Z"
+    },
+    {
+      "id": "european-commission-press-corner",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commissioner Roswall's speech at a Press Point during a visit of the Belpaire building",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2656",
+      "sourceType": "official",
+      "publishedAt": "2026-11-24T23:00:00.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
