@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "editionVersion": 1,
+  "status": "draft",
+  "publishedAt": "2026-12-02T21:48:39.000Z",
+  "updatedAt": "2026-12-02T21:48:39.000Z",
+  "estimatedMinutes": 4,
+  "coreStoryIds": [
+    "s-cluster-a6cec12d993e89fe",
+    "s-cluster-47c8a3d3fca111f5",
+    "s-cluster-ecfce34d15342f94",
+    "s-cluster-2c517a9ba5d9018a",
+    "s-cluster-9464f1c98953f500",
+    "s-cluster-e2dd1c9dbfe8030a",
+    "s-cluster-b6e077d2a9bbf14d",
+    "s-cluster-da676f1370cb6ee9"
+  ],
+  "interestPools": {
+    "policy-geopolitics": [
+      "s-cluster-245e92b60b4eff11",
+      "s-cluster-576db9f6bc726e96",
+      "s-cluster-d5943fc4daa7a49e"
+    ],
+    "science-health-climate": [
+      "s-cluster-1d78bcd6222c9ca8",
+      "s-cluster-eefbe87587910d76",
+      "s-cluster-5781db9193e45e88"
+    ],
+    "technology-ai": [
+      "s-cluster-54fd275a17622849",
+      "s-cluster-03618dc37a577c8a",
+      "s-cluster-0f37ae2ac216caf6"
+    ],
+    "business-economy": [
+      "s-cluster-a6d5c52d9944af78",
+      "s-cluster-a6d5c92d9944b644",
+      "s-cluster-a6d9362d9947a552"
+    ]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-a6cec12d993e89fe",
+      "slug": "india-s-cluster-a6cec12d993e89fe",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Speech by Commissioner Várhelyi at the European Life Sciences Conference 2026",
+      "deck": "European Commission Speech Brussels, 02 Dec 2026 Ladies and gentlemen, It is a pleasure to be with you today and to contribute to this Life Sciences conference. Life sciences are about much more than scientifi...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 02 Dec 2026 Ladies and gentlemen, It is a pleasure to be with you today and to contribute to this Life Sciences conference. Life sciences are about much more than scientifi..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T17:44:48.000Z",
+      "updatedAt": "2026-12-02T17:44:48.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-47c8a3d3fca111f5",
+      "slug": "india-s-cluster-47c8a3d3fca111f5",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "2026 Indo-Pacific Conference: Minister Winterton keynote speech",
+      "deck": "UK Minister for the Indo-Pacific Rosie Winterton delivered a keynote speech at the 2026 Indo-Pacific Conference.",
+      "whatChanged": [
+        "UK Minister for the Indo-Pacific Rosie Winterton delivered a keynote speech at the 2026 Indo-Pacific Conference."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T16:49:12.000Z",
+      "updatedAt": "2026-12-02T16:49:12.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-ecfce34d15342f94",
+      "slug": "india-s-cluster-ecfce34d15342f94",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Official Statistics: Non-domestic National Energy Efficiency Data Framework (ND-NEED), 2026",
+      "deck": "Statistics on the metered energy consumption of non-domestic buildings in England and Wales, for the years 2012 to 2024.",
+      "whatChanged": [
+        "Statistics on the metered energy consumption of non-domestic buildings in England and Wales, for the years 2012 to 2024."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T16:42:03.000Z",
+      "updatedAt": "2026-12-02T16:42:03.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2c517a9ba5d9018a",
+      "slug": "policy-geopolitics-s-cluster-2c517a9ba5d9018a",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Bolivia travel advice",
+      "deck": "FCDO travel advice for Bolivia. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Bolivia. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T12:12:16.000Z",
+      "updatedAt": "2026-12-02T16:41:01.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9464f1c98953f500",
+      "slug": "science-health-climate-s-cluster-9464f1c98953f500",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: Pandemic preparedness, prevention and response: health and care research and development framework",
+      "deck": "UK government’s approach to research funding for new, emerging and escalating infectious disease threats.",
+      "whatChanged": [
+        "UK government’s approach to research funding for new, emerging and escalating infectious disease threats."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dhsc"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T17:18:55.000Z",
+      "updatedAt": "2026-12-02T17:18:55.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-e2dd1c9dbfe8030a",
+      "slug": "technology-ai-s-cluster-e2dd1c9dbfe8030a",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Statement by President von der Leyen at the European Tech Creators Summit",
+      "deck": "European Commission Statement Paris, 02 Dec 2026 Thank you, dear President, dear Emmanuel, dear Prime Minister, dear Rob, for hosting this summit. We are entering a new phase in the development of AI. One in w...",
+      "whatChanged": [
+        "European Commission Statement Paris, 02 Dec 2026 Thank you, dear President, dear Emmanuel, dear Prime Minister, dear Rob, for hosting this summit. We are entering a new phase in the development of AI. One in w..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T17:38:44.000Z",
+      "updatedAt": "2026-12-02T17:38:44.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-b6e077d2a9bbf14d",
+      "slug": "business-economy-s-cluster-b6e077d2a9bbf14d",
+      "topic": "business-economy",
+      "reportingType": "reporting",
+      "headline": "Nevada relies on neighboring states for its transport fuels",
+      "deck": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are pr...",
+      "whatChanged": [
+        "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["eia-today-in-energy"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T14:00:00.000Z",
+      "updatedAt": "2026-12-02T14:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-da676f1370cb6ee9",
+      "slug": "policy-geopolitics-s-cluster-da676f1370cb6ee9",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Guidance: Extended producer responsibility for packaging: register of civil sanctions",
+      "deck": "Find an organisation where a civil sanction has been imposed or accepted under the Producer Responsibility Obligations (Packaging and Packaging Waste) Regulations 2024.",
+      "whatChanged": [
+        "Find an organisation where a civil sanction has been imposed or accepted under the Producer Responsibility Obligations (Packaging and Packaging Waste) Regulations 2024."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T12:05:21.000Z",
+      "updatedAt": "2026-12-02T12:05:21.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-245e92b60b4eff11",
+      "slug": "policy-geopolitics-s-cluster-245e92b60b4eff11",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Federated States of Micronesia travel advice",
+      "deck": "FCDO travel advice for the Federated States of Micronesia. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for the Federated States of Micronesia. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T16:19:54.000Z",
+      "updatedAt": "2026-12-02T16:19:54.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-576db9f6bc726e96",
+      "slug": "policy-geopolitics-s-cluster-576db9f6bc726e96",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "The latest escalation is compounding an already dire humanitarian crisis in Yemen: UK statement at the UN Security Council",
+      "deck": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Yemen.",
+      "whatChanged": [
+        "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Yemen."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T15:51:23.000Z",
+      "updatedAt": "2026-12-02T15:51:23.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-d5943fc4daa7a49e",
+      "slug": "policy-geopolitics-s-cluster-d5943fc4daa7a49e",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Guidance: Plant imports: authorised border control posts in the UK",
+      "deck": "A list of places where you can bring consignments of plants, seeds and produce into the UK, including ports and airports.",
+      "whatChanged": [
+        "A list of places where you can bring consignments of plants, seeds and produce into the UK, including ports and airports."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T11:47:44.000Z",
+      "updatedAt": "2026-12-02T11:47:44.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1d78bcd6222c9ca8",
+      "slug": "science-health-climate-s-cluster-1d78bcd6222c9ca8",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Medical repatriation companies in the UK",
+      "deck": "List of medical repatriation companies for British nationals who are seriously ill or injured abroad and need medical evacuation to the UK.",
+      "whatChanged": [
+        "List of medical repatriation companies for British nationals who are seriously ill or injured abroad and need medical evacuation to the UK."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T16:01:42.000Z",
+      "updatedAt": "2026-12-02T16:01:42.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-eefbe87587910d76",
+      "slug": "science-health-climate-s-cluster-eefbe87587910d76",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: Digital inclusion for connection: digital inclusion for disabled adults",
+      "deck": "Findings from a pilot on digital inclusion for disabled adults, focusing on confidence, skills and social connection.",
+      "whatChanged": [
+        "Findings from a pilot on digital inclusion for disabled adults, focusing on confidence, skills and social connection."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dsit"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T12:25:59.000Z",
+      "updatedAt": "2026-12-02T12:25:59.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-5781db9193e45e88",
+      "slug": "science-health-climate-s-cluster-5781db9193e45e88",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Factsheet: European Research Area Act",
+      "deck": "European Commission Factsheet Brussels, 02 Dec 2026 Factsheet: European Research Area Act Factsheet: European Research Area Act",
+      "whatChanged": [
+        "European Commission Factsheet Brussels, 02 Dec 2026 Factsheet: European Research Area Act Factsheet: European Research Area Act"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T23:00:00.000Z",
+      "updatedAt": "2026-12-02T11:50:21.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-54fd275a17622849",
+      "slug": "technology-ai-s-cluster-54fd275a17622849",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Daily News 30 / 11 / 2026",
+      "deck": "European Commission Daily news Brussels, 30 Nov 2026 Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation Today, the European Commission sec...",
+      "whatChanged": [
+        "European Commission Daily news Brussels, 30 Nov 2026 Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation Today, the European Commission sec..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-30T10:59:20.000Z",
+      "updatedAt": "2026-12-02T09:53:42.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-03618dc37a577c8a",
+      "slug": "technology-ai-s-cluster-03618dc37a577c8a",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Cyber Essentials management information",
+      "deck": "Figures showing the number of Cyber Essentials certificates awarded, by quarter.",
+      "whatChanged": [
+        "Figures showing the number of Cyber Essentials certificates awarded, by quarter."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dsit"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-25T10:00:03.000Z",
+      "updatedAt": "2026-11-25T10:00:03.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-0f37ae2ac216caf6",
+      "slug": "technology-ai-s-cluster-0f37ae2ac216caf6",
+      "topic": "technology-ai",
+      "reportingType": "reporting",
+      "headline": "Why gender diversity matters in technology",
+      "deck": "In the face of widespread oppression and commodification of the global south, our hope rests on the strength of our diversity as we move together imperfectly towards our collective liberations.",
+      "whatChanged": [
+        "In the face of widespread oppression and commodification of the global south, our hope rests on the strength of our diversity as we move together imperfectly towards our collective liberations."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["global-voices-india"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-06-30T17:33:41.000Z",
+      "updatedAt": "2026-06-30T17:33:41.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a6d5c52d9944af78",
+      "slug": "business-economy-s-cluster-a6d5c52d9944af78",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Commissioner Roswall's speech at a Press Point during a visit of the Belpaire building",
+      "deck": "European Commission Speech Brussels, 01 Dec 2026 Ladies and gentlemen, As you know we are putting the finishing touches on the new Circular Economy Act. To me this building perfectly captures what we are tryin...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 01 Dec 2026 Ladies and gentlemen, As you know we are putting the finishing touches on the new Circular Economy Act. To me this building perfectly captures what we are tryin..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T16:04:06.000Z",
+      "updatedAt": "2026-12-01T16:04:06.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a6d5c92d9944b644",
+      "slug": "business-economy-s-cluster-a6d5c92d9944b644",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Speech by Commissioner Albuquerque at the Kangaroo Group event on the Competitiveness of the Banking Sector and the Single Market in Banking",
+      "deck": "European Commission Speech Brussels, 01 Dec 2026 Good afternoon, many thanks to the Kangaroo group for organising this timely debate. It is a pleasure to be here. Happy to see so many familiar faces in the cro...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 01 Dec 2026 Good afternoon, many thanks to the Kangaroo group for organising this timely debate. It is a pleasure to be here. Happy to see so many familiar faces in the cro..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T15:25:10.000Z",
+      "updatedAt": "2026-12-01T15:25:10.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a6d9362d9947a552",
+      "slug": "business-economy-s-cluster-a6d9362d9947a552",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Speech by Commissioner Šefčovič at the EU Investment and Business Forum in Argentina",
+      "deck": "European Commission Speech Buenos Aires, 01 Dec 2026 Thank you Minister Quirno, and good morning, ladies and gentlemen. It is wonderful to be here in Buenos Aires, which for centuries has acted as a gateway to the...",
+      "whatChanged": [
+        "European Commission Speech Buenos Aires, 01 Dec 2026 Thank you Minister Quirno, and good morning, ladies and gentlemen. It is wonderful to be here in Buenos Aires, which for centuries has acted as a gateway to the..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T14:05:48.000Z",
+      "updatedAt": "2026-12-01T14:05:48.000Z",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "european-commission-press-corner",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Speech by Commissioner Várhelyi at the European Life Sciences Conference 2026",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2672",
+      "sourceType": "official",
+      "publishedAt": "2026-11-30T08:27:09.000Z"
+    },
+    {
+      "id": "fcdo",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "2026 Indo-Pacific Conference: Minister Winterton keynote speech",
+      "url": "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech",
+      "sourceType": "official",
+      "publishedAt": "2026-12-02T12:12:16.000Z"
+    },
+    {
+      "id": "uk-desnz",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Official Statistics: Non-domestic National Energy Efficiency Data Framework (ND-NEED), 2026",
+      "url": "https://www.gov.uk/government/statistics/non-domestic-national-energy-efficiency-data-framework-nd-need-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-11-30T17:00:01.000Z"
+    },
+    {
+      "id": "uk-dhsc",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Pandemic preparedness, prevention and response: health and care research and development framework",
+      "url": "https://www.gov.uk/government/publications/pandemic-preparedness-prevention-and-response-health-and-care-research-and-development-framework",
+      "sourceType": "official",
+      "publishedAt": "2026-11-26T13:53:00.000Z"
+    },
+    {
+      "id": "eia-today-in-energy",
+      "publisher": "U.S. Energy Information Administration",
+      "attribution": "Source: U.S. Energy Information Administration.",
+      "termsUrl": "https://www.eia.gov/about/copyrights_reuse.php",
+      "title": "Nevada relies on neighboring states for its transport fuels",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+      "sourceType": "research",
+      "publishedAt": "2026-11-03T14:00:00.000Z"
+    },
+    {
+      "id": "uk-defra",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Agri-tech: crop scouting and monitoring",
+      "url": "https://www.gov.uk/guidance/agri-tech-crop-scouting-and-monitoring",
+      "sourceType": "official",
+      "publishedAt": "2026-12-01T14:51:47.000Z"
+    },
+    {
+      "id": "uk-dsit",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Research: Digital inclusion for connection: digital inclusion for disabled adults",
+      "url": "https://www.gov.uk/government/publications/digital-inclusion-for-connection-digital-inclusion-for-disabled-adults",
+      "sourceType": "official",
+      "publishedAt": "2026-10-27T11:42:10.000Z"
+    },
+    {
+      "id": "global-voices-india",
+      "publisher": "Global Voices",
+      "attribution": "Global Voices; adapted from the linked original under CC BY 3.0.",
+      "authors": ["Association for Progressive Communications"],
+      "termsUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
+      "url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
+      "sourceType": "publisher",
+      "publishedAt": "2026-06-01T08:00:15.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
