@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "editionVersion": 1,
+  "status": "draft",
+  "publishedAt": "2026-12-04T01:17:36.891Z",
+  "updatedAt": "2026-12-04T01:17:36.891Z",
+  "estimatedMinutes": 3,
+  "coreStoryIds": [
+    "s-cluster-046aaeef21c18cdd",
+    "s-cluster-549a2b93e7cad10c",
+    "s-cluster-f499c0331018e2d5",
+    "s-cluster-b5e6eed3acee82f6",
+    "s-cluster-3d28af997a0d96bc",
+    "s-cluster-113b7fd9ca6deb35",
+    "s-cluster-f591853791f5913f",
+    "s-cluster-a8d4d36498966811"
+  ],
+  "interestPools": {
+    "policy-geopolitics": [
+      "s-cluster-79c95a970a517569",
+      "s-cluster-9d5133169e7a3696",
+      "s-cluster-a6cbbb2d993c49f5"
+    ],
+    "science-health-climate": [
+      "s-cluster-878b3c9e7582f3f0",
+      "s-cluster-27bfda71cc06d83d",
+      "s-cluster-c6c24e14475ced43"
+    ],
+    "business-economy": [
+      "s-cluster-b6d969d2a9b5bad5",
+      "s-cluster-be2735e2278313df",
+      "s-cluster-0df85a654ba54d87"
+    ],
+    "technology-ai": [
+      "s-cluster-ca69bf66d80e72fd",
+      "s-cluster-f7f243a59cb28d67",
+      "s-cluster-fa61659c907a0233"
+    ],
+    "culture-entertainment": ["s-cluster-fa616c9c907a0e18"]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-046aaeef21c18cdd",
+      "slug": "india-s-cluster-046aaeef21c18cdd",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Accredited official statistics: Abortion statistics for England and Wales: 2024",
+      "deck": "Statistics and commentary on abortions carried out in 2024.",
+      "whatChanged": [
+        "Statistics and commentary on abortions carried out in 2024."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra", "uk-dhsc"],
+      "sourceCount": 2,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-03T09:30:04.000Z",
+      "updatedAt": "2026-12-03T09:48:47.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-549a2b93e7cad10c",
+      "slug": "india-s-cluster-549a2b93e7cad10c",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Arrested or in prison in Brazil",
+      "deck": "This guide provides information about being arrested in Brazil and what conditions are like in prison there.",
+      "whatChanged": [
+        "This guide provides information about being arrested in Brazil and what conditions are like in prison there."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T18:56:29.000Z",
+      "updatedAt": "2026-12-03T18:56:29.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-f499c0331018e2d5",
+      "slug": "business-economy-s-cluster-f499c0331018e2d5",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Joint statement following the first MERCOSUR-European Union Trade Council",
+      "deck": "European Commission Statement Montevideo, 03 Dec 2026 1. The first MERCOSUR–European Union Trade Council, established under the Interim Trade Agreement (ITA), met on 3 December 2026, in Montevideo, with the partici...",
+      "whatChanged": [
+        "European Commission Statement Montevideo, 03 Dec 2026 1. The first MERCOSUR–European Union Trade Council, established under the Interim Trade Agreement (ITA), met on 3 December 2026, in Montevideo, with the partici..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T19:43:16.000Z",
+      "updatedAt": "2026-12-03T19:49:39.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-b5e6eed3acee82f6",
+      "slug": "india-s-cluster-b5e6eed3acee82f6",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Transparency data: DESNZ: spending over £500, September 2024",
+      "deck": "Spending by electronic purchasing card solution (ePCS) over £500.",
+      "whatChanged": [
+        "Spending by electronic purchasing card solution (ePCS) over £500."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T15:58:30.000Z",
+      "updatedAt": "2026-12-03T16:07:43.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3d28af997a0d96bc",
+      "slug": "policy-geopolitics-s-cluster-3d28af997a0d96bc",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Attacks on civilian seafarers and shipping are unacceptable, and those responsible should be held to account: UK statement at the UN Security Council",
+      "deck": "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on Maritime security.",
+      "whatChanged": [
+        "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on Maritime security."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T17:17:49.000Z",
+      "updatedAt": "2026-12-03T17:17:49.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-113b7fd9ca6deb35",
+      "slug": "science-health-climate-s-cluster-113b7fd9ca6deb35",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: Quarterly reports on the pesticide residues monitoring programme: background and methodology",
+      "deck": "Supporting documents for the quarterly reports on the pesticide residues monitoring programme.",
+      "whatChanged": [
+        "Supporting documents for the quarterly reports on the pesticide residues monitoring programme."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T15:31:51.000Z",
+      "updatedAt": "2026-12-03T15:31:51.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-f591853791f5913f",
+      "slug": "technology-ai-s-cluster-f591853791f5913f",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Guidance: Report receipt of waste: choose a software provider",
+      "deck": "You can use software to automatically upload your waste records into the report receipt of waste service.",
+      "whatChanged": [
+        "You can use software to automatically upload your waste records into the report receipt of waste service."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T16:08:29.000Z",
+      "updatedAt": "2026-12-03T16:08:29.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a8d4d36498966811",
+      "slug": "science-health-climate-s-cluster-a8d4d36498966811",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Reconsultation on reforming the General Medical Council's legislative framework",
+      "deck": "Seeks views on specific provisions in the revised draft General Medical Council Order.",
+      "whatChanged": [
+        "Seeks views on specific provisions in the revised draft General Medical Council Order."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dhsc"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T15:00:22.000Z",
+      "updatedAt": "2026-12-03T15:00:22.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-79c95a970a517569",
+      "slug": "policy-geopolitics-s-cluster-79c95a970a517569",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Marshall Islands travel advice",
+      "deck": "FCDO travel advice for the Marshall Islands. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for the Marshall Islands. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T16:35:02.000Z",
+      "updatedAt": "2026-12-03T16:09:44.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9d5133169e7a3696",
+      "slug": "policy-geopolitics-s-cluster-9d5133169e7a3696",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Central African Republic travel advice",
+      "deck": "FCDO travel advice for the Central African Republic. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for the Central African Republic. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T12:05:31.000Z",
+      "updatedAt": "2026-12-03T12:05:31.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a6cbbb2d993c49f5",
+      "slug": "policy-geopolitics-s-cluster-a6cbbb2d993c49f5",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Keynote speech by Commissioner Albuquerque at the Digital Finance Summit 2026",
+      "deck": "European Commission Speech Brussels, 03 Dec 2026 Good morning, ladies and gentlemen. Many thanks to Fintech Belgium for the opportunity to take part in today's event. And I would like to congratulate the organ...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 03 Dec 2026 Good morning, ladies and gentlemen. Many thanks to Fintech Belgium for the opportunity to take part in today's event. And I would like to congratulate the organ..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T10:59:18.000Z",
+      "updatedAt": "2026-12-03T10:59:18.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-878b3c9e7582f3f0",
+      "slug": "science-health-climate-s-cluster-878b3c9e7582f3f0",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: Ambient gamma radiation dose rates across the UK",
+      "deck": "Data received from fixed and mobile monitors measuring the ambient (background) gamma radiation dose rate across the UK.",
+      "whatChanged": [
+        "Data received from fixed and mobile monitors measuring the ambient (background) gamma radiation dose rate across the UK."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T14:34:40.000Z",
+      "updatedAt": "2026-12-03T14:34:40.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-27bfda71cc06d83d",
+      "slug": "science-health-climate-s-cluster-27bfda71cc06d83d",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Promotional material: National Centre for Environmental Horticulture and Plant Health (NCEH)",
+      "deck": "The National Centre for Environmental Horticulture and Plant Health undertakes research to help mitigate existing and emerging threats to our green spaces.",
+      "whatChanged": [
+        "The National Centre for Environmental Horticulture and Plant Health undertakes research to help mitigate existing and emerging threats to our green spaces."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T12:03:45.000Z",
+      "updatedAt": "2026-12-03T12:03:45.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-c6c24e14475ced43",
+      "slug": "science-health-climate-s-cluster-c6c24e14475ced43",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: Event healthcare standard",
+      "deck": "Guidance to help event organisers and medical providers plan safe, proportionate healthcare based on an event’s size, nature and risks.",
+      "whatChanged": [
+        "Guidance to help event organisers and medical providers plan safe, proportionate healthcare based on an event’s size, nature and risks."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dhsc"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T09:30:02.000Z",
+      "updatedAt": "2026-12-03T09:30:02.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-b6d969d2a9b5bad5",
+      "slug": "business-economy-s-cluster-b6d969d2a9b5bad5",
+      "topic": "business-economy",
+      "reportingType": "reporting",
+      "headline": "Natural gas generation set summer record as renewables gained market share",
+      "deck": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the ele...",
+      "whatChanged": [
+        "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the elevated demand."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["eia-today-in-energy"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T14:00:00.000Z",
+      "updatedAt": "2026-12-03T14:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-be2735e2278313df",
+      "slug": "business-economy-s-cluster-be2735e2278313df",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "UK Statement for Trade Negotiations Committee – November 2026",
+      "deck": "Delivered by Kumar Iyer, Ambassador and Permanent Representative for the UK Mission to the WTO and UN in Geneva.",
+      "whatChanged": [
+        "Delivered by Kumar Iyer, Ambassador and Permanent Representative for the UK Mission to the WTO and UN in Geneva."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T13:58:17.000Z",
+      "updatedAt": "2026-12-03T13:58:17.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-0df85a654ba54d87",
+      "slug": "business-economy-s-cluster-0df85a654ba54d87",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Official Statistics: Statistical Digest of Rural England",
+      "deck": "The Statistical Digest of Rural England is a collection of statistics on a range of social and economic topics, and provides comparisons between rural and urban areas.",
+      "whatChanged": [
+        "The Statistical Digest of Rural England is a collection of statistics on a range of social and economic topics, and provides comparisons between rural and urban areas."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T12:55:01.000Z",
+      "updatedAt": "2026-12-03T12:59:55.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-ca69bf66d80e72fd",
+      "slug": "technology-ai-s-cluster-ca69bf66d80e72fd",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Daily News 01 / 12 / 2026",
+      "deck": "European Commission Daily news Brussels, 01 Dec 2026 Commission partially greenlights Spain's seventh and final payment request for €25.9 billion under NextGenerationEU Yesterday, the European Commission partially...",
+      "whatChanged": [
+        "European Commission Daily news Brussels, 01 Dec 2026 Commission partially greenlights Spain's seventh and final payment request for €25.9 billion under NextGenerationEU Yesterday, the European Commission partially..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-01T10:43:15.000Z",
+      "updatedAt": "2026-12-03T10:50:14.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-f7f243a59cb28d67",
+      "slug": "technology-ai-s-cluster-f7f243a59cb28d67",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Large Load Controllers: Tier 1 Cyber Assessment Framework and associated guidance",
+      "deck": "We're seeking views on a proposed Cyber Assessment Framework (CAF) profile for large electricity load controllers.",
+      "whatChanged": [
+        "We're seeking views on a proposed Cyber Assessment Framework (CAF) profile for large electricity load controllers."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T09:00:03.000Z",
+      "updatedAt": "2026-12-03T09:00:03.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fa61659c907a0233",
+      "slug": "technology-ai-s-cluster-fa61659c907a0233",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
+      "deck": "European Commission Press release Brussels, 03 Dec 2026 The European Commission has preliminarily found Meta in breach of the Digital Service Act (DSA) to protect its users from scam advertisements on Facebook and Instagram.",
+      "whatChanged": [
+        "European Commission Press release Brussels, 03 Dec 2026 The European Commission has preliminarily found Meta in breach of the Digital Service Act (DSA) to protect its users from scam advertisements on Facebook and Instagram."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T23:00:00.000Z",
+      "updatedAt": "2026-12-02T23:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fa616c9c907a0e18",
+      "slug": "culture-entertainment-s-cluster-fa616c9c907a0e18",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Valencia and Regensburg win European Capital of Innovation Awards 2027",
+      "deck": "European Commission Press release Brussels, 03 Dec 2026 Today, the European Commission announced the winners of the 2027 European Capital of Innovation Awards (iCapital), marking the twelfth edition of a competition which recognises citi...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 03 Dec 2026 Today, the European Commission announced the winners of the 2027 European Capital of Innovation Awards (iCapital), marking the twelfth edition of a competition which recognises cities using innovation to improve the lives of their residents."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T10:36:11.000Z",
+      "updatedAt": "2026-12-03T10:36:11.000Z",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "uk-defra",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Report receipt of waste: choose a software provider",
+      "url": "https://www.gov.uk/government/publications/report-receipt-of-waste-choose-a-software-provider",
+      "sourceType": "official",
+      "publishedAt": "2026-12-03T09:30:05.000Z"
+    },
+    {
+      "id": "uk-dhsc",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Reconsultation on reforming the General Medical Council's legislative framework",
+      "url": "https://www.gov.uk/government/consultations/reconsultation-on-reforming-the-general-medical-councils-legislative-framework",
+      "sourceType": "official",
+      "publishedAt": "2026-11-26T16:00:01.000Z"
+    },
+    {
+      "id": "fcdo",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Arrested or in prison in Brazil",
+      "url": "https://www.gov.uk/guidance/arrested-or-in-prison-in-brazil",
+      "sourceType": "official",
+      "publishedAt": "2026-12-02T16:19:54.000Z"
+    },
+    {
+      "id": "european-commission-press-corner",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2694",
+      "sourceType": "official",
+      "publishedAt": "2026-11-30T23:00:00.000Z"
+    },
+    {
+      "id": "uk-desnz",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DESNZ: spending over £500, July 2024",
+      "url": "https://www.gov.uk/government/publications/desnz-spending-over-500-july-2024",
+      "sourceType": "official",
+      "publishedAt": "2026-12-02T09:03:02.000Z"
+    },
+    {
+      "id": "eia-today-in-energy",
+      "publisher": "U.S. Energy Information Administration",
+      "attribution": "Source: U.S. Energy Information Administration.",
+      "termsUrl": "https://www.eia.gov/about/copyrights_reuse.php",
+      "title": "Natural gas generation set summer record as renewables gained market share",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "sourceType": "research",
+      "publishedAt": "2026-11-03T14:00:00.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
