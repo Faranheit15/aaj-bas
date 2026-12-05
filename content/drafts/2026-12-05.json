@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "editionVersion": 1,
+  "status": "draft",
+  "publishedAt": "2026-12-05T08:10:18.261Z",
+  "updatedAt": "2026-12-05T08:10:18.261Z",
+  "estimatedMinutes": 4,
+  "coreStoryIds": [
+    "s-cluster-ebe93f9dc523e988",
+    "s-cluster-9dd0962d940ed344",
+    "s-cluster-59c675fd06aaa2d3",
+    "s-cluster-8fc603ac5a000408",
+    "s-cluster-74a1417412149dd2",
+    "s-cluster-a28c2eed9d74b436",
+    "s-cluster-1b498da7d63aec83",
+    "s-cluster-5f3a732591cd67e7"
+  ],
+  "interestPools": {
+    "business-economy": [
+      "s-cluster-9dd08c2d940ec246",
+      "s-cluster-9dcb8f22887b6d58",
+      "s-cluster-9dd0902d940ec912"
+    ],
+    "policy-geopolitics": [
+      "s-cluster-6f81c0bcff744ebb",
+      "s-cluster-1670438e0b92c20e",
+      "s-cluster-9fccace503a3e698"
+    ],
+    "science-health-climate": [
+      "s-cluster-72d60ee2629ff534",
+      "s-cluster-a8d4d36498966811",
+      "s-cluster-878b3c9e7582f3f0"
+    ],
+    "technology-ai": [
+      "s-cluster-65ee545039d681a8",
+      "s-cluster-1931f37c15f5ce45",
+      "s-cluster-f7f243a59cb28d67"
+    ],
+    "culture-entertainment": [
+      "s-cluster-fbe3e08366b50a09",
+      "s-cluster-9dd08e2d940ec5ac",
+      "s-cluster-fa4cf99c9068a1a5"
+    ]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-ebe93f9dc523e988",
+      "slug": "policy-geopolitics-s-cluster-ebe93f9dc523e988",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+      "deck": "European Commission Statement Brussels, 04 Dec 2026 Today, we joined a virtual meeting as part of ongoing efforts to end the war in Ukraine. Senior representatives of the European Union, National Security Adviso...",
+      "whatChanged": [
+        "European Commission Statement Brussels, 04 Dec 2026 Today, we joined a virtual meeting as part of ongoing efforts to end the war in Ukraine. Senior representatives of the European Union, National Security Adviso..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T19:50:40.000Z",
+      "updatedAt": "2026-12-04T19:50:40.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9dd0962d940ed344",
+      "slug": "science-health-climate-s-cluster-9dd0962d940ed344",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Remarks by Commissioner Kubilius at the press conference after the Competitiveness Council (space)",
+      "deck": "European Commission Speech Brussels, 04 Dec 2026 Dear Minister Dillon, dear Alan, Dear members of the press, Ladies and Gentlemen, We had a very productive Competitiveness Council. I thank the Irish Presiden...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 04 Dec 2026 Dear Minister Dillon, dear Alan, Dear members of the press, Ladies and Gentlemen, We had a very productive Competitiveness Council. I thank the Irish Presiden..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T20:00:16.000Z",
+      "updatedAt": "2026-12-04T20:00:16.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-59c675fd06aaa2d3",
+      "slug": "india-s-cluster-59c675fd06aaa2d3",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Official Statistics: Adult social care provider statistics, England: quarterly update to November 2026",
+      "deck": "Official statistics on the number of people receiving adult social care services, and information on adult social care settings.",
+      "whatChanged": [
+        "Official statistics on the number of people receiving adult social care services, and information on adult social care settings."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dhsc"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T09:30:06.000Z",
+      "updatedAt": "2026-12-04T16:52:24.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-8fc603ac5a000408",
+      "slug": "india-s-cluster-8fc603ac5a000408",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Timber Procurement Policy (TPP): prove legality and sustainability",
+      "deck": "Comply with the TPP and check documentary evidence to show that timber is legal and sustainable: for government procurers and suppliers.",
+      "whatChanged": [
+        "Comply with the TPP and check documentary evidence to show that timber is legal and sustainable: for government procurers and suppliers."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T16:34:00.000Z",
+      "updatedAt": "2026-12-04T16:34:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-74a1417412149dd2",
+      "slug": "india-s-cluster-74a1417412149dd2",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Guidance: Timber certification schemes (Category A evidence): evaluation criteria",
+      "deck": "This framework sets out how we review schemes approved as ‘Category A evidence’ to check for compliance.",
+      "whatChanged": [
+        "This framework sets out how we review schemes approved as ‘Category A evidence’ to check for compliance."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T16:33:48.000Z",
+      "updatedAt": "2026-12-04T16:33:48.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a28c2eed9d74b436",
+      "slug": "policy-geopolitics-s-cluster-a28c2eed9d74b436",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Joint Statement: UK and African Union Commission High-Level Dialogue 2026",
+      "deck": "On 2–3 December 2026, H.E. Mahmoud Ali Youssouf, Chairperson of the African Union Commission and Foreign Secretary Ed Miliband led the second UK–AU High-Level Dialogue in London.",
+      "whatChanged": [
+        "On 2–3 December 2026, H.E. Mahmoud Ali Youssouf, Chairperson of the African Union Commission and Foreign Secretary Ed Miliband led the second UK–AU High-Level Dialogue in London."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T16:59:06.000Z",
+      "updatedAt": "2026-12-04T16:59:06.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1b498da7d63aec83",
+      "slug": "policy-geopolitics-s-cluster-1b498da7d63aec83",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Egypt travel advice",
+      "deck": "FCDO travel advice for Egypt. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Egypt. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T14:25:02.000Z",
+      "updatedAt": "2026-12-04T16:55:12.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-5f3a732591cd67e7",
+      "slug": "technology-ai-s-cluster-5f3a732591cd67e7",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Transparency data: GDS Responsible AI Advisory Panel: meeting summaries",
+      "deck": "Summary of the meetings for the GDS Responsible AI Advisory Panel.",
+      "whatChanged": [
+        "Summary of the meetings for the GDS Responsible AI Advisory Panel."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dsit"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T09:30:01.000Z",
+      "updatedAt": "2026-12-04T09:30:01.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9dd08c2d940ec246",
+      "slug": "business-economy-s-cluster-9dd08c2d940ec246",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate “From Innovation to Market: Enabling Growth and Scale Up in Eur...",
+      "deck": "European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan, Ministers, Excellencies, Ladies and Gentlemen, This debate comes at the right moment. Our space sector is being reshaped. Fast. Space d...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan, Ministers, Excellencies, Ladies and Gentlemen, This debate comes at the right moment. Our space sector is being reshaped. Fast. Space d..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T17:16:17.000Z",
+      "updatedAt": "2026-12-04T17:16:17.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9dcb8f22887b6d58",
+      "slug": "business-economy-s-cluster-9dcb8f22887b6d58",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Guidance: Check import risk categories, inspection rates and related rules for animals and animal products imported from non-EU countries to Great Britain",
+      "deck": "Import risk categories under the Border Target Operating Model (BTOM) for animals or animal products you’re importing from a non-EU country to Great Britain (England, Scotland and Wales), the import rules and inspection rates for each ca...",
+      "whatChanged": [
+        "Import risk categories under the Border Target Operating Model (BTOM) for animals or animal products you’re importing from a non-EU country to Great Britain (England, Scotland and Wales), the import rules and inspection rates for each category."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T12:24:49.000Z",
+      "updatedAt": "2026-12-04T12:24:56.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9dd0902d940ec912",
+      "slug": "business-economy-s-cluster-9dd0902d940ec912",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Commissioner Hansen's remarks at the 9th European Food Security Crisis preparedness and response Mechanism (EFSCM) Focus meeting on the feed market situation",
+      "deck": "European Commission Speech Brussels, 04 Dec 2026 Ladies and gentlemen, Thank you for joining us to the European Food Security Crisis Preparedness and Response Mechanism, also known by its acronym EFSCM. The na...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 04 Dec 2026 Ladies and gentlemen, Thank you for joining us to the European Food Security Crisis Preparedness and Response Mechanism, also known by its acronym EFSCM. The na..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T12:15:22.000Z",
+      "updatedAt": "2026-12-04T12:15:22.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-6f81c0bcff744ebb",
+      "slug": "policy-geopolitics-s-cluster-6f81c0bcff744ebb",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Ministerial Conference on Combatting the Shadow Fleet and the Circumvention of Sanctions",
+      "deck": "Joint UK-France Co-Chairs' statement with Austria, Australia, Belgium, Canada, Croatia, Czechia, the EEAS, Estonia, Germany, Iceland, Latvia, North Macedonia, New Zealand, the Netherlands, Poland, Portugal, Romania, Spain and Ukraine.",
+      "whatChanged": [
+        "Joint UK-France Co-Chairs' statement with Austria, Australia, Belgium, Canada, Croatia, Czechia, the EEAS, Estonia, Germany, Iceland, Latvia, North Macedonia, New Zealand, the Netherlands, Poland, Portugal, Romania, Spain and Ukraine."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T15:26:02.000Z",
+      "updatedAt": "2026-12-04T15:26:02.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1670438e0b92c20e",
+      "slug": "policy-geopolitics-s-cluster-1670438e0b92c20e",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Roadmap for the Prevention and Eradication of Torture: joint statement to the OSCE Ministerial Council 2026",
+      "deck": "Permanent Representative of Iceland delivers a joint statement to the OSCE Ministerial Council 2026 underlining deep concern at the persistence of cases of torture and other forms of ill-treatment in the OSCE region.",
+      "whatChanged": [
+        "Permanent Representative of Iceland delivers a joint statement to the OSCE Ministerial Council 2026 underlining deep concern at the persistence of cases of torture and other forms of ill-treatment in the OSCE region."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T10:54:39.000Z",
+      "updatedAt": "2026-12-04T15:20:17.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9fccace503a3e698",
+      "slug": "policy-geopolitics-s-cluster-9fccace503a3e698",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Promotional material: Border Target Operating Model: information leaflets for businesses",
+      "deck": "Information to help businesses prepare for a new approach to importing goods to Great Britain under the Border Target Operating Model.",
+      "whatChanged": [
+        "Information to help businesses prepare for a new approach to importing goods to Great Britain under the Border Target Operating Model."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T12:27:26.000Z",
+      "updatedAt": "2026-12-04T12:27:26.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-72d60ee2629ff534",
+      "slug": "science-health-climate-s-cluster-72d60ee2629ff534",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: Japan: medical",
+      "deck": "List of English-speaking sources of medical information in Japan.",
+      "whatChanged": [
+        "List of English-speaking sources of medical information in Japan."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T12:10:33.000Z",
+      "updatedAt": "2026-12-04T12:10:33.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a8d4d36498966811",
+      "slug": "science-health-climate-s-cluster-a8d4d36498966811",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Reconsultation on reforming the General Medical Council's legislative framework",
+      "deck": "Seeks views on specific provisions in the revised draft General Medical Council Order.",
+      "whatChanged": [
+        "Seeks views on specific provisions in the revised draft General Medical Council Order."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dhsc"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T15:00:22.000Z",
+      "updatedAt": "2026-12-03T15:00:22.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-878b3c9e7582f3f0",
+      "slug": "science-health-climate-s-cluster-878b3c9e7582f3f0",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: Ambient gamma radiation dose rates across the UK",
+      "deck": "Data received from fixed and mobile monitors measuring the ambient (background) gamma radiation dose rate across the UK.",
+      "whatChanged": [
+        "Data received from fixed and mobile monitors measuring the ambient (background) gamma radiation dose rate across the UK."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T14:34:40.000Z",
+      "updatedAt": "2026-12-03T14:34:40.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-65ee545039d681a8",
+      "slug": "technology-ai-s-cluster-65ee545039d681a8",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Daily News 02 / 12 / 2026",
+      "deck": "European Commission Daily news Brussels, 02 Dec 2026 Commission welcomes political agreement to updgrade and modernise Europe's energy infrastructure The European Commission welcomes the provisional political agre...",
+      "whatChanged": [
+        "European Commission Daily news Brussels, 02 Dec 2026 Commission welcomes political agreement to updgrade and modernise Europe's energy infrastructure The European Commission welcomes the provisional political agre..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T09:53:42.000Z",
+      "updatedAt": "2026-12-04T10:21:41.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1931f37c15f5ce45",
+      "slug": "technology-ai-s-cluster-1931f37c15f5ce45",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Statement by President von der Leyen at the European Tech Creators Summit",
+      "deck": "European Commission Statement Paris, 02 Dec 2026 Thank you, dear President, dear Emmanuel, dear Prime Minister, dear Rob, for hosting this summit. We are entering a new phase in the development of AI. One in w...",
+      "whatChanged": [
+        "European Commission Statement Paris, 02 Dec 2026 Thank you, dear President, dear Emmanuel, dear Prime Minister, dear Rob, for hosting this summit. We are entering a new phase in the development of AI. One in w..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T17:38:44.000Z",
+      "updatedAt": "2026-12-03T11:35:22.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-f7f243a59cb28d67",
+      "slug": "technology-ai-s-cluster-f7f243a59cb28d67",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Large Load Controllers: Tier 1 Cyber Assessment Framework and associated guidance",
+      "deck": "We're seeking views on a proposed Cyber Assessment Framework (CAF) profile for large electricity load controllers.",
+      "whatChanged": [
+        "We're seeking views on a proposed Cyber Assessment Framework (CAF) profile for large electricity load controllers."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-03T09:00:03.000Z",
+      "updatedAt": "2026-12-03T09:00:03.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fbe3e08366b50a09",
+      "slug": "culture-entertainment-s-cluster-fbe3e08366b50a09",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Put your pet in rabies quarantine",
+      "deck": "When your pet must go in quarantine, how to book a pet carrier and quarantine premises, and how to get your pet released from quarantine.",
+      "whatChanged": [
+        "When your pet must go in quarantine, how to book a pet carrier and quarantine premises, and how to get your pet released from quarantine."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T12:26:45.000Z",
+      "updatedAt": "2026-12-04T12:26:45.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9dd08e2d940ec5ac",
+      "slug": "culture-entertainment-s-cluster-9dd08e2d940ec5ac",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Speech by Commissioner Lahbib at the Access City Awards",
+      "deck": "European Commission Speech Brussels, 04 Dec 2026 Welcome to this day of celebration. Today is about you and what your cities have achieved. On your way in this morning, maybe you used a ramp or took the lift. ...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 04 Dec 2026 Welcome to this day of celebration. Today is about you and what your cities have achieved. On your way in this morning, maybe you used a ramp or took the lift. ..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T09:50:04.000Z",
+      "updatedAt": "2026-12-04T09:50:04.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fa4cf99c9068a1a5",
+      "slug": "culture-entertainment-s-cluster-fa4cf99c9068a1a5",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Madrid wins 2027 Access City Award for leading the way in accessibility for persons with disabilities",
+      "deck": "European Commission Press release Brussels, 04 Dec 2026 Madrid, Spain's capital, won the 2027 Access City Award, for its outstanding efforts to make the city accessible for persons with disabilities, backed by significant planning and in...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 04 Dec 2026 Madrid, Spain's capital, won the 2027 Access City Award, for its outstanding efforts to make the city accessible for persons with disabilities, backed by significant planning and investment. Through its Accessibility 3.0 model and Strategic Plan for Universal Accessibility, Madrid embeds accessibility across municipal policies and services with a dedicated department to oversee coordination. The city invested almost €1 billion in accessibility between 2020 and 2025."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T09:15:30.000Z",
+      "updatedAt": "2026-12-04T09:15:30.000Z",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "european-commission-press-corner",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Remarks by Commissioner Kubilius at the press conference after the Competitiveness Council (space)",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2708",
+      "sourceType": "official",
+      "publishedAt": "2026-12-01T23:00:00.000Z"
+    },
+    {
+      "id": "uk-dhsc",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Official Statistics: Measures from the adult social care outcomes framework, England: 2025 to 2026",
+      "url": "https://www.gov.uk/government/statistics/announcements/measures-from-the-adult-social-care-outcomes-framework-england-2025-to-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-11-27T11:43:14.000Z"
+    },
+    {
+      "id": "uk-defra",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Timber Procurement Policy (TPP): prove legality and sustainability",
+      "url": "https://www.gov.uk/guidance/timber-procurement-policy-tpp-prove-legality-and-sustainablity",
+      "sourceType": "official",
+      "publishedAt": "2026-12-04T12:24:49.000Z"
+    },
+    {
+      "id": "fcdo",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Joint Statement: UK and African Union Commission High-Level Dialogue 2026",
+      "url": "https://www.gov.uk/government/news/joint-statement-uk-and-african-union-commission-high-level-dialogue-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-03T17:17:49.000Z"
+    },
+    {
+      "id": "uk-dsit",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: GDS Responsible AI Advisory Panel: meeting summaries",
+      "url": "https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries",
+      "sourceType": "official",
+      "publishedAt": "2026-10-27T14:13:22.000Z"
+    },
+    {
+      "id": "uk-desnz",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Britain backs super batteries and first pumped hydro in 40 years",
+      "url": "https://www.gov.uk/government/news/britain-backs-super-batteries-and-first-pumped-hydro-in-40-years",
+      "sourceType": "official",
+      "publishedAt": "2026-12-02T09:05:40.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
