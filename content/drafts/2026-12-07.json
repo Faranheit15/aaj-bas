@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "editionVersion": 1,
+  "status": "draft",
+  "publishedAt": "2026-12-07T08:42:17.590Z",
+  "updatedAt": "2026-12-07T08:42:17.590Z",
+  "estimatedMinutes": 4,
+  "coreStoryIds": [
+    "s-cluster-844310c44788fadc",
+    "s-cluster-2a261c7fe55bce00",
+    "s-cluster-05c58ad0b3fad1c8",
+    "s-cluster-17cb24509e34fa5b",
+    "s-cluster-2b39bbce7a493cd8",
+    "s-cluster-ebe93f9dc523e988",
+    "s-cluster-9dd0962d940ed344",
+    "s-cluster-9fccace503a3e698"
+  ],
+  "interestPools": {
+    "policy-geopolitics": [
+      "s-cluster-3e83961b7691735b",
+      "s-cluster-a28c2eed9d74b436",
+      "s-cluster-6f81c0bcff744ebb"
+    ],
+    "science-health-climate": [
+      "s-cluster-d37f9b2aa085b5fa",
+      "s-cluster-72d60ee2629ff534",
+      "s-cluster-24d19b081d6450b6"
+    ],
+    "business-economy": [
+      "s-cluster-9dd08c2d940ec246",
+      "s-cluster-9dcb8f22887b6d58",
+      "s-cluster-9dd0902d940ec912"
+    ],
+    "technology-ai": [
+      "s-cluster-65ee545039d681a8",
+      "s-cluster-5f3a732591cd67e7",
+      "s-cluster-03618dc37a577c8a"
+    ],
+    "culture-entertainment": [
+      "s-cluster-fbe3e08366b50a09",
+      "s-cluster-9dd08e2d940ec5ac",
+      "s-cluster-fa4cf99c9068a1a5"
+    ]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-844310c44788fadc",
+      "slug": "policy-geopolitics-s-cluster-844310c44788fadc",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Egypt travel advice",
+      "deck": "FCDO travel advice for Egypt. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Egypt. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T14:25:02.000Z",
+      "updatedAt": "2026-12-07T04:18:04.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2a261c7fe55bce00",
+      "slug": "science-health-climate-s-cluster-2a261c7fe55bce00",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Health Secretary sets plan for NHS to eradicate corridor care",
+      "deck": "Government launches ambitious new plan to bring forward the existing aim to end 'unacceptable and degrading' corridor care",
+      "whatChanged": [
+        "Government launches ambitious new plan to bring forward the existing aim to end 'unacceptable and degrading' corridor care"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dhsc"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-06T23:01:45.000Z",
+      "updatedAt": "2026-12-06T23:01:45.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-05c58ad0b3fad1c8",
+      "slug": "india-s-cluster-05c58ad0b3fad1c8",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
+      "deck": "Blaise Metreweli, Chief of the Secret Intelligence Service, delivers speech at the 24th Doha Forum in Qatar.",
+      "whatChanged": [
+        "Blaise Metreweli, Chief of the Secret Intelligence Service, delivers speech at the 24th Doha Forum in Qatar."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-05T10:41:00.000Z",
+      "updatedAt": "2026-12-05T10:41:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-17cb24509e34fa5b",
+      "slug": "india-s-cluster-17cb24509e34fa5b",
+      "topic": "india",
+      "reportingType": "reporting",
+      "headline": "Netflix to debut first Pakistani original series amid a silent ban in India",
+      "deck": "Netflix’s first Urdu-language series faces an uncertain India release amid political pressure, boycott calls and a wider debate over the place of Pakistani artists and culture.",
+      "whatChanged": [
+        "Netflix’s first Urdu-language series faces an uncertain India release amid political pressure, boycott calls and a wider debate over the place of Pakistani artists and culture."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["global-voices-india"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-30T07:46:06.000Z",
+      "updatedAt": "2026-11-30T07:46:06.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2b39bbce7a493cd8",
+      "slug": "india-s-cluster-2b39bbce7a493cd8",
+      "topic": "india",
+      "reportingType": "reporting",
+      "headline": "What India’s ‘Cockroach’ protests reveal about digital authoritarianism",
+      "deck": "“Democratic freedoms depend not only on protection from direct state violence but on citizens being able to organise without assuming their participation is permanently recorded.”",
+      "whatChanged": [
+        "“Democratic freedoms depend not only on protection from direct state violence but on citizens being able to organise without assuming their participation is permanently recorded.”"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["global-voices-india"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-09-15T08:33:09.000Z",
+      "updatedAt": "2026-09-15T08:33:09.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-ebe93f9dc523e988",
+      "slug": "policy-geopolitics-s-cluster-ebe93f9dc523e988",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+      "deck": "European Commission Statement Brussels, 04 Dec 2026 Today, we joined a virtual meeting as part of ongoing efforts to end the war in Ukraine. Senior representatives of the European Union, National Security Adviso...",
+      "whatChanged": [
+        "European Commission Statement Brussels, 04 Dec 2026 Today, we joined a virtual meeting as part of ongoing efforts to end the war in Ukraine. Senior representatives of the European Union, National Security Adviso..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T19:50:40.000Z",
+      "updatedAt": "2026-12-04T19:50:40.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9dd0962d940ed344",
+      "slug": "science-health-climate-s-cluster-9dd0962d940ed344",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Remarks by Commissioner Kubilius at the press conference after the Competitiveness Council (space)",
+      "deck": "European Commission Speech Brussels, 04 Dec 2026 Dear Minister Dillon, dear Alan, Dear members of the press, Ladies and Gentlemen, We had a very productive Competitiveness Council. I thank the Irish Presiden...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 04 Dec 2026 Dear Minister Dillon, dear Alan, Dear members of the press, Ladies and Gentlemen, We had a very productive Competitiveness Council. I thank the Irish Presiden..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T20:00:16.000Z",
+      "updatedAt": "2026-12-04T20:00:16.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9fccace503a3e698",
+      "slug": "policy-geopolitics-s-cluster-9fccace503a3e698",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Promotional material: Border Target Operating Model: information leaflets for businesses",
+      "deck": "Information to help businesses prepare for a new approach to importing goods to Great Britain under the Border Target Operating Model.",
+      "whatChanged": [
+        "Information to help businesses prepare for a new approach to importing goods to Great Britain under the Border Target Operating Model."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T12:27:26.000Z",
+      "updatedAt": "2026-12-04T12:27:26.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3e83961b7691735b",
+      "slug": "policy-geopolitics-s-cluster-3e83961b7691735b",
+      "topic": "policy-geopolitics",
+      "reportingType": "reporting",
+      "headline": "How two elections reshaped the India–Bangladesh border",
+      "deck": "Since Bangladesh’s 2024 political transition, India-Bangladesh border “push-ins” have intensified, with thousands deported to Bangladesh outside agreed verification and repatriation procedures and ignoring disputed nationality claims.",
+      "whatChanged": [
+        "Since Bangladesh’s 2024 political transition, India-Bangladesh border “push-ins” have intensified, with thousands deported to Bangladesh outside agreed verification and repatriation procedures and ignoring disputed nationality claims."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["global-voices-india"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-09-20T14:30:33.000Z",
+      "updatedAt": "2026-09-20T14:30:33.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a28c2eed9d74b436",
+      "slug": "policy-geopolitics-s-cluster-a28c2eed9d74b436",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Joint Statement: UK and African Union Commission High-Level Dialogue 2026",
+      "deck": "On 2–3 December 2026, H.E. Mahmoud Ali Youssouf, Chairperson of the African Union Commission and Foreign Secretary Ed Miliband led the second UK–AU High-Level Dialogue in London.",
+      "whatChanged": [
+        "On 2–3 December 2026, H.E. Mahmoud Ali Youssouf, Chairperson of the African Union Commission and Foreign Secretary Ed Miliband led the second UK–AU High-Level Dialogue in London."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T16:59:06.000Z",
+      "updatedAt": "2026-12-04T16:59:06.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-6f81c0bcff744ebb",
+      "slug": "policy-geopolitics-s-cluster-6f81c0bcff744ebb",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Ministerial Conference on Combatting the Shadow Fleet and the Circumvention of Sanctions",
+      "deck": "Joint UK-France Co-Chairs' statement with Austria, Australia, Belgium, Canada, Croatia, Czechia, the EEAS, Estonia, Germany, Iceland, Latvia, North Macedonia, New Zealand, the Netherlands, Poland, Portugal, Romania, Spain and Ukraine.",
+      "whatChanged": [
+        "Joint UK-France Co-Chairs' statement with Austria, Australia, Belgium, Canada, Croatia, Czechia, the EEAS, Estonia, Germany, Iceland, Latvia, North Macedonia, New Zealand, the Netherlands, Poland, Portugal, Romania, Spain and Ukraine."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T15:26:02.000Z",
+      "updatedAt": "2026-12-04T15:26:02.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-d37f9b2aa085b5fa",
+      "slug": "science-health-climate-s-cluster-d37f9b2aa085b5fa",
+      "topic": "science-health-climate",
+      "reportingType": "reporting",
+      "headline": "Protecting Pangolins in India: When an armor is not enough",
+      "deck": "After 80 million years of evolution, and one group of species still fights for survival. This time, though, the threat is humans.",
+      "whatChanged": [
+        "After 80 million years of evolution, and one group of species still fights for survival. This time, though, the threat is humans."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["global-voices-india"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-07-25T00:00:00.000Z",
+      "updatedAt": "2026-07-25T00:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-72d60ee2629ff534",
+      "slug": "science-health-climate-s-cluster-72d60ee2629ff534",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: Japan: medical",
+      "deck": "List of English-speaking sources of medical information in Japan.",
+      "whatChanged": [
+        "List of English-speaking sources of medical information in Japan."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T12:10:33.000Z",
+      "updatedAt": "2026-12-04T12:10:33.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-24d19b081d6450b6",
+      "slug": "science-health-climate-s-cluster-24d19b081d6450b6",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "New rules to tackle medical device shortages",
+      "deck": "The government is seeking views on plans to require manufacturers to give earlier warning of medical device shortages in Great Britain to help protect patients.",
+      "whatChanged": [
+        "The government is seeking views on plans to require manufacturers to give earlier warning of medical device shortages in Great Britain to help protect patients."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dhsc"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T11:30:00.000Z",
+      "updatedAt": "2026-12-02T11:30:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9dd08c2d940ec246",
+      "slug": "business-economy-s-cluster-9dd08c2d940ec246",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate “From Innovation to Market: Enabling Growth and Scale Up in Eur...",
+      "deck": "European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan, Ministers, Excellencies, Ladies and Gentlemen, This debate comes at the right moment. Our space sector is being reshaped. Fast. Space d...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan, Ministers, Excellencies, Ladies and Gentlemen, This debate comes at the right moment. Our space sector is being reshaped. Fast. Space d..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T17:16:17.000Z",
+      "updatedAt": "2026-12-04T17:16:17.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9dcb8f22887b6d58",
+      "slug": "business-economy-s-cluster-9dcb8f22887b6d58",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Guidance: Check import risk categories, inspection rates and related rules for animals and animal products imported from non-EU countries to Great Britain",
+      "deck": "Import risk categories under the Border Target Operating Model (BTOM) for animals or animal products you’re importing from a non-EU country to Great Britain (England, Scotland and Wales), the import rules and inspection rates for each ca...",
+      "whatChanged": [
+        "Import risk categories under the Border Target Operating Model (BTOM) for animals or animal products you’re importing from a non-EU country to Great Britain (England, Scotland and Wales), the import rules and inspection rates for each category."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T12:24:49.000Z",
+      "updatedAt": "2026-12-04T12:24:56.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9dd0902d940ec912",
+      "slug": "business-economy-s-cluster-9dd0902d940ec912",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Commissioner Hansen's remarks at the 9th European Food Security Crisis preparedness and response Mechanism (EFSCM) Focus meeting on the feed market situation",
+      "deck": "European Commission Speech Brussels, 04 Dec 2026 Ladies and gentlemen, Thank you for joining us to the European Food Security Crisis Preparedness and Response Mechanism, also known by its acronym EFSCM. The na...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 04 Dec 2026 Ladies and gentlemen, Thank you for joining us to the European Food Security Crisis Preparedness and Response Mechanism, also known by its acronym EFSCM. The na..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T12:15:22.000Z",
+      "updatedAt": "2026-12-04T12:15:22.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-65ee545039d681a8",
+      "slug": "technology-ai-s-cluster-65ee545039d681a8",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Daily News 02 / 12 / 2026",
+      "deck": "European Commission Daily news Brussels, 02 Dec 2026 Commission welcomes political agreement to updgrade and modernise Europe's energy infrastructure The European Commission welcomes the provisional political agre...",
+      "whatChanged": [
+        "European Commission Daily news Brussels, 02 Dec 2026 Commission welcomes political agreement to updgrade and modernise Europe's energy infrastructure The European Commission welcomes the provisional political agre..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-02T09:53:42.000Z",
+      "updatedAt": "2026-12-04T10:21:41.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-5f3a732591cd67e7",
+      "slug": "technology-ai-s-cluster-5f3a732591cd67e7",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Transparency data: GDS Responsible AI Advisory Panel: meeting summaries",
+      "deck": "Summary of the meetings for the GDS Responsible AI Advisory Panel.",
+      "whatChanged": [
+        "Summary of the meetings for the GDS Responsible AI Advisory Panel."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dsit"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T09:30:01.000Z",
+      "updatedAt": "2026-12-04T09:30:01.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-03618dc37a577c8a",
+      "slug": "technology-ai-s-cluster-03618dc37a577c8a",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Cyber Essentials management information",
+      "deck": "Figures showing the number of Cyber Essentials certificates awarded, by quarter.",
+      "whatChanged": [
+        "Figures showing the number of Cyber Essentials certificates awarded, by quarter."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dsit"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-25T10:00:03.000Z",
+      "updatedAt": "2026-11-25T10:00:03.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fbe3e08366b50a09",
+      "slug": "culture-entertainment-s-cluster-fbe3e08366b50a09",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Put your pet in rabies quarantine",
+      "deck": "When your pet must go in quarantine, how to book a pet carrier and quarantine premises, and how to get your pet released from quarantine.",
+      "whatChanged": [
+        "When your pet must go in quarantine, how to book a pet carrier and quarantine premises, and how to get your pet released from quarantine."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T12:26:45.000Z",
+      "updatedAt": "2026-12-04T12:26:45.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9dd08e2d940ec5ac",
+      "slug": "culture-entertainment-s-cluster-9dd08e2d940ec5ac",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Speech by Commissioner Lahbib at the Access City Awards",
+      "deck": "European Commission Speech Brussels, 04 Dec 2026 Welcome to this day of celebration. Today is about you and what your cities have achieved. On your way in this morning, maybe you used a ramp or took the lift. ...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 04 Dec 2026 Welcome to this day of celebration. Today is about you and what your cities have achieved. On your way in this morning, maybe you used a ramp or took the lift. ..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T09:50:04.000Z",
+      "updatedAt": "2026-12-04T09:50:04.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fa4cf99c9068a1a5",
+      "slug": "culture-entertainment-s-cluster-fa4cf99c9068a1a5",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Madrid wins 2027 Access City Award for leading the way in accessibility for persons with disabilities",
+      "deck": "European Commission Press release Brussels, 04 Dec 2026 Madrid, Spain's capital, won the 2027 Access City Award, for its outstanding efforts to make the city accessible for persons with disabilities, backed by significant planning and in...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 04 Dec 2026 Madrid, Spain's capital, won the 2027 Access City Award, for its outstanding efforts to make the city accessible for persons with disabilities, backed by significant planning and investment. Through its Accessibility 3.0 model and Strategic Plan for Universal Accessibility, Madrid embeds accessibility across municipal policies and services with a dedicated department to oversee coordination. The city invested almost €1 billion in accessibility between 2020 and 2025."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T09:15:30.000Z",
+      "updatedAt": "2026-12-04T09:15:30.000Z",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "fcdo",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Indonesia travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/indonesia",
+      "sourceType": "official",
+      "publishedAt": "2026-12-04T10:21:46.000Z"
+    },
+    {
+      "id": "uk-dhsc",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Health Secretary sets plan for NHS to eradicate corridor care",
+      "url": "https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care",
+      "sourceType": "official",
+      "publishedAt": "2026-11-27T16:20:19.000Z"
+    },
+    {
+      "id": "global-voices-india",
+      "publisher": "Global Voices",
+      "attribution": "Global Voices; adapted from the linked original under CC BY 3.0.",
+      "authors": [
+        "Rai M Azlan",
+        "Guest Contributor",
+        "Zulker Naeen",
+        "Madhumay Mallik"
+      ],
+      "termsUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
+      "url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
+      "sourceType": "publisher",
+      "publishedAt": "2026-06-01T08:00:15.000Z"
+    },
+    {
+      "id": "european-commission-press-corner",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Remarks by Commissioner Kubilius at the press conference after the Competitiveness Council (space)",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2708",
+      "sourceType": "official",
+      "publishedAt": "2026-12-01T23:00:00.000Z"
+    },
+    {
+      "id": "uk-defra",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Timber Procurement Policy (TPP): prove legality and sustainability",
+      "url": "https://www.gov.uk/guidance/timber-procurement-policy-tpp-prove-legality-and-sustainablity",
+      "sourceType": "official",
+      "publishedAt": "2026-12-04T12:24:49.000Z"
+    },
+    {
+      "id": "uk-dsit",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: GDS Responsible AI Advisory Panel: meeting summaries",
+      "url": "https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries",
+      "sourceType": "official",
+      "publishedAt": "2026-10-27T14:13:22.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
