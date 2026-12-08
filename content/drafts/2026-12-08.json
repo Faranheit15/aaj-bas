@@ -1,0 +1,562 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "editionVersion": 1,
+  "status": "draft",
+  "publishedAt": "2026-12-08T11:04:53.515Z",
+  "updatedAt": "2026-12-08T11:04:53.515Z",
+  "estimatedMinutes": 4,
+  "coreStoryIds": [
+    "s-cluster-0377999c95be5a19",
+    "s-cluster-7806305823252353",
+    "s-cluster-8521af7323fdd180",
+    "s-cluster-760d2d4d8ab94033",
+    "s-cluster-507db777417b03bc",
+    "s-cluster-07aa3b2548166578",
+    "s-cluster-334b2c9e59e5bbb6",
+    "s-cluster-2a261c7fe55bce00"
+  ],
+  "interestPools": {
+    "science-health-climate": [
+      "s-cluster-36ed1f46d007b40a",
+      "s-cluster-3b9af2e240357b01",
+      "s-cluster-9a501048550a8e98"
+    ],
+    "policy-geopolitics": [
+      "s-cluster-e81af2ef52b7b43e",
+      "s-cluster-4bf30dd7180917b2",
+      "s-cluster-17cbf4ea1ce27a42"
+    ],
+    "technology-ai": [
+      "s-cluster-037b229c95c178bb",
+      "s-cluster-01c9cc709f088a61",
+      "s-cluster-5431c8bdeb187e11"
+    ],
+    "sports": ["s-cluster-9c572083bdfcdc1c", "s-cluster-11e5f94076b63271"],
+    "business-economy": [
+      "s-cluster-818ab1bfc27be05d",
+      "s-cluster-178094d98c3654f9",
+      "s-cluster-8172cbf82efc0d39"
+    ],
+    "culture-entertainment": [
+      "s-cluster-9dd08e2d940ec5ac",
+      "s-cluster-b09a9a70e00e1257",
+      "s-cluster-fa4cf99c9068a1a5"
+    ]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-0377999c95be5a19",
+      "slug": "india-s-cluster-0377999c95be5a19",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "EU funding for agri-food promotion supports a competitive and resilient EU agri-food sector",
+      "deck": "European Commission Press release Brussels, 08 Dec 2026 The European Commission will allocate €167 million in 2027 to co-fund promotion measures for sustainable, high-quality EU agri-food products in the European Union and worldwide.",
+      "whatChanged": [
+        "European Commission Press release Brussels, 08 Dec 2026 The European Commission will allocate €167 million in 2027 to co-fund promotion measures for sustainable, high-quality EU agri-food products in the European Union and worldwide."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-08T07:56:51.000Z",
+      "updatedAt": "2026-12-08T07:56:51.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-7806305823252353",
+      "slug": "india-s-cluster-7806305823252353",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Report sheep and goat movements",
+      "deck": "How to report sheep and goat movements to the Livestock Information Service.",
+      "whatChanged": [
+        "How to report sheep and goat movements to the Livestock Information Service."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-08T10:00:03.000Z",
+      "updatedAt": "2026-12-08T10:00:03.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-8521af7323fdd180",
+      "slug": "india-s-cluster-8521af7323fdd180",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Notify APHA about a bird gathering or apply for a licence",
+      "deck": "Use this service to notify APHA of a bird gathering under a general licence or apply for a specific licence for gatherings of poultry or other captive birds in England.",
+      "whatChanged": [
+        "Use this service to notify APHA of a bird gathering under a general licence or apply for a specific licence for gatherings of poultry or other captive birds in England."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-08T10:00:03.000Z",
+      "updatedAt": "2026-12-08T10:00:03.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-760d2d4d8ab94033",
+      "slug": "policy-geopolitics-s-cluster-760d2d4d8ab94033",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Guatemala travel advice",
+      "deck": "FCDO travel advice for Guatemala. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Guatemala. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-06T00:34:01.000Z",
+      "updatedAt": "2026-12-08T09:23:40.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-507db777417b03bc",
+      "slug": "science-health-climate-s-cluster-507db777417b03bc",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: List of medical facilities in China",
+      "deck": "This list of hospitals has been prepared for the convenience of British nationals who may require medical services in China.",
+      "whatChanged": [
+        "This list of hospitals has been prepared for the convenience of British nationals who may require medical services in China."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-08T06:57:36.000Z",
+      "updatedAt": "2026-12-08T06:57:36.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-07aa3b2548166578",
+      "slug": "world-s-cluster-07aa3b2548166578",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Speech by President von der Leyen at the Euro-Chanukah 2026",
+      "deck": "European Commission Speech Brussels, 07 Dec 2026 “Check against delivery” Dear Nehama, Rabbi Tawil, Rabbi Margolin, Ladies and Gentlemen, Each year, the Festival of Lights comes when we need it most. As the...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 07 Dec 2026 “Check against delivery” Dear Nehama, Rabbi Tawil, Rabbi Margolin, Ladies and Gentlemen, Each year, the Festival of Lights comes when we need it most. As the..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-07T14:20:53.000Z",
+      "updatedAt": "2026-12-08T09:07:04.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-334b2c9e59e5bbb6",
+      "slug": "science-health-climate-s-cluster-334b2c9e59e5bbb6",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Policy paper: Interministerial Group for Net Zero, Energy and Climate Change Communiqué: 26 November 2026",
+      "deck": "A summary of the meeting held by the Interministerial Group for Net Zero, Energy and Climate Change.",
+      "whatChanged": [
+        "A summary of the meeting held by the Interministerial Group for Net Zero, Energy and Climate Change."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-07T13:10:19.000Z",
+      "updatedAt": "2026-12-07T13:10:19.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2a261c7fe55bce00",
+      "slug": "science-health-climate-s-cluster-2a261c7fe55bce00",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Health Secretary sets out plan for NHS to eradicate corridor care",
+      "deck": "Government launches ambitious new plan to bring forward the existing aim to end 'unacceptable and degrading' corridor care.",
+      "whatChanged": [
+        "Government launches ambitious new plan to bring forward the existing aim to end 'unacceptable and degrading' corridor care."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dhsc"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-06T23:01:00.000Z",
+      "updatedAt": "2026-12-06T23:01:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-36ed1f46d007b40a",
+      "slug": "science-health-climate-s-cluster-36ed1f46d007b40a",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Bovine TB: how to spot and report the disease",
+      "deck": "How to spot bovine tuberculosis (bovine TB), what to do if you suspect it and measures to prevent its spread.",
+      "whatChanged": [
+        "How to spot bovine tuberculosis (bovine TB), what to do if you suspect it and measures to prevent its spread."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-08T10:00:03.000Z",
+      "updatedAt": "2026-12-08T10:00:03.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3b9af2e240357b01",
+      "slug": "science-health-climate-s-cluster-3b9af2e240357b01",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Animal gatherings: licences",
+      "deck": "How to get and maintain an animal gathering licence from the Animal and Plant Health Agency (APHA) for England and Wales.",
+      "whatChanged": [
+        "How to get and maintain an animal gathering licence from the Animal and Plant Health Agency (APHA) for England and Wales."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-08T10:00:03.000Z",
+      "updatedAt": "2026-12-08T10:00:03.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9a501048550a8e98",
+      "slug": "science-health-climate-s-cluster-9a501048550a8e98",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Mental health support for British nationals in Spain",
+      "deck": "Information about support for British nationals experiencing mental health difficulties in Spain.",
+      "whatChanged": [
+        "Information about support for British nationals experiencing mental health difficulties in Spain."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-07T09:30:17.000Z",
+      "updatedAt": "2026-12-07T17:18:08.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-e81af2ef52b7b43e",
+      "slug": "policy-geopolitics-s-cluster-e81af2ef52b7b43e",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "The United Kingdom remains committed to a lasting diplomatic solution that ensures Iran never develops or acquires a nuclear weapon: UK statement at the UN S...",
+      "deck": "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on Iran.",
+      "whatChanged": [
+        "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on Iran."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-07T21:52:42.000Z",
+      "updatedAt": "2026-12-07T21:52:42.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-4bf30dd7180917b2",
+      "slug": "policy-geopolitics-s-cluster-4bf30dd7180917b2",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "St Helena, Ascension and Tristan da Cunha travel advice",
+      "deck": "FCDO travel advice for St Helena, Ascension and Tristan da Cunha. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for St Helena, Ascension and Tristan da Cunha. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-07T16:27:43.000Z",
+      "updatedAt": "2026-12-07T16:27:43.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-17cbf4ea1ce27a42",
+      "slug": "policy-geopolitics-s-cluster-17cbf4ea1ce27a42",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Myanmar must now take responsibility for its actions and implement the ICJ's judgment: UK statement at the UN Security Council",
+      "deck": "Statement by The Rt Hon Baroness Winterton, Parliamentary Under-Secretary of State for Indo-Pacific and Small Island Developing States, at the UN Security Council meeting on Myanmar.",
+      "whatChanged": [
+        "Statement by The Rt Hon Baroness Winterton, Parliamentary Under-Secretary of State for Indo-Pacific and Small Island Developing States, at the UN Security Council meeting on Myanmar."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-07T16:25:29.000Z",
+      "updatedAt": "2026-12-07T16:25:29.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-037b229c95c178bb",
+      "slug": "technology-ai-s-cluster-037b229c95c178bb",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+      "deck": "European Commission Press release Brussels, 08 Dec 2026 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 08 Dec 2026 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-07T23:00:00.000Z",
+      "updatedAt": "2026-12-07T23:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-01c9cc709f088a61",
+      "slug": "technology-ai-s-cluster-01c9cc709f088a61",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Transparency data: Defra: spend control data for January to March 2026",
+      "deck": "Centrally approved new spending on property, advertising, consultancy, technology and recruitment.",
+      "whatChanged": [
+        "Centrally approved new spending on property, advertising, consultancy, technology and recruitment."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-07T13:53:18.000Z",
+      "updatedAt": "2026-12-07T13:53:18.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-5431c8bdeb187e11",
+      "slug": "technology-ai-s-cluster-5431c8bdeb187e11",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Transparency data: Defra: spend control data for April to June 2025",
+      "deck": "Centrally approved new spending on property, advertising, consultancy, technology and recruitment.",
+      "whatChanged": [
+        "Centrally approved new spending on property, advertising, consultancy, technology and recruitment."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-07T13:41:22.000Z",
+      "updatedAt": "2026-12-07T13:52:42.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9c572083bdfcdc1c",
+      "slug": "sports-s-cluster-9c572083bdfcdc1c",
+      "topic": "sports",
+      "reportingType": "official",
+      "headline": "Form: GEN02: Sam data fix request",
+      "deck": "Request a correction to data incorrectly entered into Sam, APHA's online system for submitting tuberculosis (TB) test results.",
+      "whatChanged": [
+        "Request a correction to data incorrectly entered into Sam, APHA's online system for submitting tuberculosis (TB) test results."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-08T10:00:03.000Z",
+      "updatedAt": "2026-12-08T10:00:03.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-11e5f94076b63271",
+      "slug": "sports-s-cluster-11e5f94076b63271",
+      "topic": "sports",
+      "reportingType": "official",
+      "headline": "Submit tuberculosis (TB) test results using Sam",
+      "deck": "Use Sam to submit TB test results online if you are an Official Veterinarian (OV) or Approved TB Tester (ATT).",
+      "whatChanged": [
+        "Use Sam to submit TB test results online if you are an Official Veterinarian (OV) or Approved TB Tester (ATT)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-07T12:22:07.000Z",
+      "updatedAt": "2026-12-07T12:22:07.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-818ab1bfc27be05d",
+      "slug": "business-economy-s-cluster-818ab1bfc27be05d",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Accredited official statistics: Quarterly UK eggs statistics (data to December 2027)",
+      "deck": "This release presents quarterly information on the numbers of eggs packed in packing stations (which covers the vast majority of total eggs produced), usage and farm-gate egg prices in the United Kingdom. It also includes monthly informa...",
+      "whatChanged": [
+        "This release presents quarterly information on the numbers of eggs packed in packing stations (which covers the vast majority of total eggs produced), usage and farm-gate egg prices in the United Kingdom. It also includes monthly information on the trade in eggs and egg products."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-07T12:23:08.000Z",
+      "updatedAt": "2026-12-07T12:24:38.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-178094d98c3654f9",
+      "slug": "business-economy-s-cluster-178094d98c3654f9",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Research: UK software market analysis",
+      "deck": "An analysis of the UK software market, including details of the number and type of firms within the sector and the products and services they offer.",
+      "whatChanged": [
+        "An analysis of the UK software market, including details of the number and type of firms within the sector and the products and services they offer."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dsit"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-18T16:25:41.000Z",
+      "updatedAt": "2026-11-18T16:25:41.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-8172cbf82efc0d39",
+      "slug": "business-economy-s-cluster-8172cbf82efc0d39",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Accredited official statistics: Economic Estimates: Digital Sector Regional Gross Value Added (2010 to 2024)",
+      "deck": "Accredited Official Statistics estimating the contribution of the Digital Sector to the UK economy and each UK International Territorial Level 1 (ITL1) region, measured by Gross Value Added (GVA).",
+      "whatChanged": [
+        "Accredited Official Statistics estimating the contribution of the Digital Sector to the UK economy and each UK International Territorial Level 1 (ITL1) region, measured by Gross Value Added (GVA)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dsit"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-26T09:30:18.000Z",
+      "updatedAt": "2026-11-26T09:30:18.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9dd08e2d940ec5ac",
+      "slug": "culture-entertainment-s-cluster-9dd08e2d940ec5ac",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Speech by Commissioner Lahbib at the Access City Awards",
+      "deck": "European Commission Speech Brussels, 04 Dec 2026 Welcome to this day of celebration. Today is about you and what your cities have achieved. On your way in this morning, maybe you used a ramp or took the lift. ...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 04 Dec 2026 Welcome to this day of celebration. Today is about you and what your cities have achieved. On your way in this morning, maybe you used a ramp or took the lift. ..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T09:50:04.000Z",
+      "updatedAt": "2026-12-04T09:50:04.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-b09a9a70e00e1257",
+      "slug": "culture-entertainment-s-cluster-b09a9a70e00e1257",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Britain backs super batteries and first pumped hydro in 40 years",
+      "deck": "First new pumped hydro since 1984 and state-of the art batteries to help Britain store more of its clean, cheap, homegrown power.",
+      "whatChanged": [
+        "First new pumped hydro since 1984 and state-of the art batteries to help Britain store more of its clean, cheap, homegrown power."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T07:55:49.000Z",
+      "updatedAt": "2026-12-04T07:55:49.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fa4cf99c9068a1a5",
+      "slug": "culture-entertainment-s-cluster-fa4cf99c9068a1a5",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Madrid wins 2027 Access City Award for leading the way in accessibility for persons with disabilities",
+      "deck": "European Commission Press release Brussels, 04 Dec 2026 Madrid, Spain's capital, won the 2027 Access City Award, for its outstanding efforts to make the city accessible for persons with disabilities, backed by significant planning and in...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 04 Dec 2026 Madrid, Spain's capital, won the 2027 Access City Award, for its outstanding efforts to make the city accessible for persons with disabilities, backed by significant planning and investment. Through its Accessibility 3.0 model and Strategic Plan for Universal Accessibility, Madrid embeds accessibility across municipal policies and services with a dedicated department to oversee coordination. The city invested almost €1 billion in accessibility between 2020 and 2025."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T09:15:30.000Z",
+      "updatedAt": "2026-12-04T09:15:30.000Z",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "european-commission-press-corner",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Video message by President von der Leyen at the 2026 Agri-Food Days",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2723",
+      "sourceType": "official",
+      "publishedAt": "2026-12-02T17:38:44.000Z"
+    },
+    {
+      "id": "uk-defra",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Animal gatherings: licences",
+      "url": "https://www.gov.uk/guidance/get-a-licence-to-hold-an-animal-gathering",
+      "sourceType": "official",
+      "publishedAt": "2026-12-07T12:22:07.000Z"
+    },
+    {
+      "id": "fcdo",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "The Gambia travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/the-gambia",
+      "sourceType": "official",
+      "publishedAt": "2026-12-04T16:59:06.000Z"
+    },
+    {
+      "id": "uk-desnz",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Accredited official statistics: Weekly road fuel prices",
+      "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
+      "sourceType": "official",
+      "publishedAt": "2026-12-03T09:00:03.000Z"
+    },
+    {
+      "id": "uk-dhsc",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: 2026 resident doctors deal: implementation update",
+      "url": "https://www.gov.uk/government/publications/2026-resident-doctors-deal-implementation-update",
+      "sourceType": "official",
+      "publishedAt": "2026-11-28T06:00:00.000Z"
+    },
+    {
+      "id": "uk-dsit",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: GDS Responsible AI Advisory Panel: meeting summaries",
+      "url": "https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries",
+      "sourceType": "official",
+      "publishedAt": "2026-10-27T14:13:22.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
