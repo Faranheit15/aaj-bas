@@ -25,6 +25,7 @@ describe("editionJsonSchema", () => {
       "estimatedMinutes",
       "interestPools",
       "publishedAt",
+      "reviewMode",
       "schemaVersion",
       "sources",
       "status",

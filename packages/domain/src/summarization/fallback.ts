@@ -94,17 +94,13 @@ export class DeterministicFallbackSummarizer implements StorySummarizer {
       "Developing news story from verified sources",
     );
 
-    const firstDesc =
-      cluster.items.find(
-        (i) =>
-          sourcePermitsUse(
-            i.sourceId,
-            "supplied-description",
-            input.sourceRegistry,
-          ) &&
-          i.description &&
-          i.description.trim().length >= 20,
-      )?.description || "";
+    const firstDesc = sourcePermitsUse(
+      cluster.primaryItem.sourceId,
+      "supplied-description",
+      input.sourceRegistry,
+    )
+      ? (cluster.primaryItem.description ?? "")
+      : "";
     const deck = ensureLength(
       firstDesc || baseTitle,
       10,
@@ -135,11 +131,12 @@ export class DeterministicFallbackSummarizer implements StorySummarizer {
     }
 
     const distinctSources = Array.from(
-      new Set(
-        cluster.sources.length > 0
+      new Set([
+        cluster.primaryItem.sourceId,
+        ...(cluster.sources.length > 0
           ? cluster.sources
-          : cluster.items.map((i) => i.sourceId),
-      ),
+          : cluster.items.map((i) => i.sourceId)),
+      ]),
     ).filter(Boolean);
     const sourceIds = (
       distinctSources.length > 0

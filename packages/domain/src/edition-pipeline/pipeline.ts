@@ -81,7 +81,10 @@ export async function generateDraftEditionPipeline(
   }
 
   // 3. Story Clustering
-  const clusters = clusterFeedItems(normalizedItems);
+  const clusters = clusterFeedItems(normalizedItems).flatMap((cluster) => {
+    const eligible = clusterForGeneratedSummary(cluster, input.sourceRegistry);
+    return eligible ? [eligible] : [];
+  });
 
   // 4. Candidate Ranking and Composition
   const rankingResult = rankAndComposeCandidates(clusters, {
@@ -159,105 +162,60 @@ export async function generateDraftEditionPipeline(
 
   const allStories = [...coreStories, ...poolStories];
 
-  // 6. Source References Resolution
-  const citedSourceIds = new Set<string>();
-  for (const s of allStories) {
-    for (const src of s.sourceIds) {
-      citedSourceIds.add(src);
-    }
-  }
-
-  const sourceReferences: SourceReference[] = [];
-  for (const sourceId of citedSourceIds) {
-    const registrySource = input.sourceRegistry?.sources.find(
-      (s) => s.id === sourceId,
-    );
-
-    const matchingItems = normalizedItems.filter(
-      (item) => item.sourceId === sourceId && item.publishedAt,
-    );
-    let resolvedPublishedAt = nowIso;
-    if (matchingItems.length > 0) {
-      const minMs = Math.min(
-        ...matchingItems
-          .map((item) =>
-            item.publishedAt === null
-              ? Number.NaN
-              : Date.parse(item.publishedAt),
-          )
-          .filter(Number.isFinite),
-      );
-      if (Number.isFinite(minMs)) {
-        resolvedPublishedAt = new Date(minMs).toISOString();
+  // 6. Resolve citations to articles in the actual story cluster, not to the
+  // first item from that publisher elsewhere in the day's feeds.
+  const sourceReferences = new Map<string, SourceReference>();
+  const citedStories = allStories.map((story) => {
+    const cluster = clusterByStoryId.get(story.id);
+    const sourceIds = story.sourceIds.map((feedId) => {
+      const item =
+        cluster?.primaryItem.sourceId === feedId
+          ? cluster.primaryItem
+          : cluster?.items.find((entry) => entry.sourceId === feedId);
+      if (!item?.url) {
+        throw new Error(`Story ${story.id} has no article link for ${feedId}`);
       }
-    }
-
-    const clusterItemWithSource = normalizedItems.find(
-      (item) => item.sourceId === sourceId,
-    );
-
-    const resolvedUrl =
-      clusterItemWithSource?.url ||
-      registrySource?.siteUrl ||
-      registrySource?.feedUrl ||
-      "https://example.com/source";
-
-    const resolvedPublisher =
-      registrySource?.publisher || formatSourceIdToName(sourceId);
-
-    const resolvedTitle =
-      clusterItemWithSource?.title || `Reporting from ${resolvedPublisher}`;
-
-    const resolvedSourceType =
-      registrySource?.sourceType === "official" ||
-      registrySource?.sourceType === "primary" ||
-      registrySource?.sourceType === "research" ||
-      registrySource?.sourceType === "publisher"
-        ? registrySource.sourceType
-        : ("publisher" as const);
-
-    const resolvedAttribution =
-      registrySource !== undefined && "attribution" in registrySource
-        ? registrySource.attribution
-        : undefined;
-    const resolvedTermsUrl =
-      registrySource !== undefined && "termsUrl" in registrySource
-        ? registrySource.termsUrl
-        : undefined;
-    const resolvedLicenseUrl =
-      registrySource !== undefined && "licenseUrl" in registrySource
-        ? registrySource.licenseUrl
-        : undefined;
-    const citedItems = [...clusterByStoryId.values()]
-      .flatMap((cluster) => cluster.items)
-      .filter((item) => item.sourceId === sourceId);
-    const resolvedAuthors = [
-      ...new Set(
-        citedItems.flatMap((item) =>
-          item.author === undefined || item.author.trim() === ""
-            ? []
-            : [item.author],
-        ),
-      ),
-    ].slice(0, 10);
-
-    sourceReferences.push({
-      id: sourceId,
-      publisher: resolvedPublisher,
-      title: resolvedTitle,
-      url: resolvedUrl,
-      sourceType: resolvedSourceType,
-      publishedAt: resolvedPublishedAt,
-      ...(resolvedAttribution === undefined
-        ? {}
-        : { attribution: resolvedAttribution }),
-      ...(resolvedAuthors.length === 0 ? {} : { authors: resolvedAuthors }),
-      ...(resolvedTermsUrl === undefined ? {} : { termsUrl: resolvedTermsUrl }),
-      ...(resolvedLicenseUrl === undefined
-        ? {}
-        : { licenseUrl: resolvedLicenseUrl }),
+      const key = JSON.stringify([feedId, item.url]);
+      const existing = sourceReferences.get(key);
+      if (existing) return existing.id;
+      const registrySource = input.sourceRegistry?.sources.find(
+        (source) => source.id === feedId,
+      );
+      const sourceType = registrySource?.sourceType;
+      const id = `article-${sourceReferences.size + 1}`;
+      sourceReferences.set(key, {
+        id,
+        publisher: registrySource?.publisher ?? formatSourceIdToName(feedId),
+        title: item.title,
+        url: item.url,
+        publishedAt: item.publishedAt ?? story.firstPublishedAt,
+        sourceType:
+          sourceType === "official" ||
+          sourceType === "primary" ||
+          sourceType === "research"
+            ? sourceType
+            : "publisher",
+        ...(registrySource &&
+        "attribution" in registrySource &&
+        registrySource.attribution
+          ? { attribution: registrySource.attribution }
+          : {}),
+        ...(item.author ? { authors: [item.author] } : {}),
+        ...(registrySource &&
+        "termsUrl" in registrySource &&
+        registrySource.termsUrl
+          ? { termsUrl: registrySource.termsUrl }
+          : {}),
+        ...(registrySource &&
+        "licenseUrl" in registrySource &&
+        registrySource.licenseUrl
+          ? { licenseUrl: registrySource.licenseUrl }
+          : {}),
+      });
+      return id;
     });
-  }
+    return { ...story, sourceIds };
+  });
 
   // Calculate estimated reading minutes (PRD section 5.1: 220 words per minute over visible stories)
   const countStoryVisibleWords = (story: Story) => {
@@ -295,8 +253,8 @@ export async function generateDraftEditionPipeline(
     estimatedMinutes,
     coreStoryIds: coreStories.map((s) => s.id),
     interestPools,
-    stories: allStories,
-    sources: sourceReferences,
+    stories: citedStories,
+    sources: [...sourceReferences.values()],
     correctionNotes: [],
   };
 
@@ -330,7 +288,9 @@ export async function generateDraftEditionPipeline(
     text: editionSourceText,
   });
 
-  const distinctPublishers = new Set(sourceReferences.map((s) => s.publisher));
+  const distinctPublishers = new Set(
+    [...sourceReferences.values()].map((s) => s.publisher),
+  );
 
   const diagnostics = {
     editionDate,
@@ -350,7 +310,7 @@ export async function generateDraftEditionPipeline(
   const hasBlockingIssues =
     !factualReport.passed || hasBlockingValidationFindings;
 
-  const isPublishable = !hasBlockingIssues;
+  const isPublishable = !hasBlockingIssues && editionValidation.publishable;
 
   const summaryMarkdown = formatDraftEditionSummaryMarkdown({
     edition: validatedEdition,

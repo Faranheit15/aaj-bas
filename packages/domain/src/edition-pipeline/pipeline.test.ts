@@ -66,7 +66,7 @@ describe("Draft edition generation pipeline (AB-701)", () => {
       ),
     ).toEqual([]);
     expect(result.hasBlockingIssues).toBe(false);
-    expect(result.isPublishable).toBe(true);
+    expect(result.isPublishable).toBe(false); // Fixtures use reserved hosts.
 
     // Markdown summary preview contains required sections
     expect(result.summaryMarkdown).toContain(
@@ -354,8 +354,10 @@ describe("Draft edition generation pipeline (AB-701)", () => {
     expect(storyText).not.toContain("must never be used");
     expect(storyText).toContain("permitted description");
     const summarySource = result.edition.sources.find(
-      (source) => source.id === "summary-source",
+      (source) => source.publisher === "Summary Source",
     );
+    expect(summarySource?.url).toBe("https://summary-source.example/story");
+    expect(result.edition.stories[0]?.sourceIds).toEqual([summarySource?.id]);
     expect(summarySource?.attribution).toBe("Summary Source");
     expect(summarySource?.authors).toEqual(["Summary Author"]);
     expect(summarySource?.termsUrl).toBe(
