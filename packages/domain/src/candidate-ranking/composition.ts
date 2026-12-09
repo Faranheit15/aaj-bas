@@ -46,13 +46,21 @@ export function composeEditionCandidates(
   const allRanked: RankedStoryCandidate[] = [];
 
   const coreTopicCounts: Partial<Record<TopicSlug, number>> = {};
-  const corePublisherCounts: Record<string, number> = {};
+  const corePublisherCounts = new Map<string, number>();
+  const publisherBySource = new Map(
+    options?.sourceRegistry?.sources.map((source) => [
+      source.id,
+      source.publisher,
+    ]),
+  );
 
   // 1. Core Selection Pass (Greedy with hard diversity constraints)
   for (const candidate of scoredCandidates) {
     const currentTopicCount = coreTopicCounts[candidate.topic] ?? 0;
-    const currentPublisherCount =
-      corePublisherCounts[candidate.primarySourceId] ?? 0;
+    const publisher =
+      publisherBySource.get(candidate.primarySourceId) ??
+      candidate.primarySourceId;
+    const currentPublisherCount = corePublisherCounts.get(publisher) ?? 0;
 
     if (coreCandidates.length < coreStoryCount) {
       if (currentTopicCount >= maxCoreStoriesPerTopic) {
@@ -89,8 +97,7 @@ export function composeEditionCandidates(
         };
         coreCandidates.push(selectedCandidate);
         coreTopicCounts[candidate.topic] = currentTopicCount + 1;
-        corePublisherCounts[candidate.primarySourceId] =
-          currentPublisherCount + 1;
+        corePublisherCounts.set(publisher, currentPublisherCount + 1);
         allRanked.push(selectedCandidate);
       }
     } else {
@@ -135,7 +142,7 @@ export function composeEditionCandidates(
     rejectedCandidates.push(candidate);
   }
 
-  const distinctPublishers = Object.keys(corePublisherCounts).length;
+  const distinctPublishers = corePublisherCounts.size;
   const topicDistribution: Record<TopicSlug, number> = {
     india: coreTopicCounts.india ?? 0,
     world: coreTopicCounts.world ?? 0,

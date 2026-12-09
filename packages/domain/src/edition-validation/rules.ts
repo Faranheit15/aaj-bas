@@ -174,7 +174,9 @@ export const EDITION_RULES: readonly EditionRule[] = [
         return [];
       }
       return edition.stories.flatMap((story, index) =>
-        story.reviewed
+        story.reviewed ||
+        (edition.reviewMode === "automated" &&
+          story.generatedBy === "deterministic-fallback")
           ? []
           : [
               {
@@ -225,7 +227,12 @@ export const EDITION_RULES: readonly EditionRule[] = [
       edition.stories.flatMap((story, index) => {
         const hasModel = story.generatedBy !== undefined;
         const hasPrompt = story.promptVersion !== undefined;
-        if (hasModel === hasPrompt) {
+        if (
+          hasModel === hasPrompt ||
+          (edition.reviewMode === "automated" &&
+            story.generatedBy === "deterministic-fallback" &&
+            !hasPrompt)
+        ) {
           return [];
         }
         return [

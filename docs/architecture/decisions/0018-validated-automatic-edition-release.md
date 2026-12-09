@@ -1,0 +1,57 @@
+# ADR-0018: Validated automatic edition release
+
+## Status
+
+Proposed. Supersedes ADR-0016's mandatory per-edition review only for the
+deterministic, validated lane described here; enabling the repository variable
+records the maintainer's rollout decision.
+
+## Decision
+
+Use the same public GitHub Actions, Bun, versioned JSON and Cloudflare Pages
+direct uploads. No new service, model, token, runtime or paid dependency.
+At 06:00 IST the default branch can build the current day's edition from
+reviewed feeds using only deterministic source text and explicitly mark it as
+not human reviewed. The automatic lane never calls Workers AI. The existing
+draft workflow remains available for human-edited and model-generated drafts.
+
+Factual support, citations taken from each actual article, source permissions,
+freshness, structural/content validation, the production build and smoke tests
+must pass. Failed or undersupplied runs do not archive or deploy a candidate.
+The last successfully deployed edition stays available. There is no synthetic
+backfill of missing days and no relaxation of the story/publisher criteria.
+
+Keep protected `develop` for reviewed code and manual editorial overrides.
+The release job appends one validated dated JSON to `edition-archive`, never
+rewrites dated files, force pushes, or pushes to `develop`. CI/CD overlays
+only dated edition JSON, with a checked-in edition taking precedence for
+manual corrections. The automatic workflow calls the same CI/CD workflow
+rather than assuming a push by `GITHUB_TOKEN` triggers CI. It deploys only the
+reader and smoke-tests the production alias for the exact date. Normal code
+deployments include the same archive, so they cannot discard auto editions.
+
+## Rollout, recovery and cost
+
+1. Merge this code through normal check, E2E and code-owner review.
+2. On `develop`, dispatch **Automatic Daily Edition** with **dry run** enabled.
+   Check the step summary. A dry run produces only a short-lived artifact.
+3. To enable unattended publishing, set the Actions repository variable
+   `AUTO_PUBLISH_EDITIONS=true`. This disables the old scheduled draft job,
+   not its manual trigger. Dispatch with dry run off to verify the production
+   release, or wait for the next daily run. Existing Cloudflare credentials and
+   the production environment must permit the reader deployment.
+4. To pause, unset the variable. To withdraw or correct an automated edition,
+   disable automatic publishing during the incident, use a reviewed commit to
+   correct/remove the dated file on the archive branch (or override with a
+   proper versioned correction in develop), and redeploy known-good content
+   through normal CI. Use Cloudflare Pages rollback for an immediate incident;
+   correct the archive before the next deployment so it cannot reintroduce the
+   withdrawn file. Archive Git history preserves the old bytes.
+5. Production smoke failure after an upload is an operational incident, not a
+   claim of automatic rollback. Verify the alias, use the existing rollback
+   runbook if necessary, and retry only after checking the archived edition.
+
+GitHub Actions and Cloudflare Pages usage still count against their existing
+free-tier limits; no new resource or billing setting is required. Current
+source diversity might prevent some editions from passing; add only reviewed
+sources with adequate editorial permissions rather than lowering the gates.

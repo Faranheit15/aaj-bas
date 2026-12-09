@@ -11,6 +11,7 @@ import { editionIndexSchema, editionSchema } from "@aaj-bas/schemas";
 
 interface SmokeCliOptions {
   baseUrl?: string;
+  expectedDate?: string;
   dirPath?: string;
   timeoutMs: number;
 }
@@ -29,6 +30,9 @@ function parseCliArgs(args: string[]): SmokeCliOptions {
       i += 1;
     } else if (arg?.startsWith("--url=")) {
       options.baseUrl = arg.slice("--url=".length).replace(/\/$/, "");
+    } else if (arg === "--expect-date" && nextArg !== undefined) {
+      options.expectedDate = nextArg;
+      i += 1;
     } else if (arg === "--dir" && nextArg !== undefined) {
       options.dirPath = nextArg;
       i += 1;
@@ -51,6 +55,7 @@ Smoke tests deployed or staged edition content.
 Options:
   --url <baseUrl>       Base URL of deployed web reader (e.g. https://aaj-bas-web.pages.dev)
   --dir <path>          Local build directory to test (default: apps/web/dist)
+  --expect-date <date>     Fail unless the expected date is latest
   --help, -h            Show this help message
 `);
   process.exit(0);
@@ -101,6 +106,15 @@ export async function runSmokeTest(options: SmokeCliOptions): Promise<{
   checks.push(
     `✅ Index verified: contentSet=${index.contentSet}, latest=${index.latest ?? "none"}`,
   );
+
+  if (
+    options.expectedDate !== undefined &&
+    index.latest !== options.expectedDate
+  ) {
+    throw new Error(
+      `Expected latest edition ${options.expectedDate}, got ${index.latest ?? "none"}`,
+    );
+  }
 
   if (index.latest === null) {
     checks.push(

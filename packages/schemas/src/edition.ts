@@ -59,6 +59,8 @@ export const editionSchema = z
     editionVersion: z.int().min(1),
 
     status: editionStatusSchema,
+    /** When present, rules checked source-derived text; no editor reviewed it. */
+    reviewMode: z.literal("automated").optional(),
     publishedAt: timestampSchema,
     updatedAt: timestampSchema,
 
@@ -201,7 +203,12 @@ export const editionSchema = z
         }
       }
 
-      if (edition.status === "published" && !story.reviewed) {
+      if (
+        edition.status === "published" &&
+        !story.reviewed &&
+        (edition.reviewMode !== "automated" ||
+          story.generatedBy !== "deterministic-fallback")
+      ) {
         ctx.addIssue({
           code: "custom",
           path: ["stories"],

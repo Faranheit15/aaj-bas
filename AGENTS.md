@@ -663,7 +663,7 @@ When summarization is implemented, model output must be:
 4. checked against source inputs;
 5. mapped to supporting sources;
 6. blocked on validation failure;
-7. human-reviewed until an approved milestone changes that rule.
+7. human-reviewed, except deterministic source-only editions under ADR-0018.
 
 The model must never invent content merely to satisfy a UI layout.
 
@@ -1339,6 +1339,8 @@ merge
   ↓
 publish
 ```
+
+ADR-0018 permits unattended releases only of validated deterministic editions.
 
 Validation failure must never be converted into automatic success.
 

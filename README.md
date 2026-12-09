@@ -111,6 +111,15 @@ bun run golden:evaluate     # Evaluate summarizer against factual grounding gold
 bun run edition:smoke       # Smoke-test staged production edition bundle
 ```
 
+## Automatic daily release
+
+[ADR-0018](docs/architecture/decisions/0018-validated-automatic-edition-release.md)
+describes the opt-in daily release. It keeps the existing Pages reader and Git
+archive, uses no model calls, and publishes only fresh, validated editions.
+Failed checks leave the last live edition alone. Human-edited drafts still go
+through the ordinary review path. Start with a dry run on `develop`; enable
+`AUTO_PUBLISH_EDITIONS` only after validating the rollout.
+
 ## Deployment
 
 Pull requests and pushes to `develop` run the full CI suite. Because both deploy jobs depend on the `check` job, a blocking validation finding stops a deployment before it starts. A successful push to `develop` deploys `apps/web` and then `apps/landing` to Cloudflare Pages; the landing CTA is built with the reader's stable production URL, so rolling the reader back changes what the CTA serves. The one-time Cloudflare project and GitHub secret setup is documented in the [Cloudflare Pages deployment runbook](docs/runbooks/cloudflare-pages-deployment.md).

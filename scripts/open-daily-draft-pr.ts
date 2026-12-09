@@ -11,6 +11,7 @@
 
 import {
   type DailyDraftPrOptions,
+  type DraftEditionPipelineResult,
   type EditionPipelineInput,
   type IngestionDiagnostics,
   type NormalizedFeedItem,
@@ -59,6 +60,7 @@ function runCommand(command: string, args: string[]): string {
 
 export async function runDailyDraftWorkflow(
   options: DailyDraftPrOptions,
+  sourceWindow?: { readonly earliest: number; readonly latest: number },
 ): Promise<{
   success: boolean;
   branchName: string;
@@ -66,6 +68,7 @@ export async function runDailyDraftWorkflow(
   hasBlockingIssues: boolean;
   editionPath: string;
   summaryPath: string;
+  result: DraftEditionPipelineResult;
 }> {
   const fixtureModeUsageError = getFixtureModeUsageError(options);
   if (fixtureModeUsageError) {
@@ -246,7 +249,17 @@ export async function runDailyDraftWorkflow(
   // 4. Run pipeline
   const pipelineInput: EditionPipelineInput = {
     date: options.date,
-    normalizedItems,
+    normalizedItems: sourceWindow
+      ? normalizedItems.filter((item) => {
+          const timestamp = item.publishedAt
+            ? Date.parse(item.publishedAt)
+            : Number.NaN;
+          return (
+            timestamp >= sourceWindow.earliest &&
+            timestamp <= sourceWindow.latest
+          );
+        })
+      : normalizedItems,
     sourceRegistry,
     ingestionDiagnostics,
     summarizer,
@@ -293,6 +306,7 @@ export async function runDailyDraftWorkflow(
       hasBlockingIssues: result.hasBlockingIssues,
       editionPath,
       summaryPath,
+      result,
     };
   }
 
@@ -407,6 +421,7 @@ export async function runDailyDraftWorkflow(
     hasBlockingIssues: result.hasBlockingIssues,
     editionPath,
     summaryPath,
+    result,
   };
 }
 
@@ -434,4 +449,4 @@ async function main(): Promise<void> {
   }
 }
 
-void main();
+if ((import.meta as ImportMeta & { main?: boolean }).main) void main();
