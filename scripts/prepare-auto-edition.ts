@@ -131,12 +131,7 @@ async function main() {
   });
   const summaryPath = process.env.GITHUB_STEP_SUMMARY;
   if (summaryPath) {
-    const file = Bun.file(summaryPath);
-    const previous = (await file.exists()) ? await file.text() : "";
-    await Bun.write(
-      summaryPath,
-      `${previous}\n${outcome.result.summaryMarkdown}\n`,
-    );
+    await Bun.write(summaryPath, outcome.result.summaryMarkdown);
   }
   const candidate = prepareAutoEdition(outcome.result, now);
   await Bun.write(outPath, `${JSON.stringify(candidate, null, 2)}\n`);
