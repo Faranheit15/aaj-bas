@@ -16,6 +16,7 @@ else
   if [[ "$status" != 2 ]]; then exit "$status"; fi
   base=$(git rev-parse HEAD)
 fi
+checkout=$PWD
 git worktree add --detach "$RUNNER_TEMP/edition-archive" "$base"
 cd "$RUNNER_TEMP/edition-archive"
 if [[ -f "$target" ]]; then
@@ -27,4 +28,4 @@ cp "$RUNNER_TEMP/edition/$EDITION_DATE.json" "$target"
 git add -- "$target"
 git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
   commit -m "content: archive automatic edition $EDITION_DATE"
-git push origin "HEAD:$archive_ref"
+git -C "$checkout" push origin "$(git rev-parse HEAD):$archive_ref"

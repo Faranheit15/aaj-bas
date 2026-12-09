@@ -126,7 +126,9 @@ Pull requests and pushes to `develop` run the full CI suite. Because both deploy
 
 Editions reach a reader through a publish gate. The reader's build stages only publishable editions, and the `deploy-web` job then re-runs `bun run content:validate --publish` over the staged bytes — the files about to be uploaded, not the archive they came from — so a defect in the staging script cannot publish content the validator would refuse.
 
-**No edition is publishable today.** The only edition authored in repository history is development sample data, whose every source host is a reserved `.invalid` domain, so a production build stages zero editions and the deployed reader shows its no-edition state. That is the intended outcome, not a failure: nothing invented reaches a reader, and the state disappears on its own when the first real edition is published.
+Development-only editions (including fixtures pointing at reserved domains)
+are withheld. If no edition passes the production gate, the reader displays its
+no-edition state rather than serving sample data.
 
 `develop` is protected. Reaching it takes a pull request with a passing `check` job and an approval from a code owner; the maintainer keeps an administrative bypass, because GitHub does not allow approving your own pull request. The ruleset is version-controlled in [`docs/runbooks/develop-ruleset.json`](docs/runbooks/develop-ruleset.json) and applied as described in the [contributions and branch protection runbook](docs/runbooks/contributions-and-branch-protection.md).
 

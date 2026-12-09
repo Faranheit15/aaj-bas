@@ -4,7 +4,6 @@ import {
   parseDailyDraftPrArgs,
   validateEdition,
 } from "@aaj-bas/domain";
-import { appendFile } from "node:fs/promises";
 import { type Edition, editionSchema } from "@aaj-bas/schemas";
 import { runDailyDraftWorkflow } from "./open-daily-draft-pr";
 
@@ -132,7 +131,12 @@ async function main() {
   });
   const summaryPath = process.env.GITHUB_STEP_SUMMARY;
   if (summaryPath) {
-    await appendFile(summaryPath, `${outcome.result.summaryMarkdown}\n`);
+    const file = Bun.file(summaryPath);
+    const previous = (await file.exists()) ? await file.text() : "";
+    await Bun.write(
+      summaryPath,
+      `${previous}\n${outcome.result.summaryMarkdown}\n`,
+    );
   }
   const candidate = prepareAutoEdition(outcome.result, now);
   await Bun.write(outPath, `${JSON.stringify(candidate, null, 2)}\n`);
