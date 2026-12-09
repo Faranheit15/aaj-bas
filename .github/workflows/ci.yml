@@ -81,15 +81,12 @@ jobs:
         uses: actions/cache@v6
         with:
           path: ~/.cache/ms-playwright
-          key: playwright-${{ runner.os }}-${{ hashFiles('bun.lock') }}
-      # `bunx`, never the npm runner. `scripts/check-package-manager.sh` fails
-      # the build on that runner's name anywhere in a tracked file, and every
-      # upstream Playwright document uses it (AGENTS.md section 8, ADR-0010).
-      #
-      # `--only-shell` fetches the headless shell rather than full Chromium,
-      # which is what `playwright.config.ts` names as its channel. The suite
-      # renders nothing and reads no screenshot.
-      - run: bunx playwright install chromium --only-shell
+          key: playwright-workspace-${{ runner.os }}-${{ hashFiles('bun.lock') }}
+      # Use the locked runner from the web workspace. Running bunx at the
+      # root can install a newer browser than the workspace runner can open.
+      - name: Install the web workspace's Chromium revision
+        working-directory: apps/web
+        run: node node_modules/@playwright/test/cli.js install chromium --only-shell
       - run: bun run e2e
 
   deploy-web:
