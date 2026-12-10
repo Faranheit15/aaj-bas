@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "editionVersion": 1,
+  "status": "published",
+  "reviewMode": "automated",
+  "publishedAt": "2026-12-10T08:00:13.414Z",
+  "updatedAt": "2026-12-10T08:00:13.414Z",
+  "estimatedMinutes": 4,
+  "coreStoryIds": [
+    "s-cluster-35430822fc6bd15e",
+    "s-cluster-b994b1e9581e367d",
+    "s-cluster-fd39a38f916d6ead",
+    "s-cluster-36c8c35197debc76",
+    "s-cluster-f2f0730a0239e738",
+    "s-cluster-67c287bb2677ee57",
+    "s-cluster-9db8a02d93fa5261",
+    "s-cluster-9db8a12d93fa5414"
+  ],
+  "interestPools": {
+    "science-health-climate": [
+      "s-cluster-f2be52f0abf0e7a6",
+      "s-cluster-3a66847fd3a8c6b2",
+      "s-cluster-1d78bcd6222c9ca8"
+    ],
+    "policy-geopolitics": [
+      "s-cluster-0485c86d0bda3ebd",
+      "s-cluster-9db51d2d93f73df1",
+      "s-cluster-d15c98ccd161f2b5"
+    ],
+    "business-economy": [
+      "s-cluster-c00421d2af0b9c11",
+      "s-cluster-81411283b4182cf4",
+      "s-cluster-03749a9c95bc25f5"
+    ]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-35430822fc6bd15e",
+      "slug": "india-s-cluster-35430822fc6bd15e",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "£70 million to boost safety and care for women and babies",
+      "deck": "Government sets out first stage of maternity and neonatal care overhaul to improve safety and tackle inequalities",
+      "whatChanged": [
+        "Government sets out first stage of maternity and neonatal care overhaul to improve safety and tackle inequalities"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-1"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-10T07:40:50.000Z",
+      "updatedAt": "2026-12-10T07:40:50.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-b994b1e9581e367d",
+      "slug": "india-s-cluster-b994b1e9581e367d",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Bird flu (avian influenza): latest situation in England",
+      "deck": "Find out about the latest bird flu situation in England and guidance for bird keepers and the public.",
+      "whatChanged": [
+        "Find out about the latest bird flu situation in England and guidance for bird keepers and the public."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-2"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T18:08:37.000Z",
+      "updatedAt": "2026-12-09T18:08:37.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fd39a38f916d6ead",
+      "slug": "india-s-cluster-fd39a38f916d6ead",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Guidance: Independent review into maternity and neonatal services at University Hospitals Sussex NHS Foundation Trust: terms of reference",
+      "deck": "Terms of reference for the independent investigation into maternity and neonatal services at University Hospitals Sussex NHS Foundation Trust.",
+      "whatChanged": [
+        "Terms of reference for the independent investigation into maternity and neonatal services at University Hospitals Sussex NHS Foundation Trust."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-3"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T14:00:07.000Z",
+      "updatedAt": "2026-12-09T17:44:47.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-36c8c35197debc76",
+      "slug": "policy-geopolitics-s-cluster-36c8c35197debc76",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "South Korea travel advice",
+      "deck": "FCDO travel advice for South Korea. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for South Korea. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-4"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T10:33:38.000Z",
+      "updatedAt": "2026-12-09T19:02:50.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-f2f0730a0239e738",
+      "slug": "policy-geopolitics-s-cluster-f2f0730a0239e738",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "The people of eastern DRC need to see the benefits of diplomacy reflected in their daily lives: UK statement at the UN Security Council",
+      "deck": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on the Democratic Republic of the Congo",
+      "whatChanged": [
+        "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on the Democratic Republic of the Congo"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-5"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T18:42:56.000Z",
+      "updatedAt": "2026-12-09T18:42:56.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-67c287bb2677ee57",
+      "slug": "policy-geopolitics-s-cluster-67c287bb2677ee57",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Corporate report: Statutory security of supply report: 2026",
+      "deck": "Annual report to Parliament on the supply of electricity, gas and oil to meet the demands of consumers in Great Britain.",
+      "whatChanged": [
+        "Annual report to Parliament on the supply of electricity, gas and oil to meet the demands of consumers in Great Britain."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-6"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T15:13:51.000Z",
+      "updatedAt": "2026-12-09T15:13:51.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9db8a02d93fa5261",
+      "slug": "world-s-cluster-9db8a02d93fa5261",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Commissioner Roswall's speech at the event to mark the Second Progress Report of the Team Europe Initiative on Transboundary Water Management in Africa (TEI-...",
+      "deck": "European Commission Speech Abu Dhabi, 09 Dec 2026 Excellencies, Honourable Ministers, Distinguished representatives of the African Union and African Ministers' Council on Water, Dear partners, ladies and g...",
+      "whatChanged": [
+        "European Commission Speech Abu Dhabi, 09 Dec 2026 Excellencies, Honourable Ministers, Distinguished representatives of the African Union and African Ministers' Council on Water, Dear partners, ladies and g..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-7"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T17:03:51.000Z",
+      "updatedAt": "2026-12-09T17:03:51.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9db8a12d93fa5414",
+      "slug": "world-s-cluster-9db8a12d93fa5414",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Commissioner Roswall's speech at the event, ‘Meet the Leader Engagement with Young Water Envoys'",
+      "deck": "European Commission Speech Abu Dhabi, 09 Dec 2026 Dear Global Youth Water Envoys, Ladies and gentlemen, I am delighted to have this chance to meet you. Water is a “super connector”. It connects people to ...",
+      "whatChanged": [
+        "European Commission Speech Abu Dhabi, 09 Dec 2026 Dear Global Youth Water Envoys, Ladies and gentlemen, I am delighted to have this chance to meet you. Water is a “super connector”. It connects people to ..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-8"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T16:54:33.000Z",
+      "updatedAt": "2026-12-09T16:54:33.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-f2be52f0abf0e7a6",
+      "slug": "science-health-climate-s-cluster-f2be52f0abf0e7a6",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: 2026 resident doctors deal: implementation update",
+      "deck": "Progress update on the implementation of the 2026 resident doctors deal.",
+      "whatChanged": [
+        "Progress update on the implementation of the 2026 resident doctors deal."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-9", "article-10"],
+      "sourceCount": 2,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-08T08:51:33.000Z",
+      "updatedAt": "2026-12-09T08:31:44.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3a66847fd3a8c6b2",
+      "slug": "science-health-climate-s-cluster-3a66847fd3a8c6b2",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Minister Frith: speech at Antimicrobial Resistance conference",
+      "deck": "Health Innovation Minister James Frith led the UK delegation at a global ministerial conference on Antimicrobial Resistance (AMR) in Abuja, Nigeria.",
+      "whatChanged": [
+        "Health Innovation Minister James Frith led the UK delegation at a global ministerial conference on Antimicrobial Resistance (AMR) in Abuja, Nigeria."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-11"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T16:29:13.000Z",
+      "updatedAt": "2026-12-09T16:29:13.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1d78bcd6222c9ca8",
+      "slug": "science-health-climate-s-cluster-1d78bcd6222c9ca8",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Medical repatriation companies in the UK",
+      "deck": "List of medical repatriation companies for British nationals who are seriously ill or injured abroad and need medical evacuation to the UK.",
+      "whatChanged": [
+        "List of medical repatriation companies for British nationals who are seriously ill or injured abroad and need medical evacuation to the UK."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-12"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T12:55:09.000Z",
+      "updatedAt": "2026-12-09T12:55:09.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-0485c86d0bda3ebd",
+      "slug": "policy-geopolitics-s-cluster-0485c86d0bda3ebd",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Our shared priority must be to uphold the rules of war, effectively deliver humanitarian assistance, and act before crises become overwhelming: UK statement...",
+      "deck": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN General Assembly Meeting on Strengthening of the coordination of emergency humanitarian assistance",
+      "whatChanged": [
+        "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN General Assembly Meeting on Strengthening of the coordination of emergency humanitarian assistance"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-13"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T18:40:44.000Z",
+      "updatedAt": "2026-12-09T18:40:44.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9db51d2d93f73df1",
+      "slug": "policy-geopolitics-s-cluster-9db51d2d93f73df1",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Speech by Commissioner Kubilius at ASD Brussels Conference 2026",
+      "deck": "European Commission Speech Brussels, 09 Dec 2026 Soon we'll reach the 5th anniversary of the war against Ukraine. And recently we had the 2nd anniversary of this Commission. A lot has been achieved. But a lot ...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 09 Dec 2026 Soon we'll reach the 5th anniversary of the war against Ukraine. And recently we had the 2nd anniversary of this Commission. A lot has been achieved. But a lot ..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-14"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T12:07:18.000Z",
+      "updatedAt": "2026-12-09T12:07:18.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-d15c98ccd161f2b5",
+      "slug": "policy-geopolitics-s-cluster-d15c98ccd161f2b5",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Russia: list of designations and sanctions notices",
+      "deck": "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List.",
+      "whatChanged": [
+        "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-15"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T11:06:26.000Z",
+      "updatedAt": "2026-12-09T11:06:26.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-c00421d2af0b9c11",
+      "slug": "business-economy-s-cluster-c00421d2af0b9c11",
+      "topic": "business-economy",
+      "reportingType": "reporting",
+      "headline": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "deck": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities. Disti...",
+      "whatChanged": [
+        "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities. Distillate fuel demand, which includes diesel fuel demand, in Alaska is boosted by oil production and resource extraction, as well as marine transport, which plays a critical role in moving both people and goods throughout the state."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-16"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T14:00:00.000Z",
+      "updatedAt": "2026-12-09T14:00:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-81411283b4182cf4",
+      "slug": "business-economy-s-cluster-81411283b4182cf4",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Policy paper: Action Plan on Illegal Imports of Products of Animal Origin",
+      "deck": "A plan to protect animal health, human health and legitimate trade.",
+      "whatChanged": [
+        "A plan to protect animal health, human health and legitimate trade."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-17"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T11:38:31.000Z",
+      "updatedAt": "2026-12-09T11:38:31.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-03749a9c95bc25f5",
+      "slug": "business-economy-s-cluster-03749a9c95bc25f5",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Commission proposes comprehensive package to make EU supply chains more resilient and strengthen its trade toolbox",
+      "deck": "European Commission Press release Brussels, 09 Dec 2026 Today, the European Commission adopted the DiversifyEU package, a comprehensive approach to strengthening EU economic security by diversifying supply chains, reducing dependencies i...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 09 Dec 2026 Today, the European Commission adopted the DiversifyEU package, a comprehensive approach to strengthening EU economic security by diversifying supply chains, reducing dependencies in strategic sectors, and equipping itself with the necessary response tools."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-18"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-08T23:00:00.000Z",
+      "updatedAt": "2026-12-08T23:00:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "article-1",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "£70 million to boost safety and care for women and babies",
+      "url": "https://www.gov.uk/government/news/70-million-to-boost-safety-and-care-for-women-and-babies",
+      "sourceType": "official",
+      "publishedAt": "2026-12-10T07:40:50.000Z"
+    },
+    {
+      "id": "article-2",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Bird flu (avian influenza): latest situation in England",
+      "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T18:08:37.000Z"
+    },
+    {
+      "id": "article-3",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Independent review into maternity and neonatal services at University Hospitals Sussex NHS Foundation Trust: terms of reference",
+      "url": "https://www.gov.uk/government/publications/independent-review-into-maternity-and-neonatal-services-at-university-hospitals-sussex-nhs-foundation-trust-terms-of-reference",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T14:00:07.000Z"
+    },
+    {
+      "id": "article-4",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "South Korea travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-korea",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T10:33:38.000Z"
+    },
+    {
+      "id": "article-5",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "The people of eastern DRC need to see the benefits of diplomacy reflected in their daily lives: UK statement at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/the-people-of-eastern-drc-need-to-see-the-benefits-of-diplomacy-reflected-in-their-daily-lives-uk-statement-at-the-un-security-council",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T18:42:56.000Z"
+    },
+    {
+      "id": "article-6",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Corporate report: Statutory security of supply report: 2026",
+      "url": "https://www.gov.uk/government/publications/statutory-security-of-supply-report-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T15:13:51.000Z"
+    },
+    {
+      "id": "article-7",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commissioner Roswall's speech at the event to mark the Second Progress Report of the Team Europe Initiative on Transboundary Water Management in Africa (TEI-TWM)",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T17:03:51.000Z"
+    },
+    {
+      "id": "article-8",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commissioner Roswall's speech at the event, ‘Meet the Leader Engagement with Young Water Envoys'",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2793",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T16:54:33.000Z"
+    },
+    {
+      "id": "article-9",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: 2026 resident doctors deal: implementation update",
+      "url": "https://www.gov.uk/government/publications/2026-resident-doctors-deal-implementation-update",
+      "sourceType": "official",
+      "publishedAt": "2026-12-08T08:51:33.000Z"
+    },
+    {
+      "id": "article-10",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Denmark: doctors",
+      "url": "https://www.gov.uk/government/publications/denmark-list-of-medical-facilitiespractitioners",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T08:31:44.000Z"
+    },
+    {
+      "id": "article-11",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Minister Frith: speech at Antimicrobial Resistance conference",
+      "url": "https://www.gov.uk/government/speeches/minister-frith-speech-at-antimicrobial-resistance-conference",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T16:29:13.000Z"
+    },
+    {
+      "id": "article-12",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Medical repatriation companies in the UK",
+      "url": "https://www.gov.uk/guidance/medical-repatriation-companies-in-the-uk",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T12:55:09.000Z"
+    },
+    {
+      "id": "article-13",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Our shared priority must be to uphold the rules of war, effectively deliver humanitarian assistance, and act before crises become overwhelming: UK statement at the UN General Assembly.",
+      "url": "https://www.gov.uk/government/speeches/our-shared-priority-must-be-to-uphold-the-rules-of-war-effectively-deliver-humanitarian-assistance-and-act-before-crises-become-overwhelming-uk-statem",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T18:40:44.000Z"
+    },
+    {
+      "id": "article-14",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Speech by Commissioner Kubilius at ASD Brussels Conference 2026",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2787",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T12:07:18.000Z"
+    },
+    {
+      "id": "article-15",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Russia: list of designations and sanctions notices",
+      "url": "https://www.gov.uk/guidance/russia-list-of-designations-and-sanctions-notices",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T11:06:26.000Z"
+    },
+    {
+      "id": "article-16",
+      "publisher": "U.S. Energy Information Administration",
+      "attribution": "Source: U.S. Energy Information Administration.",
+      "termsUrl": "https://www.eia.gov/about/copyrights_reuse.php",
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "sourceType": "research",
+      "publishedAt": "2026-12-09T14:00:00.000Z"
+    },
+    {
+      "id": "article-17",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Policy paper: Action Plan on Illegal Imports of Products of Animal Origin",
+      "url": "https://www.gov.uk/government/publications/action-plan-on-illegal-imports-of-products-of-animal-origin",
+      "sourceType": "official",
+      "publishedAt": "2026-12-09T11:38:31.000Z"
+    },
+    {
+      "id": "article-18",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commission proposes comprehensive package to make EU supply chains more resilient and strengthen its trade toolbox",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2720",
+      "sourceType": "official",
+      "publishedAt": "2026-12-08T23:00:00.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
