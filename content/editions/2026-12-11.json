@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "editionVersion": 1,
+  "status": "published",
+  "reviewMode": "automated",
+  "publishedAt": "2026-12-11T15:36:57.690Z",
+  "updatedAt": "2026-12-11T15:36:57.690Z",
+  "estimatedMinutes": 3,
+  "coreStoryIds": [
+    "s-cluster-0bf5706d4d8eec72",
+    "s-cluster-1f8840cc3d23bb9e",
+    "s-cluster-2ecdf59cae4c5f6d",
+    "s-cluster-4334a247725d03ca",
+    "s-cluster-60c462a8e418ed4a",
+    "s-cluster-d5943fc4daa7a49e",
+    "s-cluster-290a997849df8018",
+    "s-cluster-6e9d187ac9d09482"
+  ],
+  "interestPools": {
+    "policy-geopolitics": [
+      "s-cluster-9e393e676988a1c3",
+      "s-cluster-eb256c5431ca1633",
+      "s-cluster-a630c1e04109b873"
+    ],
+    "business-economy": [
+      "s-cluster-7f1ceeb861b20258",
+      "s-cluster-91e559ec1e55b2f5",
+      "s-cluster-bf7461d93f7af17b"
+    ],
+    "science-health-climate": [
+      "s-cluster-8669223a2c3ed4d7",
+      "s-cluster-ff1d10e8766fd964",
+      "s-cluster-3ff67d21b5d6dd30"
+    ],
+    "technology-ai": ["s-cluster-2b9a97484b4adfc8"]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-0bf5706d4d8eec72",
+      "slug": "india-s-cluster-0bf5706d4d8eec72",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Notice: Energy codes: Retail Energy Code final designation",
+      "deck": "The Secretary of State has designated the Retail Energy Code (REC).",
+      "whatChanged": [
+        "The Secretary of State has designated the Retail Energy Code (REC)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-1"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T09:00:07.000Z",
+      "updatedAt": "2026-12-11T09:00:07.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1f8840cc3d23bb9e",
+      "slug": "india-s-cluster-1f8840cc3d23bb9e",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "How to register for EPR for packaging as a large producer",
+      "deck": "If your organisation has obligations under extended producer responsibility (EPR) for packaging, you must register with your environmental regulator and pay a registration fee.",
+      "whatChanged": [
+        "If your organisation has obligations under extended producer responsibility (EPR) for packaging, you must register with your environmental regulator and pay a registration fee."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-2"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T10:30:32.000Z",
+      "updatedAt": "2026-12-11T10:30:42.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2ecdf59cae4c5f6d",
+      "slug": "india-s-cluster-2ecdf59cae4c5f6d",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Commission welcomes political agreement on European Business Wallets",
+      "deck": "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the political agreement by the European Parliament and the Council on the European Business Wallets",
+      "whatChanged": [
+        "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the political agreement by the European Parliament and the Council on the European Business Wallets"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-3"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T10:28:20.000Z",
+      "updatedAt": "2026-12-11T10:28:20.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-4334a247725d03ca",
+      "slug": "policy-geopolitics-s-cluster-4334a247725d03ca",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Guidance: The UK Sanctions List",
+      "deck": "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why.",
+      "whatChanged": [
+        "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-4"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T12:09:05.000Z",
+      "updatedAt": "2026-12-11T12:09:05.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-60c462a8e418ed4a",
+      "slug": "policy-geopolitics-s-cluster-60c462a8e418ed4a",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "ISIL (Da’esh) and Al-Qaida: list of designations and sanctions notices",
+      "deck": "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List.",
+      "whatChanged": [
+        "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-5"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T12:08:58.000Z",
+      "updatedAt": "2026-12-11T12:08:58.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-d5943fc4daa7a49e",
+      "slug": "policy-geopolitics-s-cluster-d5943fc4daa7a49e",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Guidance: Plant imports: authorised border control posts in the UK",
+      "deck": "A list of places where you can bring consignments of plants, seeds and produce into the UK, including ports and airports.",
+      "whatChanged": [
+        "A list of places where you can bring consignments of plants, seeds and produce into the UK, including ports and airports."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-6"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T08:25:58.000Z",
+      "updatedAt": "2026-12-11T08:25:58.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-290a997849df8018",
+      "slug": "science-health-climate-s-cluster-290a997849df8018",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Official Statistics: UK Clinical Research Delivery key performance indicators: data to November 2026",
+      "deck": "Report bringing together data on the delivery of globally competitive clinical research through the UK Clinical Research Delivery programme.",
+      "whatChanged": [
+        "Report bringing together data on the delivery of globally competitive clinical research through the UK Clinical Research Delivery programme."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-7"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T09:58:28.000Z",
+      "updatedAt": "2026-12-11T09:58:28.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-6e9d187ac9d09482",
+      "slug": "science-health-climate-s-cluster-6e9d187ac9d09482",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Commission welcomes Member States' agreement to protect public health with a modernised tobacco taxation framework",
+      "deck": "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the general approach reached by EU ministers in the Economic and Financial Affairs Council today on the revision of the EU's Tobacco Taxation Direct...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the general approach reached by EU ministers in the Economic and Financial Affairs Council today on the revision of the EU's Tobacco Taxation Directive."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-8"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T09:20:42.000Z",
+      "updatedAt": "2026-12-11T09:21:06.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9e393e676988a1c3",
+      "slug": "policy-geopolitics-s-cluster-9e393e676988a1c3",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Pakistan travel advice",
+      "deck": "FCDO travel advice for Pakistan. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Pakistan. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-9"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-10T10:41:07.000Z",
+      "updatedAt": "2026-12-11T10:07:54.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-eb256c5431ca1633",
+      "slug": "policy-geopolitics-s-cluster-eb256c5431ca1633",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Policy paper: Inaugural Pakistan-UK Bilateral Political Dialogue",
+      "deck": "Summary of the inaugural Pakistan-UK Bilateral Political Dialogue, held in Islamabad on 10 December 2026.",
+      "whatChanged": [
+        "Summary of the inaugural Pakistan-UK Bilateral Political Dialogue, held in Islamabad on 10 December 2026."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-10"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T10:47:09.000Z",
+      "updatedAt": "2026-12-11T10:47:09.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a630c1e04109b873",
+      "slug": "policy-geopolitics-s-cluster-a630c1e04109b873",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "The Taliban's policies towards women and girls are a profound violation of fundamental rights: UK Statement at the UN Security Council",
+      "deck": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Afghanistan",
+      "whatChanged": [
+        "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Afghanistan"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-11"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-10T16:53:05.000Z",
+      "updatedAt": "2026-12-10T16:53:05.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-7f1ceeb861b20258",
+      "slug": "business-economy-s-cluster-7f1ceeb861b20258",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Decision: Fisheries: consultations between the UK, the EU and Norway for 2027",
+      "deck": "Agreed records of the annual consultations between the UK, EU and Norway to discuss the management of jointly managed fish stocks in the North Sea.",
+      "whatChanged": [
+        "Agreed records of the annual consultations between the UK, EU and Norway to discuss the management of jointly managed fish stocks in the North Sea."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-12"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T15:06:00.000Z",
+      "updatedAt": "2026-12-11T15:06:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-91e559ec1e55b2f5",
+      "slug": "business-economy-s-cluster-91e559ec1e55b2f5",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Egg marketing standards",
+      "deck": "How to market eggs, including rules on registration, egg marking, salmonella control and egg marketing inspections in England and Wales.",
+      "whatChanged": [
+        "How to market eggs, including rules on registration, egg marking, salmonella control and egg marketing inspections in England and Wales."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-13"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T15:34:45.000Z",
+      "updatedAt": "2026-12-11T15:34:45.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-bf7461d93f7af17b",
+      "slug": "business-economy-s-cluster-bf7461d93f7af17b",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "The European Union's WTO Trade Policy Review: UK Statement - December 2026",
+      "deck": "UK Statement at the European Union's 16th World Trade Organization TPR. Delivered by the UK's Permanent Representative to the WTO and UN, Kumar Iyer.",
+      "whatChanged": [
+        "UK Statement at the European Union's 16th World Trade Organization TPR. Delivered by the UK's Permanent Representative to the WTO and UN, Kumar Iyer."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-14"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T10:18:59.000Z",
+      "updatedAt": "2026-12-11T10:18:59.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-8669223a2c3ed4d7",
+      "slug": "science-health-climate-s-cluster-8669223a2c3ed4d7",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: Foot and mouth disease in North Africa and the Middle East",
+      "deck": "Preliminary outbreak assessment of the foot and mouth disease in North Africa and the Middle East.",
+      "whatChanged": [
+        "Preliminary outbreak assessment of the foot and mouth disease in North Africa and the Middle East."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-15"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T14:47:40.000Z",
+      "updatedAt": "2026-12-11T14:47:40.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-ff1d10e8766fd964",
+      "slug": "science-health-climate-s-cluster-ff1d10e8766fd964",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Questions and answers on the NGEU Green Bond Allocation and Impact Report",
+      "deck": "European Commission Questions and answers Brussels, 11 Dec 2026 Why is the EU issuing green bonds? NextGenerationEU (NGEU) Green Bonds give investors the opportunity to support the financing of climate and environmental acti...",
+      "whatChanged": [
+        "European Commission Questions and answers Brussels, 11 Dec 2026 Why is the EU issuing green bonds? NextGenerationEU (NGEU) Green Bonds give investors the opportunity to support the financing of climate and environmental acti..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-16"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T09:55:41.000Z",
+      "updatedAt": "2026-12-11T09:55:41.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3ff67d21b5d6dd30",
+      "slug": "science-health-climate-s-cluster-3ff67d21b5d6dd30",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Official Statistics: Access to green and blue space in England",
+      "deck": "Estimates of household access to green and blue spaces in England.",
+      "whatChanged": [
+        "Estimates of household access to green and blue spaces in England."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-17"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-10T16:45:11.000Z",
+      "updatedAt": "2026-12-10T16:45:11.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2b9a97484b4adfc8",
+      "slug": "technology-ai-s-cluster-2b9a97484b4adfc8",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Preparing for the 2G switch-off: mobile phones and smart devices",
+      "deck": "How to identify if your mobile device is 2G-only and check if your phone or smart device will connect with 4G or 5G, before the 2G switch-off.",
+      "whatChanged": [
+        "How to identify if your mobile device is 2G-only and check if your phone or smart device will connect with 4G or 5G, before the 2G switch-off."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-18"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-10T16:32:39.000Z",
+      "updatedAt": "2026-12-10T16:32:39.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "article-1",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Notice: Energy codes: Retail Energy Code final designation",
+      "url": "https://www.gov.uk/government/publications/energy-codes-retail-energy-code-final-designation",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T09:00:07.000Z"
+    },
+    {
+      "id": "article-2",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "How to register for EPR for packaging as a large producer",
+      "url": "https://www.gov.uk/guidance/how-to-register-for-epr-for-packaging-as-a-large-producer--2",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T10:30:32.000Z"
+    },
+    {
+      "id": "article-3",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commission welcomes political agreement on European Business Wallets",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T10:28:20.000Z"
+    },
+    {
+      "id": "article-4",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: The UK Sanctions List",
+      "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T12:09:05.000Z"
+    },
+    {
+      "id": "article-5",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "ISIL (Da’esh) and Al-Qaida: list of designations and sanctions notices",
+      "url": "https://www.gov.uk/guidance/isil-daesh-and-al-qaida-list-of-designations-and-sanctions-notices",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T12:08:58.000Z"
+    },
+    {
+      "id": "article-6",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Plant imports: authorised border control posts in the UK",
+      "url": "https://www.gov.uk/government/publications/plant-imports-authorised-border-control-posts-in-the-uk",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T08:25:58.000Z"
+    },
+    {
+      "id": "article-7",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Official Statistics: UK Clinical Research Delivery key performance indicators: data to November 2026",
+      "url": "https://www.gov.uk/government/statistics/announcements/uk-clinical-research-delivery-key-performance-indicators-data-to-november-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T09:58:28.000Z"
+    },
+    {
+      "id": "article-8",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commission welcomes Member States' agreement to protect public health with a modernised tobacco taxation framework",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T09:20:42.000Z"
+    },
+    {
+      "id": "article-9",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Pakistan travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/pakistan",
+      "sourceType": "official",
+      "publishedAt": "2026-12-10T10:41:07.000Z"
+    },
+    {
+      "id": "article-10",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Policy paper: Inaugural Pakistan-UK Bilateral Political Dialogue",
+      "url": "https://www.gov.uk/government/publications/inaugural-pakistan-uk-bilateral-political-dialogue",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T10:47:09.000Z"
+    },
+    {
+      "id": "article-11",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "The Taliban's policies towards women and girls are a profound violation of fundamental rights: UK Statement at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/the-talibans-policies-towards-women-and-girls-are-a-profound-violation-of-fundamental-rights-uk-statement-at-the-un-security-council",
+      "sourceType": "official",
+      "publishedAt": "2026-12-10T16:53:05.000Z"
+    },
+    {
+      "id": "article-12",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Decision: Fisheries: consultations between the UK, the EU and Norway for 2027",
+      "url": "https://www.gov.uk/government/publications/fisheries-consultations-between-the-uk-the-eu-and-norway-for-2027",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T15:06:00.000Z"
+    },
+    {
+      "id": "article-13",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Egg marketing standards",
+      "url": "https://www.gov.uk/guidance/egg-marketing-standards",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T15:34:45.000Z"
+    },
+    {
+      "id": "article-14",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "The European Union's WTO Trade Policy Review: UK Statement - December 2026",
+      "url": "https://www.gov.uk/government/speeches/the-european-unions-wto-trade-policy-review-uk-statement-december-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T10:18:59.000Z"
+    },
+    {
+      "id": "article-15",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Research: Foot and mouth disease in North Africa and the Middle East",
+      "url": "https://www.gov.uk/government/publications/foot-and-mouth-disease-in-north-africa-and-the-middle-east",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T14:47:40.000Z"
+    },
+    {
+      "id": "article-16",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Questions and answers on the NGEU Green Bond Allocation and Impact Report",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2811",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T09:55:41.000Z"
+    },
+    {
+      "id": "article-17",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Official Statistics: Access to green and blue space in England",
+      "url": "https://www.gov.uk/government/statistics/announcements/access-to-green-and-blue-space-in-england--2",
+      "sourceType": "official",
+      "publishedAt": "2026-12-10T16:45:11.000Z"
+    },
+    {
+      "id": "article-18",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Preparing for the 2G switch-off: mobile phones and smart devices",
+      "url": "https://www.gov.uk/guidance/preparing-for-the-2g-switch-off-mobile-phones-and-smart-devices",
+      "sourceType": "official",
+      "publishedAt": "2026-12-10T16:32:39.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
