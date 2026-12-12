@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "editionVersion": 1,
+  "status": "published",
+  "reviewMode": "automated",
+  "publishedAt": "2026-12-12T15:00:01.096Z",
+  "updatedAt": "2026-12-12T15:00:01.096Z",
+  "estimatedMinutes": 4,
+  "coreStoryIds": [
+    "s-cluster-d6ff3efbbe219e80",
+    "s-cluster-e0fbd4c08bc4af15",
+    "s-cluster-2ecdee9cae4c5388",
+    "s-cluster-e3542f5080599cfd",
+    "s-cluster-bee3fef38b991e59",
+    "s-cluster-76f41589bce2f552",
+    "s-cluster-290a997849df8018",
+    "s-cluster-ff1d10e8766fd964"
+  ],
+  "interestPools": {
+    "policy-geopolitics": [
+      "s-cluster-711100452b4a3e10",
+      "s-cluster-417a5d86a32214a1",
+      "s-cluster-4334a247725d03ca"
+    ],
+    "business-economy": [
+      "s-cluster-91e559ec1e55b2f5",
+      "s-cluster-7f1ceeb861b20258",
+      "s-cluster-bf7461d93f7af17b"
+    ],
+    "science-health-climate": [
+      "s-cluster-8669223a2c3ed4d7",
+      "s-cluster-6e9d187ac9d09482",
+      "s-cluster-3ff67d21b5d6dd30"
+    ],
+    "technology-ai": ["s-cluster-2b9a97484b4adfc8"]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-d6ff3efbbe219e80",
+      "slug": "policy-geopolitics-s-cluster-d6ff3efbbe219e80",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Nigeria travel advice",
+      "deck": "FCDO travel advice for Nigeria. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Nigeria. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-1"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-10T15:42:23.000Z",
+      "updatedAt": "2026-12-12T09:46:47.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-e0fbd4c08bc4af15",
+      "slug": "india-s-cluster-e0fbd4c08bc4af15",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Change of British High Commissioner to Pakistan: Dr Richard Montgomery CMG",
+      "deck": "Dr Richard Montgomery CMG has been appointed British High Commissioner to the Islamic Republic of Pakistan in succession to Ms Jane Marriott CMG OBE, who will be transferring to another Diplomatic Service appointment. Mr Montgomery CMG w...",
+      "whatChanged": [
+        "Dr Richard Montgomery CMG has been appointed British High Commissioner to the Islamic Republic of Pakistan in succession to Ms Jane Marriott CMG OBE, who will be transferring to another Diplomatic Service appointment. Mr Montgomery CMG will take up his appointment during January 2027."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-2"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T21:02:15.000Z",
+      "updatedAt": "2026-12-11T21:02:15.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2ecdee9cae4c5388",
+      "slug": "india-s-cluster-2ecdee9cae4c5388",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Commission will add two ship recycling facilities in India to the European List",
+      "deck": "European Commission Press release Brussels, 11 Dec 2026 Member States today backed the European Commission's proposal to add two ship recycling facilities in India to the European List of ship recycling facilities.",
+      "whatChanged": [
+        "European Commission Press release Brussels, 11 Dec 2026 Member States today backed the European Commission's proposal to add two ship recycling facilities in India to the European List of ship recycling facilities."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-3"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T15:44:56.000Z",
+      "updatedAt": "2026-12-11T15:44:56.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-e3542f5080599cfd",
+      "slug": "science-health-climate-s-cluster-e3542f5080599cfd",
+      "topic": "science-health-climate",
+      "reportingType": "reporting",
+      "headline": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
+      "deck": "Sometimes doing something, for the environment or for anything else, isn’t as hard as we think. And we aren’t as small as we think either.",
+      "whatChanged": [
+        "Sometimes doing something, for the environment or for anything else, isn’t as hard as we think. And we aren’t as small as we think either."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-4"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T18:29:32.000Z",
+      "updatedAt": "2026-12-11T18:29:32.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-bee3fef38b991e59",
+      "slug": "india-s-cluster-bee3fef38b991e59",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Bluetongue: latest situation",
+      "deck": "Overview of current bluetongue cases, risk level, vaccinations and restrictions.",
+      "whatChanged": [
+        "Overview of current bluetongue cases, risk level, vaccinations and restrictions."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-5"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T13:23:51.000Z",
+      "updatedAt": "2026-12-11T19:20:06.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-76f41589bce2f552",
+      "slug": "policy-geopolitics-s-cluster-76f41589bce2f552",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Nearly £400 million paid to future-proof farms, nature and food security",
+      "deck": "£392.7 million has been paid out through popular environmental schemes to protect national food security and nature since the payment window opened on 1 December",
+      "whatChanged": [
+        "£392.7 million has been paid out through popular environmental schemes to protect national food security and nature since the payment window opened on 1 December"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-6"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T15:50:38.000Z",
+      "updatedAt": "2026-12-11T15:50:38.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-290a997849df8018",
+      "slug": "science-health-climate-s-cluster-290a997849df8018",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Official Statistics: UK Clinical Research Delivery key performance indicators: data to November 2026",
+      "deck": "Report bringing together data on the delivery of globally competitive clinical research through the UK Clinical Research Delivery programme.",
+      "whatChanged": [
+        "Report bringing together data on the delivery of globally competitive clinical research through the UK Clinical Research Delivery programme."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-7"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T09:58:28.000Z",
+      "updatedAt": "2026-12-11T09:58:28.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-ff1d10e8766fd964",
+      "slug": "science-health-climate-s-cluster-ff1d10e8766fd964",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Questions and answers on the NGEU Green Bond Allocation and Impact Report",
+      "deck": "European Commission Questions and answers Brussels, 11 Dec 2026 Why is the EU issuing green bonds? NextGenerationEU (NGEU) Green Bonds give investors the opportunity to support the financing of climate and environmental acti...",
+      "whatChanged": [
+        "European Commission Questions and answers Brussels, 11 Dec 2026 Why is the EU issuing green bonds? NextGenerationEU (NGEU) Green Bonds give investors the opportunity to support the financing of climate and environmental acti..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-8"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T09:55:41.000Z",
+      "updatedAt": "2026-12-11T09:55:41.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-711100452b4a3e10",
+      "slug": "policy-geopolitics-s-cluster-711100452b4a3e10",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "We welcome the UN Office for Central Africa's efforts to support credible and inclusive elections: UK statement at the UN Security Council",
+      "deck": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Central Africa.",
+      "whatChanged": [
+        "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Central Africa."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-9"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T17:56:46.000Z",
+      "updatedAt": "2026-12-11T17:56:46.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-417a5d86a32214a1",
+      "slug": "policy-geopolitics-s-cluster-417a5d86a32214a1",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "The members of this Council should be doing all we can to improve the lives, protection and safety of civilians in Sudan : UK Explanation of Vote at the UN S...",
+      "deck": "Explanation of Vote by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, following the UN Security Council vote on the Sudan sanctions regime",
+      "whatChanged": [
+        "Explanation of Vote by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, following the UN Security Council vote on the Sudan sanctions regime"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-10"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T16:09:15.000Z",
+      "updatedAt": "2026-12-11T16:09:15.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-4334a247725d03ca",
+      "slug": "policy-geopolitics-s-cluster-4334a247725d03ca",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Guidance: The UK Sanctions List",
+      "deck": "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why.",
+      "whatChanged": [
+        "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-11"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T12:09:05.000Z",
+      "updatedAt": "2026-12-11T12:09:05.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-91e559ec1e55b2f5",
+      "slug": "business-economy-s-cluster-91e559ec1e55b2f5",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Egg marketing standards",
+      "deck": "How to market eggs, including rules on registration, egg marking, salmonella control and egg marketing inspections in England and Wales.",
+      "whatChanged": [
+        "How to market eggs, including rules on registration, egg marking, salmonella control and egg marketing inspections in England and Wales."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-12"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T15:34:45.000Z",
+      "updatedAt": "2026-12-11T15:34:45.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-7f1ceeb861b20258",
+      "slug": "business-economy-s-cluster-7f1ceeb861b20258",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Decision: Fisheries: consultations between the UK, the EU and Norway for 2027",
+      "deck": "Agreed records of the annual consultations between the UK, EU and Norway to discuss the management of jointly managed fish stocks in the North Sea.",
+      "whatChanged": [
+        "Agreed records of the annual consultations between the UK, EU and Norway to discuss the management of jointly managed fish stocks in the North Sea."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-13"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T15:06:00.000Z",
+      "updatedAt": "2026-12-11T15:06:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-bf7461d93f7af17b",
+      "slug": "business-economy-s-cluster-bf7461d93f7af17b",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "The European Union's WTO Trade Policy Review: UK Statement - December 2026",
+      "deck": "UK Statement at the European Union's 16th World Trade Organization TPR. Delivered by the UK's Permanent Representative to the WTO and UN, Kumar Iyer.",
+      "whatChanged": [
+        "UK Statement at the European Union's 16th World Trade Organization TPR. Delivered by the UK's Permanent Representative to the WTO and UN, Kumar Iyer."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-14"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T10:18:59.000Z",
+      "updatedAt": "2026-12-11T10:18:59.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-8669223a2c3ed4d7",
+      "slug": "science-health-climate-s-cluster-8669223a2c3ed4d7",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: Foot and mouth disease in North Africa and the Middle East",
+      "deck": "Preliminary outbreak assessment of the foot and mouth disease in North Africa and the Middle East.",
+      "whatChanged": [
+        "Preliminary outbreak assessment of the foot and mouth disease in North Africa and the Middle East."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-15"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T14:47:40.000Z",
+      "updatedAt": "2026-12-11T14:47:40.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-6e9d187ac9d09482",
+      "slug": "science-health-climate-s-cluster-6e9d187ac9d09482",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Commission welcomes Member States' agreement to protect public health with a modernised tobacco taxation framework",
+      "deck": "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the general approach reached by EU ministers in the Economic and Financial Affairs Council today on the revision of the EU's Tobacco Taxation Direct...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the general approach reached by EU ministers in the Economic and Financial Affairs Council today on the revision of the EU's Tobacco Taxation Directive."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-16"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-11T09:20:42.000Z",
+      "updatedAt": "2026-12-11T09:21:06.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3ff67d21b5d6dd30",
+      "slug": "science-health-climate-s-cluster-3ff67d21b5d6dd30",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Official Statistics: Access to green and blue space in England",
+      "deck": "Estimates of household access to green and blue spaces in England.",
+      "whatChanged": [
+        "Estimates of household access to green and blue spaces in England."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-17"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-10T16:45:11.000Z",
+      "updatedAt": "2026-12-10T16:45:11.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2b9a97484b4adfc8",
+      "slug": "technology-ai-s-cluster-2b9a97484b4adfc8",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Preparing for the 2G switch-off: mobile phones and smart devices",
+      "deck": "How to identify if your mobile device is 2G-only and check if your phone or smart device will connect with 4G or 5G, before the 2G switch-off.",
+      "whatChanged": [
+        "How to identify if your mobile device is 2G-only and check if your phone or smart device will connect with 4G or 5G, before the 2G switch-off."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-18"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-10T16:32:39.000Z",
+      "updatedAt": "2026-12-10T16:32:39.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "article-1",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Nigeria travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/nigeria",
+      "sourceType": "official",
+      "publishedAt": "2026-12-10T15:42:23.000Z"
+    },
+    {
+      "id": "article-2",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Change of British High Commissioner to Pakistan: Dr Richard Montgomery CMG",
+      "url": "https://www.gov.uk/government/news/change-of-british-high-commissioner-to-pakistan-dr-richard-montgomery-cmg",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T21:02:15.000Z"
+    },
+    {
+      "id": "article-3",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commission will add two ship recycling facilities in India to the European List",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T15:44:56.000Z"
+    },
+    {
+      "id": "article-4",
+      "publisher": "Global Voices",
+      "attribution": "Global Voices; adapted from the linked original under CC BY 3.0.",
+      "authors": ["GV Contributor"],
+      "termsUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
+      "url": "https://globalvoices.org/2026/12/11/conservation-and-justice-in-an-indian-jungle-the-pipes-outside-bahubalis-forest/",
+      "sourceType": "publisher",
+      "publishedAt": "2026-12-11T18:29:32.000Z"
+    },
+    {
+      "id": "article-5",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Bluetongue: latest situation",
+      "url": "https://www.gov.uk/guidance/bluetongue-latest-situation",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T13:23:51.000Z"
+    },
+    {
+      "id": "article-6",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Nearly £400 million paid to future-proof farms, nature and food security",
+      "url": "https://www.gov.uk/government/news/nearly-400-million-paid-to-future-proof-farms-nature-and-food-security",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T15:50:38.000Z"
+    },
+    {
+      "id": "article-7",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Official Statistics: UK Clinical Research Delivery key performance indicators: data to November 2026",
+      "url": "https://www.gov.uk/government/statistics/announcements/uk-clinical-research-delivery-key-performance-indicators-data-to-november-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T09:58:28.000Z"
+    },
+    {
+      "id": "article-8",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Questions and answers on the NGEU Green Bond Allocation and Impact Report",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2811",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T09:55:41.000Z"
+    },
+    {
+      "id": "article-9",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "We welcome the UN Office for Central Africa's efforts to support credible and inclusive elections: UK statement at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/we-welcome-the-un-office-for-central-africas-efforts-to-support-credible-and-inclusive-elections-uk-statement-at-the-un-security-council",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T17:56:46.000Z"
+    },
+    {
+      "id": "article-10",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "The members of this Council should be doing all we can to improve the lives, protection and safety of civilians in Sudan\n\n: UK Explanation of Vote at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/the-members-of-this-council-should-be-doing-all-we-can-to-improve-the-lives-protection-and-safety-of-civilians-in-sudan-----uk-explanation-of-vote-at-",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T16:09:15.000Z"
+    },
+    {
+      "id": "article-11",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: The UK Sanctions List",
+      "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T12:09:05.000Z"
+    },
+    {
+      "id": "article-12",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Egg marketing standards",
+      "url": "https://www.gov.uk/guidance/egg-marketing-standards",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T15:34:45.000Z"
+    },
+    {
+      "id": "article-13",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Decision: Fisheries: consultations between the UK, the EU and Norway for 2027",
+      "url": "https://www.gov.uk/government/publications/fisheries-consultations-between-the-uk-the-eu-and-norway-for-2027",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T15:06:00.000Z"
+    },
+    {
+      "id": "article-14",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "The European Union's WTO Trade Policy Review: UK Statement - December 2026",
+      "url": "https://www.gov.uk/government/speeches/the-european-unions-wto-trade-policy-review-uk-statement-december-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T10:18:59.000Z"
+    },
+    {
+      "id": "article-15",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Research: Foot and mouth disease in North Africa and the Middle East",
+      "url": "https://www.gov.uk/government/publications/foot-and-mouth-disease-in-north-africa-and-the-middle-east",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T14:47:40.000Z"
+    },
+    {
+      "id": "article-16",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commission welcomes Member States' agreement to protect public health with a modernised tobacco taxation framework",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805",
+      "sourceType": "official",
+      "publishedAt": "2026-12-11T09:20:42.000Z"
+    },
+    {
+      "id": "article-17",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Official Statistics: Access to green and blue space in England",
+      "url": "https://www.gov.uk/government/statistics/announcements/access-to-green-and-blue-space-in-england--2",
+      "sourceType": "official",
+      "publishedAt": "2026-12-10T16:45:11.000Z"
+    },
+    {
+      "id": "article-18",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Preparing for the 2G switch-off: mobile phones and smart devices",
+      "url": "https://www.gov.uk/guidance/preparing-for-the-2g-switch-off-mobile-phones-and-smart-devices",
+      "sourceType": "official",
+      "publishedAt": "2026-12-10T16:32:39.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
