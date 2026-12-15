@@ -1,0 +1,685 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "editionVersion": 1,
+  "status": "published",
+  "reviewMode": "automated",
+  "publishedAt": "2026-12-15T19:46:48.208Z",
+  "updatedAt": "2026-12-15T19:46:48.208Z",
+  "estimatedMinutes": 3,
+  "coreStoryIds": [
+    "s-cluster-54b280da18b57ba6",
+    "s-cluster-bb505e24c4fa2689",
+    "s-cluster-d3a887912f5c4330",
+    "s-cluster-c3730b5638e6aa9c",
+    "s-cluster-35d57cf2a6f83633",
+    "s-cluster-dae32d2db6c63436",
+    "s-cluster-9fb3d66252bc2d13",
+    "s-cluster-48c3a53d360dc116"
+  ],
+  "interestPools": {
+    "science-health-climate": [
+      "s-cluster-05e63618e0f7c6b6",
+      "s-cluster-1b9af216534a1f8a",
+      "s-cluster-c828bc024913d0de"
+    ],
+    "policy-geopolitics": [
+      "s-cluster-30064b0250ebd507",
+      "s-cluster-77a2135e6a58b620",
+      "s-cluster-8f282d78ffd79c8e"
+    ],
+    "business-economy": [
+      "s-cluster-bc0e4a60b50f0630",
+      "s-cluster-71ab6ca917aba61f",
+      "s-cluster-3774812a0c04ef4c"
+    ],
+    "technology-ai": [
+      "s-cluster-5cd1beeeb4e07324",
+      "s-cluster-206ddf063c57d6f4"
+    ]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-54b280da18b57ba6",
+      "slug": "policy-geopolitics-s-cluster-54b280da18b57ba6",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Corporate report: FCDO gender pay gap report 2026",
+      "deck": "The Foreign, Commonwealth and Development Office (FCDO) has prepared this report as part of the legal requirement for public authorities to publish their gender pay gap annually.",
+      "whatChanged": [
+        "The Foreign, Commonwealth and Development Office (FCDO) has prepared this report as part of the legal requirement for public authorities to publish their gender pay gap annually."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-1", "article-2", "article-3", "article-4"],
+      "sourceCount": 4,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-15T16:00:11.000Z",
+      "updatedAt": "2026-12-15T17:02:18.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-bb505e24c4fa2689",
+      "slug": "india-s-cluster-bb505e24c4fa2689",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Transparency data: DHSC: business appointment rules advice, June to September 2026",
+      "deck": "Summaries of advice given under the business appointment rules to applicants at SCS2 and SCS1 level and equivalents.",
+      "whatChanged": [
+        "Summaries of advice given under the business appointment rules to applicants at SCS2 and SCS1 level and equivalents."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-5", "article-6", "article-7"],
+      "sourceCount": 3,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-15T16:00:06.000Z",
+      "updatedAt": "2026-12-15T16:00:12.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-d3a887912f5c4330",
+      "slug": "policy-geopolitics-s-cluster-d3a887912f5c4330",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Transparency data: FCDO ministerial travel and meetings, July to September 2026",
+      "deck": "Data on Foreign, Commonwealth and Development Office (FCDO) ministers’ external meetings and overseas travel.",
+      "whatChanged": [
+        "Data on Foreign, Commonwealth and Development Office (FCDO) ministers’ external meetings and overseas travel."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-8", "article-9", "article-10"],
+      "sourceCount": 3,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-15T16:00:11.000Z",
+      "updatedAt": "2026-12-15T17:49:29.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-c3730b5638e6aa9c",
+      "slug": "india-s-cluster-c3730b5638e6aa9c",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Transparency data: DESNZ: senior officials’ business expenses and hospitality, July to September 2026",
+      "deck": "Data on senior officials’ (SCS2+) business expenses, hospitality, and meetings with external individuals and organisations.",
+      "whatChanged": [
+        "Data on senior officials’ (SCS2+) business expenses, hospitality, and meetings with external individuals and organisations."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-11", "article-12"],
+      "sourceCount": 2,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-15T16:00:11.000Z",
+      "updatedAt": "2026-12-15T17:42:23.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-35d57cf2a6f83633",
+      "slug": "technology-ai-s-cluster-35d57cf2a6f83633",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Transparency data: DESNZ: spending over £25,000, April 2026",
+      "deck": "Reports on departmental spending over £25,000.",
+      "whatChanged": ["Reports on departmental spending over £25,000."],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-13", "article-14"],
+      "sourceCount": 2,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-15T16:00:07.000Z",
+      "updatedAt": "2026-12-15T16:00:09.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-dae32d2db6c63436",
+      "slug": "india-s-cluster-dae32d2db6c63436",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Speech by Commissioner Hoekstra in the European Parliament Plenary debate on the Automotive Package",
+      "deck": "European Commission Speech Strasbourg, 15 Dec 2026 One year ago, the Commission adopted the automotive package. It has set an ambitious yet pragmatic policy framework to ensure 2050 climate neutrality and strate...",
+      "whatChanged": [
+        "European Commission Speech Strasbourg, 15 Dec 2026 One year ago, the Commission adopted the automotive package. It has set an ambitious yet pragmatic policy framework to ensure 2050 climate neutrality and strate..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-15"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T09:37:53.000Z",
+      "updatedAt": "2026-12-15T09:37:53.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9fb3d66252bc2d13",
+      "slug": "policy-geopolitics-s-cluster-9fb3d66252bc2d13",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Sevington border control post (BCP)",
+      "deck": "Information about Sevington BCP and the checks that take place there.",
+      "whatChanged": [
+        "Information about Sevington BCP and the checks that take place there."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-16"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T14:19:11.000Z",
+      "updatedAt": "2026-12-15T14:19:11.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-48c3a53d360dc116",
+      "slug": "science-health-climate-s-cluster-48c3a53d360dc116",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: Travel with assistance dogs: transport companies and routes",
+      "deck": "Check the air, sea and rail carriers registered with the Animal and Plant Health Agency to transport assistance dogs with their owners.",
+      "whatChanged": [
+        "Check the air, sea and rail carriers registered with the Animal and Plant Health Agency to transport assistance dogs with their owners."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-17"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T14:34:31.000Z",
+      "updatedAt": "2026-12-15T14:34:31.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-05e63618e0f7c6b6",
+      "slug": "science-health-climate-s-cluster-05e63618e0f7c6b6",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: Evaluation of the UK Emissions Trading Scheme: Phase 2",
+      "deck": "Findings from the independent Phase 2 evaluation of the UK Emissions Trading Scheme, covering the industry, aviation and power sectors.",
+      "whatChanged": [
+        "Findings from the independent Phase 2 evaluation of the UK Emissions Trading Scheme, covering the industry, aviation and power sectors."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-18"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T17:05:01.000Z",
+      "updatedAt": "2026-12-15T17:05:01.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1b9af216534a1f8a",
+      "slug": "science-health-climate-s-cluster-1b9af216534a1f8a",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Statutory guidance: Tree health pilot scheme: grant funding agreement and terms and conditions",
+      "deck": "You must read and agree to the terms and conditions set out in this document to apply for the tree health pilot scheme.",
+      "whatChanged": [
+        "You must read and agree to the terms and conditions set out in this document to apply for the tree health pilot scheme."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-19"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T13:13:23.000Z",
+      "updatedAt": "2026-12-15T13:13:23.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-c828bc024913d0de",
+      "slug": "science-health-climate-s-cluster-c828bc024913d0de",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Statutory guidance: Climate adaptation reporting – fifth round guidance",
+      "deck": "Guidance for organisations reporting on their climate risk management in round 5 of the Adaptation Reporting Power.",
+      "whatChanged": [
+        "Guidance for organisations reporting on their climate risk management in round 5 of the Adaptation Reporting Power."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-20"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T09:30:00.000Z",
+      "updatedAt": "2026-12-15T11:08:57.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-30064b0250ebd507",
+      "slug": "policy-geopolitics-s-cluster-30064b0250ebd507",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Maldives travel advice",
+      "deck": "FCDO travel advice for Maldives. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Maldives. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-21"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-14T15:49:14.000Z",
+      "updatedAt": "2026-12-15T15:54:55.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-77a2135e6a58b620",
+      "slug": "policy-geopolitics-s-cluster-77a2135e6a58b620",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Syria has made substantial progress towards eliminating the Assad regime's chemical weapons programme: UK statement at the UN Security Council",
+      "deck": "Statement by Jess Jambert-Gray, Deputy Political Coordinator, at the UN Security Council meeting on Syria.",
+      "whatChanged": [
+        "Statement by Jess Jambert-Gray, Deputy Political Coordinator, at the UN Security Council meeting on Syria."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-22"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T15:50:05.000Z",
+      "updatedAt": "2026-12-15T15:50:05.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-8f282d78ffd79c8e",
+      "slug": "policy-geopolitics-s-cluster-8f282d78ffd79c8e",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Daily News 14 / 12 / 2026",
+      "deck": "European Commission Daily news Brussels, 14 Dec 2026 Commission and High Representative present Blueprint to counter foreign information manipulation and interference Today, the European Commission and the High Re...",
+      "whatChanged": [
+        "European Commission Daily news Brussels, 14 Dec 2026 Commission and High Representative present Blueprint to counter foreign information manipulation and interference Today, the European Commission and the High Re..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-23"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-14T11:02:03.000Z",
+      "updatedAt": "2026-12-15T12:58:06.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-bc0e4a60b50f0630",
+      "slug": "business-economy-s-cluster-bc0e4a60b50f0630",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "UK statements at the December 2026 World Trade Organization General Council",
+      "deck": "Delivered by the UK's Permanent Representative to the WTO and UN, Kumar Iyer.",
+      "whatChanged": [
+        "Delivered by the UK's Permanent Representative to the WTO and UN, Kumar Iyer."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-24"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T16:43:20.000Z",
+      "updatedAt": "2026-12-15T16:43:20.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-71ab6ca917aba61f",
+      "slug": "business-economy-s-cluster-71ab6ca917aba61f",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "The Libyan people seek a democratic choice, stability and economic opportunity: UK statement at the UN Security Council",
+      "deck": "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on Libya.",
+      "whatChanged": [
+        "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on Libya."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-25"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T16:32:13.000Z",
+      "updatedAt": "2026-12-15T16:32:13.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3774812a0c04ef4c",
+      "slug": "business-economy-s-cluster-3774812a0c04ef4c",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "BSE: how to spot and report the disease",
+      "deck": "How to spot BSE, what to do if you suspect it, measures you must take to prevent it and when you must have cattle tested.",
+      "whatChanged": [
+        "How to spot BSE, what to do if you suspect it, measures you must take to prevent it and when you must have cattle tested."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-26"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T10:49:27.000Z",
+      "updatedAt": "2026-12-15T10:49:27.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-5cd1beeeb4e07324",
+      "slug": "technology-ai-s-cluster-5cd1beeeb4e07324",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "As AI systems become more capable and more autonomous, governments have a responsibility to ensure that the risks are managed and understood: UK Statement at...",
+      "deck": "Statement by Archie Young, UK Ambassador to the General Assembly, at the UN General Assembly meeting on Responsible AI.",
+      "whatChanged": [
+        "Statement by Archie Young, UK Ambassador to the General Assembly, at the UN General Assembly meeting on Responsible AI."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-27"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T17:07:22.000Z",
+      "updatedAt": "2026-12-15T17:07:22.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-206ddf063c57d6f4",
+      "slug": "technology-ai-s-cluster-206ddf063c57d6f4",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "The fourth UK-EU Cyber Dialogue took place in London",
+      "deck": "The fourth UK-EU Cyber Dialogue (9-10 December) focused on strengthening resilience and protecting citizens, businesses and critical services from cyber threats.",
+      "whatChanged": [
+        "The fourth UK-EU Cyber Dialogue (9-10 December) focused on strengthening resilience and protecting citizens, businesses and critical services from cyber threats."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-28"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T14:11:14.000Z",
+      "updatedAt": "2026-12-15T14:11:14.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "article-1",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Corporate report: FCDO gender pay gap report 2026",
+      "url": "https://www.gov.uk/government/publications/fcdo-gender-pay-gap-report-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:11.000Z"
+    },
+    {
+      "id": "article-2",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: Defra gender pay gap report 2026",
+      "url": "https://www.gov.uk/government/publications/defra-gender-pay-gap-report-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:47.000Z"
+    },
+    {
+      "id": "article-3",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DESNZ: gender pay gap report and data, 2026",
+      "url": "https://www.gov.uk/government/publications/desnz-gender-pay-gap-report-and-data-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T17:02:18.000Z"
+    },
+    {
+      "id": "article-4",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DHSC: gender pay gap report and data 2026",
+      "url": "https://www.gov.uk/government/publications/dhsc-gender-pay-gap-report-and-data-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:29:54.000Z"
+    },
+    {
+      "id": "article-5",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DHSC: business appointment rules advice, June to September 2026",
+      "url": "https://www.gov.uk/government/publications/dhsc-business-appointment-rules-advice-june-to-september-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:06.000Z"
+    },
+    {
+      "id": "article-6",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: FCDO business appointment rules advice, July to September 2026",
+      "url": "https://www.gov.uk/government/publications/fcdo-business-appointment-rules-advice-july-to-september-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:11.000Z"
+    },
+    {
+      "id": "article-7",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DSIT: business appointment rules advice 2026",
+      "url": "https://www.gov.uk/government/publications/dsit-business-appointment-rules-advice-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:12.000Z"
+    },
+    {
+      "id": "article-8",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: FCDO ministerial travel and meetings, July to September 2026",
+      "url": "https://www.gov.uk/government/publications/fcdo-ministerial-travel-and-meetings-july-to-september-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:11.000Z"
+    },
+    {
+      "id": "article-9",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DESNZ: ministerial overseas travel and meetings, July to September 2026",
+      "url": "https://www.gov.uk/government/publications/desnz-ministerial-overseas-travel-and-meetings-july-to-september-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:11.000Z"
+    },
+    {
+      "id": "article-10",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DHSC: special advisers' gifts, hospitality and meetings, July to September 2026",
+      "url": "https://www.gov.uk/government/publications/dhsc-special-advisers-gifts-hospitality-and-meetings-july-to-september-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T17:29:08.000Z"
+    },
+    {
+      "id": "article-11",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DESNZ: senior officials’ business expenses and hospitality, July to September 2026",
+      "url": "https://www.gov.uk/government/publications/desnz-senior-officials-business-expenses-and-hospitality-july-to-september-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:11.000Z"
+    },
+    {
+      "id": "article-12",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DHSC: senior officials’ business expenses, hospitality and meetings, July to September 2026",
+      "url": "https://www.gov.uk/government/publications/dhsc-senior-officials-business-expenses-hospitality-and-meetings-july-to-september-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T17:42:23.000Z"
+    },
+    {
+      "id": "article-13",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DESNZ: spending over £25,000, April 2026",
+      "url": "https://www.gov.uk/government/publications/desnz-spending-over-25000-april-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:07.000Z"
+    },
+    {
+      "id": "article-14",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DSIT spending over £25,000 in 2026",
+      "url": "https://www.gov.uk/government/publications/dsit-spending-over-25000-in-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:09.000Z"
+    },
+    {
+      "id": "article-15",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Speech by Commissioner Hoekstra in the European Parliament Plenary debate on the Automotive Package",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2834",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T09:37:53.000Z"
+    },
+    {
+      "id": "article-16",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Sevington border control post (BCP)",
+      "url": "https://www.gov.uk/guidance/sevington-border-control-post-bcp",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T14:19:11.000Z"
+    },
+    {
+      "id": "article-17",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Travel with assistance dogs: transport companies and routes",
+      "url": "https://www.gov.uk/government/publications/travel-with-assistance-dogs-transport-companies-and-routes",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T14:34:31.000Z"
+    },
+    {
+      "id": "article-18",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Research: Evaluation of the UK Emissions Trading Scheme: Phase 2",
+      "url": "https://www.gov.uk/government/publications/evaluation-of-the-uk-emissions-trading-scheme-phase-2",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T17:05:01.000Z"
+    },
+    {
+      "id": "article-19",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Statutory guidance: Tree health pilot scheme: grant funding agreement and terms and conditions",
+      "url": "https://www.gov.uk/government/publications/tree-health-pilot-scheme-grant-funding-agreement-and-terms-and-conditions",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T13:13:23.000Z"
+    },
+    {
+      "id": "article-20",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Statutory guidance: Climate adaptation reporting – fifth round guidance",
+      "url": "https://www.gov.uk/government/publications/climate-adaptation-reporting-fifth-round-guidance",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T09:30:00.000Z"
+    },
+    {
+      "id": "article-21",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Maldives travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/maldives",
+      "sourceType": "official",
+      "publishedAt": "2026-12-14T15:49:14.000Z"
+    },
+    {
+      "id": "article-22",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Syria has made substantial progress towards eliminating the Assad regime's chemical weapons programme: UK statement at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/syria-has-made-substantial-progress-towards-eliminating-the-assad-regimes-chemical-weapons-programme-uk-statement-at-the-un-security-council",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T15:50:05.000Z"
+    },
+    {
+      "id": "article-23",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Daily News 14 / 12 / 2026",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2826",
+      "sourceType": "official",
+      "publishedAt": "2026-12-14T11:02:03.000Z"
+    },
+    {
+      "id": "article-24",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "UK statements at the December 2026 World Trade Organization General Council",
+      "url": "https://www.gov.uk/government/speeches/uk-statements-at-the-december-2026-world-trade-organization-general-council",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:43:20.000Z"
+    },
+    {
+      "id": "article-25",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "The Libyan people seek a democratic choice, stability and economic opportunity: UK statement at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/the-libyan-people-seek-a-democratic-choice-stability-and-economic-opportunity-uk-statement-at-the-un-security-council",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:32:13.000Z"
+    },
+    {
+      "id": "article-26",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "BSE: how to spot and report the disease",
+      "url": "https://www.gov.uk/guidance/bse",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T10:49:27.000Z"
+    },
+    {
+      "id": "article-27",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "As AI systems become more capable and more autonomous, governments have a responsibility to ensure that the risks are managed and understood: UK Statement at the UN General Assembly",
+      "url": "https://www.gov.uk/government/speeches/as-ai-systems-become-more-capable-and-more-autonomous-governments-have-a-responsibility-to-ensure-that-the-risks-are-managed-and-understood-uk-stateme",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T17:07:22.000Z"
+    },
+    {
+      "id": "article-28",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "The fourth UK-EU Cyber Dialogue took place in London",
+      "url": "https://www.gov.uk/government/news/the-fourth-uk-eu-cyber-dialogue-took-place-in-london--2",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T14:11:14.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
