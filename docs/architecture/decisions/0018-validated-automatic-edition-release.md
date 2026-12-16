@@ -55,3 +55,24 @@ GitHub Actions and Cloudflare Pages usage still count against their existing
 free-tier limits; no new resource or billing setting is required. Current
 source diversity might prevent some editions from passing; add only reviewed
 sources with adequate editorial permissions rather than lowering the gates.
+
+## Delayed runs and retry
+
+The primary schedule requests 06:00 IST, with a second attempt at 09:17 IST.
+GitHub Actions may delay or drop either trigger. Scheduled runs use the most
+recent occurrence of their triggering cron at the workflow run's creation
+time, not the runner wall-clock date. GitHub does not expose the original
+intended occurrence: a delay spanning an entire cron interval is ambiguous.
+A run that starts after midnight can still prepare the prior India date if
+it has enough eligible material. It never uses feed entries published or
+updated after that date ended, or lead articles older than 48 hours at
+preparation. Runs for dates older than yesterday are refused; manual
+dispatch still targets today.
+
+When a newer edition exists, the late scheduled run does not replace it.
+When the same edition is archived and the live smoke test confirms it is
+already served, the retry skips release. If it is archived but not live,
+the retry can re-release the validated archive. Blocking rule IDs and
+eligible-item, cluster, and story counts appear in the prepare log; the
+existing job summary retains details. A thin news day remains a valid
+reason not to publish. Neither retry bypasses editorial validation.
