@@ -3,6 +3,7 @@ name: Automatic Daily Edition
 on:
   schedule:
     - cron: "30 0 * * *"
+    - cron: "47 3 * * *" # Retry at 09:17 IST without weakening validation.
   workflow_dispatch:
     inputs:
       dry_run:
@@ -23,9 +24,11 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: read
+      actions: read
     outputs:
       date: ${{ steps.prepare.outputs.date }}
       new_edition: ${{ steps.prepare.outputs.new_edition }}
+      skip_release: ${{ steps.prepare.outputs.skip_release }}
     steps:
       - uses: actions/checkout@v7
       - uses: oven-sh/setup-bun@v2
@@ -36,12 +39,37 @@ jobs:
         run: bash scripts/load-edition-archive.sh
       - name: Prepare and validate the edition
         id: prepare
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AAJ_AUTO_CRON: ${{ github.event.schedule }}
         run: |
           set -euo pipefail
-          date=$(bun -e 'import { editorialDateInIndia } from "@aaj-bas/domain"; console.log(editorialDateInIndia())')
+          export AAJ_AUTO_NOW="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            AAJ_AUTO_CREATED_AT="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)"
+            export AAJ_AUTO_CREATED_AT
+          fi
+          unset GH_TOKEN
+          date=$(bun scripts/prepare-auto-edition.ts --date)
           target="content/editions/$date.json"
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            for edition in content/editions/????-??-??.json; do
+              [[ -f "$edition" ]] || continue
+              name=${edition##*/}
+              if [[ "${name%.json}" > "$date" ]]; then
+                echo "Skip $date: newer edition ${name%.json} already exists."
+                echo "skip_release=true" >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
+            done
+          fi
           if [[ -f "$target" ]]; then
             echo "Edition $date is already archived; never overwrite it."
+            if [[ "$GITHUB_EVENT_NAME" == schedule ]] &&
+              bun run edition:smoke --url https://aaj-bas-web.pages.dev --expect-date "$date"; then
+              echo "skip_release=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
           else
             bun scripts/prepare-auto-edition.ts "$target"
             bunx biome format --write "$target"
@@ -62,7 +90,7 @@ jobs:
           retention-days: 2
 
   archive:
-    if: ${{ vars.AUTO_PUBLISH_EDITIONS == 'true' && (github.event_name == 'schedule' || !inputs.dry_run) }}
+    if: ${{ needs.prepare.outputs.skip_release != 'true' && vars.AUTO_PUBLISH_EDITIONS == 'true' && (github.event_name == 'schedule' || !inputs.dry_run) }}
     needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 5
