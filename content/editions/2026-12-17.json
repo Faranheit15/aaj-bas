@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "editionVersion": 1,
+  "status": "published",
+  "reviewMode": "automated",
+  "publishedAt": "2026-12-17T06:24:59.233Z",
+  "updatedAt": "2026-12-17T06:24:59.233Z",
+  "estimatedMinutes": 4,
+  "coreStoryIds": [
+    "s-cluster-e166163ccb54dd47",
+    "s-cluster-13e926a9e063b38b",
+    "s-cluster-47ff23be48ae9395",
+    "s-cluster-8fafbbb90c640433",
+    "s-cluster-55dcd76518161191",
+    "s-cluster-9a54c14f4926d2af",
+    "s-cluster-454657fa75efc33f",
+    "s-cluster-68e393d45c4d8493"
+  ],
+  "interestPools": {
+    "policy-geopolitics": [
+      "s-cluster-7f18a14653e273be",
+      "s-cluster-69e7c22ea29444b2",
+      "s-cluster-45f9789af70fafa3"
+    ],
+    "business-economy": [
+      "s-cluster-0ffe0727a3108142",
+      "s-cluster-1818512db46daedc",
+      "s-cluster-2ec76f9cae47100d"
+    ],
+    "science-health-climate": [
+      "s-cluster-d22c06bcd1eeb7f0",
+      "s-cluster-9fc6d6732591d0d6",
+      "s-cluster-08f0396b09000f75"
+    ],
+    "technology-ai": [
+      "s-cluster-5cd1beeeb4e07324",
+      "s-cluster-f49562d87a862b4e"
+    ]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-e166163ccb54dd47",
+      "slug": "india-s-cluster-e166163ccb54dd47",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "UK-EU SPS Agreement: targeted consultation on food and feed law",
+      "deck": "A consultation to gain feedback from stakeholders on the proposed legislative approach to implement changes to food and feed law to deliver the UK-EU SPS Agreement.",
+      "whatChanged": [
+        "A consultation to gain feedback from stakeholders on the proposed legislative approach to implement changes to food and feed law to deliver the UK-EU SPS Agreement."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-1", "article-2"],
+      "sourceCount": 2,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-16T11:00:01.000Z",
+      "updatedAt": "2026-12-16T11:00:01.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-13e926a9e063b38b",
+      "slug": "india-s-cluster-13e926a9e063b38b",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Transparency data: FCDO senior officials’ business expenses, hospitality and meetings, July to September 2026",
+      "deck": "Data on expenses and hospitality of senior officials, including permanent under secretaries, directors general, and finance and commercial directors' meetings with external organisations.",
+      "whatChanged": [
+        "Data on expenses and hospitality of senior officials, including permanent under secretaries, directors general, and finance and commercial directors' meetings with external organisations."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-3", "article-4", "article-5"],
+      "sourceCount": 3,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-15T16:00:11.000Z",
+      "updatedAt": "2026-12-15T17:49:29.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-47ff23be48ae9395",
+      "slug": "india-s-cluster-47ff23be48ae9395",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Transparency data: Defra gender pay gap report 2026",
+      "deck": "Data on the difference in average earnings between men and women in Defra and its executive agencies from April 2025 to March 2026.",
+      "whatChanged": [
+        "Data on the difference in average earnings between men and women in Defra and its executive agencies from April 2025 to March 2026."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-6", "article-7", "article-8"],
+      "sourceCount": 3,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-15T16:00:47.000Z",
+      "updatedAt": "2026-12-15T17:02:18.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-8fafbbb90c640433",
+      "slug": "world-s-cluster-8fafbbb90c640433",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
+      "deck": "European Commission Statement Brussels, 16 Dec 2026 Prime Minister, dear Narendra, António and me, we are truly honoured to welcome you here, at the heart of the European Union. We have just witnessed the signing...",
+      "whatChanged": [
+        "European Commission Statement Brussels, 16 Dec 2026 Prime Minister, dear Narendra, António and me, we are truly honoured to welcome you here, at the heart of the European Union. We have just witnessed the signing..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-9"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T13:51:12.000Z",
+      "updatedAt": "2026-12-16T17:38:26.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-55dcd76518161191",
+      "slug": "policy-geopolitics-s-cluster-55dcd76518161191",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Statutory guidance: Libya sanctions: guidance",
+      "deck": "Statutory guidance for the Libya sanctions regime, plus a summary of its purposes, scope and prohibitions.",
+      "whatChanged": [
+        "Statutory guidance for the Libya sanctions regime, plus a summary of its purposes, scope and prohibitions."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-10"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T18:38:20.000Z",
+      "updatedAt": "2026-12-16T18:38:20.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9a54c14f4926d2af",
+      "slug": "science-health-climate-s-cluster-9a54c14f4926d2af",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Impact assessment: Banning the sale of high-caffeine energy drinks to children: final impact assessment",
+      "deck": "Sets out the department’s assessment of the ban and its impacts on children, the food and drink industry, enforcement authorities and the health and care sector.",
+      "whatChanged": [
+        "Sets out the department’s assessment of the ban and its impacts on children, the food and drink industry, enforcement authorities and the health and care sector."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-11"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T17:46:51.000Z",
+      "updatedAt": "2026-12-16T17:48:32.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-454657fa75efc33f",
+      "slug": "policy-geopolitics-s-cluster-454657fa75efc33f",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "EU priorities for 2027: competitiveness, resilience and affordability",
+      "deck": "European Commission Joint press release Brussels, 16 Dec 2026 The Presidents of the EU institutions signed a new Joint Declaration today on their shared legislative priorities: strengthening Europe's competitiveness, security, and social...",
+      "whatChanged": [
+        "European Commission Joint press release Brussels, 16 Dec 2026 The Presidents of the EU institutions signed a new Joint Declaration today on their shared legislative priorities: strengthening Europe's competitiveness, security, and social model by end of 2027."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-12"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T16:02:59.000Z",
+      "updatedAt": "2026-12-16T16:02:59.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-68e393d45c4d8493",
+      "slug": "science-health-climate-s-cluster-68e393d45c4d8493",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Corporate report: Committee on Climate Change 2026 progress report: government response",
+      "deck": "Government response to the Climate Change Committee’s (CCC) 2026 assessment of the UK’s progress in reducing emissions.",
+      "whatChanged": [
+        "Government response to the Climate Change Committee’s (CCC) 2026 assessment of the UK’s progress in reducing emissions."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-13"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T16:38:13.000Z",
+      "updatedAt": "2026-12-16T16:38:13.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-7f18a14653e273be",
+      "slug": "policy-geopolitics-s-cluster-7f18a14653e273be",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Peace operations need credible exit strategies and clear partnerships from day one: UK statement at the UN Security Council",
+      "deck": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Making Peace Last.",
+      "whatChanged": [
+        "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Making Peace Last."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-14"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T17:27:29.000Z",
+      "updatedAt": "2026-12-16T17:27:29.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-69e7c22ea29444b2",
+      "slug": "policy-geopolitics-s-cluster-69e7c22ea29444b2",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "South Africa travel advice",
+      "deck": "FCDO travel advice for South Africa. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for South Africa. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-15"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T11:10:00.000Z",
+      "updatedAt": "2026-12-16T16:47:27.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-45f9789af70fafa3",
+      "slug": "policy-geopolitics-s-cluster-45f9789af70fafa3",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Decision: Fisheries: bilateral agreement with Norway for 2027",
+      "deck": "Agreed record of the annual consultations between the UK and Norway for fishing opportunities in 2027.",
+      "whatChanged": [
+        "Agreed record of the annual consultations between the UK and Norway for fishing opportunities in 2027."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-16"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T15:54:14.000Z",
+      "updatedAt": "2026-12-16T15:54:14.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-0ffe0727a3108142",
+      "slug": "business-economy-s-cluster-0ffe0727a3108142",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Accredited official statistics: Energy trends and prices: October - December 2026",
+      "deck": "Monthly production, trade, electricity generation and consumption of coal, electricity, gas, oil and total energy; retail price and EU comparative price data, and petrol & diesel price data.",
+      "whatChanged": [
+        "Monthly production, trade, electricity generation and consumption of coal, electricity, gas, oil and total energy; retail price and EU comparative price data, and petrol & diesel price data."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-17"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T13:43:31.000Z",
+      "updatedAt": "2026-12-16T14:00:50.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1818512db46daedc",
+      "slug": "business-economy-s-cluster-1818512db46daedc",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Look up considerations for trade licences under the Russia sanctions",
+      "deck": "As part of the statutory guidance, this guide lists licencing considerations for trade sanctions licences, and provides links to general licences available.",
+      "whatChanged": [
+        "As part of the statutory guidance, this guide lists licencing considerations for trade sanctions licences, and provides links to general licences available."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-18"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T11:17:48.000Z",
+      "updatedAt": "2026-12-16T11:17:48.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2ec76f9cae47100d",
+      "slug": "business-economy-s-cluster-2ec76f9cae47100d",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "EU and India sign landmark Free Trade Agreement",
+      "deck": "European Commission Press release Brussels, 16 Dec 2026 Today, the EU and India signed their historic free trade agreement (FTA) at the EU-India Leaders' meeting in Brussels, marking a major step forward for one of the EU's most importan...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 16 Dec 2026 Today, the EU and India signed their historic free trade agreement (FTA) at the EU-India Leaders' meeting in Brussels, marking a major step forward for one of the EU's most important strategic partnerships."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-19"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T23:00:00.000Z",
+      "updatedAt": "2026-12-15T23:00:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-d22c06bcd1eeb7f0",
+      "slug": "science-health-climate-s-cluster-d22c06bcd1eeb7f0",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: ​​Evaluation of the 5G Testbeds and Trials programme​",
+      "deck": "Evaluation of the final impact and value for money of the 5G Testbeds and Trials (5GTT) programme.",
+      "whatChanged": [
+        "Evaluation of the final impact and value for money of the 5G Testbeds and Trials (5GTT) programme."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-20"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T13:00:39.000Z",
+      "updatedAt": "2026-12-16T13:00:39.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9fc6d6732591d0d6",
+      "slug": "science-health-climate-s-cluster-9fc6d6732591d0d6",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Official Statistics: Children’s public health nursing: workforce and activity, 2025",
+      "deck": "Official statistics in development on healthy child programme activity, school nursing services and associated workforces in England in 2025.",
+      "whatChanged": [
+        "Official statistics in development on healthy child programme activity, school nursing services and associated workforces in England in 2025."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-21"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T12:29:09.000Z",
+      "updatedAt": "2026-12-16T12:29:09.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-08f0396b09000f75",
+      "slug": "science-health-climate-s-cluster-08f0396b09000f75",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Policy paper: Government response to HSCC's report on fixing the food environment",
+      "deck": "The government's response to the House of Commons' Health and Social Care Committee's (HSCC) 'Food and Weight Management: fixing the food environment' report.",
+      "whatChanged": [
+        "The government's response to the House of Commons' Health and Social Care Committee's (HSCC) 'Food and Weight Management: fixing the food environment' report."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-22"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T11:43:00.000Z",
+      "updatedAt": "2026-12-16T11:43:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-5cd1beeeb4e07324",
+      "slug": "technology-ai-s-cluster-5cd1beeeb4e07324",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "As AI systems become more capable and more autonomous, governments have a responsibility to ensure that the risks are managed and understood: UK Statement at...",
+      "deck": "Statement by Archie Young, UK Ambassador to the General Assembly, at the UN General Assembly meeting on Responsible AI.",
+      "whatChanged": [
+        "Statement by Archie Young, UK Ambassador to the General Assembly, at the UN General Assembly meeting on Responsible AI."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-23"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T17:07:22.000Z",
+      "updatedAt": "2026-12-15T17:07:22.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-f49562d87a862b4e",
+      "slug": "technology-ai-s-cluster-f49562d87a862b4e",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Transparency data: DSIT spending over £25,000 in 2026",
+      "deck": "The Department for Science, Innovation and Technology (DSIT) spending over £25,000 in 2026.",
+      "whatChanged": [
+        "The Department for Science, Innovation and Technology (DSIT) spending over £25,000 in 2026."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-24"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-15T16:00:09.000Z",
+      "updatedAt": "2026-12-15T16:00:09.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "article-1",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "UK-EU SPS Agreement: targeted consultation on food and feed law",
+      "url": "https://www.gov.uk/government/news/uk-eu-sps-agreement-targeted-consultation-on-food-and-feed-law",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T11:00:01.000Z"
+    },
+    {
+      "id": "article-2",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "UK-EU SPS Agreement: targeted consultation on food and feed law",
+      "url": "https://www.gov.uk/government/news/uk-eu-sps-agreement-targeted-consultation-on-food-and-feed-law",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T11:00:01.000Z"
+    },
+    {
+      "id": "article-3",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: FCDO senior officials’ business expenses, hospitality and meetings, July to September 2026",
+      "url": "https://www.gov.uk/government/publications/fcdo-senior-officials-business-expenses-hospitality-and-meetings-july-to-september-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:11.000Z"
+    },
+    {
+      "id": "article-4",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DESNZ: ministerial overseas travel and meetings, July to September 2026",
+      "url": "https://www.gov.uk/government/publications/desnz-ministerial-overseas-travel-and-meetings-july-to-september-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:11.000Z"
+    },
+    {
+      "id": "article-5",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DHSC: special advisers' gifts, hospitality and meetings, July to September 2026",
+      "url": "https://www.gov.uk/government/publications/dhsc-special-advisers-gifts-hospitality-and-meetings-july-to-september-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T17:29:08.000Z"
+    },
+    {
+      "id": "article-6",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: Defra gender pay gap report 2026",
+      "url": "https://www.gov.uk/government/publications/defra-gender-pay-gap-report-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:47.000Z"
+    },
+    {
+      "id": "article-7",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DESNZ: gender pay gap report and data, 2026",
+      "url": "https://www.gov.uk/government/publications/desnz-gender-pay-gap-report-and-data-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T17:02:18.000Z"
+    },
+    {
+      "id": "article-8",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DHSC: gender pay gap report and data 2026",
+      "url": "https://www.gov.uk/government/publications/dhsc-gender-pay-gap-report-and-data-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:29:54.000Z"
+    },
+    {
+      "id": "article-9",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T13:51:12.000Z"
+    },
+    {
+      "id": "article-10",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Statutory guidance: Libya sanctions: guidance",
+      "url": "https://www.gov.uk/government/publications/libya-sanctions-guidance",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T18:38:20.000Z"
+    },
+    {
+      "id": "article-11",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Impact assessment: Banning the sale of high-caffeine energy drinks to children: final impact assessment",
+      "url": "https://www.gov.uk/government/publications/banning-the-sale-of-high-caffeine-energy-drinks-to-children-final-impact-assessment",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T17:46:51.000Z"
+    },
+    {
+      "id": "article-12",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "EU priorities for 2027: competitiveness, resilience and affordability",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2864",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T16:02:59.000Z"
+    },
+    {
+      "id": "article-13",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Corporate report: Committee on Climate Change 2026 progress report: government response",
+      "url": "https://www.gov.uk/government/publications/committee-on-climate-change-2026-progress-report-government-response",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T16:38:13.000Z"
+    },
+    {
+      "id": "article-14",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Peace operations need credible exit strategies and clear partnerships from day one: UK statement at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/peace-operations-need-credible-exit-strategies-and-clear-partnerships-from-day-one-uk-statement-at-the-un-security-council",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T17:27:29.000Z"
+    },
+    {
+      "id": "article-15",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "South Africa travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-africa",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T11:10:00.000Z"
+    },
+    {
+      "id": "article-16",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Decision: Fisheries: bilateral agreement with Norway for 2027",
+      "url": "https://www.gov.uk/government/publications/fisheries-bilateral-agreement-with-norway-for-2027",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T15:54:14.000Z"
+    },
+    {
+      "id": "article-17",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Accredited official statistics: Energy trends and prices: October - December 2026",
+      "url": "https://www.gov.uk/government/statistics/announcements/energy-trends-and-prices-october-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T13:43:31.000Z"
+    },
+    {
+      "id": "article-18",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Look up considerations for trade licences under the Russia sanctions",
+      "url": "https://www.gov.uk/guidance/look-up-considerations-for-trade-licences-under-the-russia-sanctions",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T11:17:48.000Z"
+    },
+    {
+      "id": "article-19",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "EU and India sign landmark Free Trade Agreement",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T23:00:00.000Z"
+    },
+    {
+      "id": "article-20",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Research: ​​Evaluation of the 5G Testbeds and Trials programme​",
+      "url": "https://www.gov.uk/government/publications/evaluation-of-the-5g-testbeds-and-trials-programme",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T13:00:39.000Z"
+    },
+    {
+      "id": "article-21",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Official Statistics: Children’s public health nursing: workforce and activity, 2025",
+      "url": "https://www.gov.uk/government/statistics/childrens-public-health-nursing-workforce-and-activity-2025",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T12:29:09.000Z"
+    },
+    {
+      "id": "article-22",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Policy paper: Government response to HSCC's report on fixing the food environment",
+      "url": "https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T11:43:00.000Z"
+    },
+    {
+      "id": "article-23",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "As AI systems become more capable and more autonomous, governments have a responsibility to ensure that the risks are managed and understood: UK Statement at the UN General Assembly",
+      "url": "https://www.gov.uk/government/speeches/as-ai-systems-become-more-capable-and-more-autonomous-governments-have-a-responsibility-to-ensure-that-the-risks-are-managed-and-understood-uk-stateme",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T17:07:22.000Z"
+    },
+    {
+      "id": "article-24",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: DSIT spending over £25,000 in 2026",
+      "url": "https://www.gov.uk/government/publications/dsit-spending-over-25000-in-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-15T16:00:09.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
