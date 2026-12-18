@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "editionVersion": 1,
+  "status": "published",
+  "reviewMode": "automated",
+  "publishedAt": "2026-12-18T05:46:32.323Z",
+  "updatedAt": "2026-12-18T05:46:32.323Z",
+  "estimatedMinutes": 3,
+  "coreStoryIds": [
+    "s-cluster-776d4fdef98e24ec",
+    "s-cluster-e978ea69f93734dd",
+    "s-cluster-0f964bed82a4fc55",
+    "s-cluster-c8bfdce7e8c755a6",
+    "s-cluster-2486e8e703333aa9",
+    "s-cluster-2eb9709cae3ad464",
+    "s-cluster-3b4723ddcb55298b",
+    "s-cluster-f35fe12d2f3de3b7"
+  ],
+  "interestPools": {
+    "policy-geopolitics": [
+      "s-cluster-6ed474144e80656f",
+      "s-cluster-1482f0f2c82443cc",
+      "s-cluster-44799824fde579ec"
+    ],
+    "business-economy": [
+      "s-cluster-bf15b147a2e0af3a",
+      "s-cluster-b0c8d55862e80cfc",
+      "s-cluster-fb72373306a1e91d"
+    ],
+    "science-health-climate": [
+      "s-cluster-d22c06bcd1eeb7f0",
+      "s-cluster-c0a223dc62b8d91d",
+      "s-cluster-4c55a5d02e66cad0"
+    ],
+    "sports": ["s-cluster-e5f33c8e43bf96bb"]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-776d4fdef98e24ec",
+      "slug": "india-s-cluster-776d4fdef98e24ec",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Healthcare for UK nationals living in Portugal",
+      "deck": "How to get state healthcare if you live, work or study in Portugal.",
+      "whatChanged": [
+        "How to get state healthcare if you live, work or study in Portugal."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-1", "article-2"],
+      "sourceCount": 2,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-17T10:02:08.000Z",
+      "updatedAt": "2026-12-17T10:02:08.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-e978ea69f93734dd",
+      "slug": "india-s-cluster-e978ea69f93734dd",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Burkina Faso: information for victims of rape and sexual assault",
+      "deck": "Information to help British nationals make informed decisions following a rape or other form of sexual assault abroad.",
+      "whatChanged": [
+        "Information to help British nationals make informed decisions following a rape or other form of sexual assault abroad."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-3"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T08:31:06.000Z",
+      "updatedAt": "2026-12-17T18:07:44.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-0f964bed82a4fc55",
+      "slug": "india-s-cluster-0f964bed82a4fc55",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Decision: Coastal access: Section 52 notices for Kimmeridge Bay to Highcliffe",
+      "deck": "These notices set out the Secretary of State’s decision to approve proposals for improving coastal access between Kimmeridge Bay and Highcliffe.",
+      "whatChanged": [
+        "These notices set out the Secretary of State’s decision to approve proposals for improving coastal access between Kimmeridge Bay and Highcliffe."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-4"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T15:49:18.000Z",
+      "updatedAt": "2026-12-17T15:49:18.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-c8bfdce7e8c755a6",
+      "slug": "business-economy-s-cluster-c8bfdce7e8c755a6",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "2027 rate published as government saves from off-patent medicines",
+      "deck": "Government publishes the 2027 VPAG payment rate for branded medicines",
+      "whatChanged": [
+        "Government publishes the 2027 VPAG payment rate for branded medicines"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-5"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T17:59:53.000Z",
+      "updatedAt": "2026-12-17T17:59:53.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2486e8e703333aa9",
+      "slug": "world-s-cluster-2486e8e703333aa9",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
+      "deck": "European Commission Statement Brussels, 16 Dec 2026 Prime Minister, dear Narendra, António and me, we are truly honoured to welcome you here, at the heart of the European Union. We have just witnessed the signing...",
+      "whatChanged": [
+        "European Commission Statement Brussels, 16 Dec 2026 Prime Minister, dear Narendra, António and me, we are truly honoured to welcome you here, at the heart of the European Union. We have just witnessed the signing..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-6"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T13:51:12.000Z",
+      "updatedAt": "2026-12-17T14:28:23.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2eb9709cae3ad464",
+      "slug": "policy-geopolitics-s-cluster-2eb9709cae3ad464",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
+      "deck": "European Commission Press release Brussels, 17 Dec 2026 Today, the European Commission adopted the tentative allocation under the second call for the Security Action for Europe (SAFE) instrument. The financial support provided under the...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 17 Dec 2026 Today, the European Commission adopted the tentative allocation under the second call for the Security Action for Europe (SAFE) instrument. The financial support provided under the second call will help Member States to further boost the EU's defence capabilities, address critical capability gaps and to purchase defence products together."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-7"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T14:35:50.000Z",
+      "updatedAt": "2026-12-17T14:35:50.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3b4723ddcb55298b",
+      "slug": "science-health-climate-s-cluster-3b4723ddcb55298b",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: DHSC public appointments: 2026 to 2027",
+      "deck": "Non-executive appointments to the Department of Health and Social Care's public bodies and committees from April 2026 to March 2027.",
+      "whatChanged": [
+        "Non-executive appointments to the Department of Health and Social Care's public bodies and committees from April 2026 to March 2027."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-8"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T15:39:26.000Z",
+      "updatedAt": "2026-12-17T15:39:26.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-f35fe12d2f3de3b7",
+      "slug": "policy-geopolitics-s-cluster-f35fe12d2f3de3b7",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Decision: Fisheries: bilateral agreement with Norway for 2027",
+      "deck": "Agreed record of the annual consultations between the UK and Norway for fishing opportunities in 2027.",
+      "whatChanged": [
+        "Agreed record of the annual consultations between the UK and Norway for fishing opportunities in 2027."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-9"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T15:54:14.000Z",
+      "updatedAt": "2026-12-17T13:40:40.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-6ed474144e80656f",
+      "slug": "policy-geopolitics-s-cluster-6ed474144e80656f",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "UK Freedom of Religion or Belief Strategy progress report: Minister Elmore's speech, December 2026",
+      "deck": "The UK Special Envoy on Preventing Sexual Violence in Conflict launched the UK Freedom of Religion or Belief Strategy progress report on 14 December.",
+      "whatChanged": [
+        "The UK Special Envoy on Preventing Sexual Violence in Conflict launched the UK Freedom of Religion or Belief Strategy progress report on 14 December."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-10"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T15:53:28.000Z",
+      "updatedAt": "2026-12-17T17:36:44.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1482f0f2c82443cc",
+      "slug": "policy-geopolitics-s-cluster-1482f0f2c82443cc",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
+      "deck": "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on the Middle East.",
+      "whatChanged": [
+        "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on the Middle East."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-11"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T17:21:06.000Z",
+      "updatedAt": "2026-12-17T17:21:06.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-44799824fde579ec",
+      "slug": "policy-geopolitics-s-cluster-44799824fde579ec",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Nigeria travel advice",
+      "deck": "FCDO travel advice for Nigeria. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Nigeria. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-12"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T10:43:21.000Z",
+      "updatedAt": "2026-12-17T16:49:38.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-bf15b147a2e0af3a",
+      "slug": "business-economy-s-cluster-bf15b147a2e0af3a",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Policy paper: Future market arrangements for gas supply and power generation",
+      "deck": "Problems with current market arrangements for gas supply and power generation and the government's plans on how it will make changes.",
+      "whatChanged": [
+        "Problems with current market arrangements for gas supply and power generation and the government's plans on how it will make changes."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-13"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T12:21:31.000Z",
+      "updatedAt": "2026-12-17T12:21:31.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-b0c8d55862e80cfc",
+      "slug": "business-economy-s-cluster-b0c8d55862e80cfc",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Accredited official statistics: Quarterly Energy Prices: December 2026",
+      "deck": "Quarterly statistical publication on energy prices.",
+      "whatChanged": ["Quarterly statistical publication on energy prices."],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-14"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T09:30:16.000Z",
+      "updatedAt": "2026-12-17T11:22:31.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fb72373306a1e91d",
+      "slug": "business-economy-s-cluster-fb72373306a1e91d",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Monthly and annual prices of road fuels and petroleum products",
+      "deck": "Monthly and annual prices of road fuels and fuels used for home heating, plus an index of crude oil prices.",
+      "whatChanged": [
+        "Monthly and annual prices of road fuels and fuels used for home heating, plus an index of crude oil prices."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-15"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T09:30:16.000Z",
+      "updatedAt": "2026-12-17T09:30:16.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-d22c06bcd1eeb7f0",
+      "slug": "science-health-climate-s-cluster-d22c06bcd1eeb7f0",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: ​​Evaluation of the 5G Testbeds and Trials programme​",
+      "deck": "Evaluation of the final impact and value for money of the 5G Testbeds and Trials (5GTT) programme.",
+      "whatChanged": [
+        "Evaluation of the final impact and value for money of the 5G Testbeds and Trials (5GTT) programme."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-16"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T11:32:56.000Z",
+      "updatedAt": "2026-12-17T11:32:56.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-c0a223dc62b8d91d",
+      "slug": "science-health-climate-s-cluster-c0a223dc62b8d91d",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Impact assessment: Banning the sale of high-caffeine energy drinks to children: final impact assessment",
+      "deck": "Sets out the department’s assessment of the ban and its impacts on children, the food and drink industry, enforcement authorities and the health and care sector.",
+      "whatChanged": [
+        "Sets out the department’s assessment of the ban and its impacts on children, the food and drink industry, enforcement authorities and the health and care sector."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-17"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-16T17:46:51.000Z",
+      "updatedAt": "2026-12-17T10:21:29.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-4c55a5d02e66cad0",
+      "slug": "science-health-climate-s-cluster-4c55a5d02e66cad0",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Gas and electricity prices in the non-domestic sector",
+      "deck": "Quarterly and annual gas and electricity prices for the non-domestic sector, including and excluding the Climate Change Levy (CCL), split into consumption size bands.",
+      "whatChanged": [
+        "Quarterly and annual gas and electricity prices for the non-domestic sector, including and excluding the Climate Change Levy (CCL), split into consumption size bands."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-18"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T09:30:17.000Z",
+      "updatedAt": "2026-12-17T09:30:17.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-e5f33c8e43bf96bb",
+      "slug": "sports-s-cluster-e5f33c8e43bf96bb",
+      "topic": "sports",
+      "reportingType": "official",
+      "headline": "Guidance: DUS testing lists for agricultural, vegetable and ornamental plants",
+      "deck": "Who does DUS (distinctiveness, uniformity and stability) testing in the UK, what they test for and how to contact them.",
+      "whatChanged": [
+        "Who does DUS (distinctiveness, uniformity and stability) testing in the UK, what they test for and how to contact them."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-19"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T11:50:34.000Z",
+      "updatedAt": "2026-12-17T11:50:34.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "article-1",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Healthcare for UK nationals living in Portugal",
+      "url": "https://www.gov.uk/guidance/healthcare-in-portugal-including-madeira",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T10:02:08.000Z"
+    },
+    {
+      "id": "article-2",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Healthcare for UK nationals living in Portugal",
+      "url": "https://www.gov.uk/guidance/healthcare-in-portugal-including-madeira",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T10:02:08.000Z"
+    },
+    {
+      "id": "article-3",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Burkina Faso: information for victims of rape and sexual assault",
+      "url": "https://www.gov.uk/guidance/burkina-faso-information-for-victims-of-rape-and-sexual-assault",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T08:31:06.000Z"
+    },
+    {
+      "id": "article-4",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Decision: Coastal access: Section 52 notices for Kimmeridge Bay to Highcliffe",
+      "url": "https://www.gov.uk/government/publications/coastal-access-section-52-notices-for-kimmeridge-bay-to-highcliffe",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T15:49:18.000Z"
+    },
+    {
+      "id": "article-5",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "2027 rate published as government saves from off-patent medicines",
+      "url": "https://www.gov.uk/government/news/2027-rate-published-as-government-saves-from-off-patent-medicines",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T17:59:53.000Z"
+    },
+    {
+      "id": "article-6",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T13:51:12.000Z"
+    },
+    {
+      "id": "article-7",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T14:35:50.000Z"
+    },
+    {
+      "id": "article-8",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: DHSC public appointments: 2026 to 2027",
+      "url": "https://www.gov.uk/government/publications/dhsc-public-appointments-2026-to-2027",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T15:39:26.000Z"
+    },
+    {
+      "id": "article-9",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Decision: Fisheries: bilateral agreement with Norway for 2027",
+      "url": "https://www.gov.uk/government/publications/fisheries-bilateral-agreement-with-norway-for-2027",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T15:54:14.000Z"
+    },
+    {
+      "id": "article-10",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "UK Freedom of Religion or Belief Strategy progress report: Minister Elmore's speech, December 2026",
+      "url": "https://www.gov.uk/government/speeches/uk-freedom-of-religion-or-belief-strategy-progress-report-minister-elmores-speech-december-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T15:53:28.000Z"
+    },
+    {
+      "id": "article-11",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/we-hope-this-can-be-a-moment-to-reinvigorate-the-two-state-solution-and-end-the-humanitarian-crisis-in-gaza-uk-statement-at-the-un-security-council",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T17:21:06.000Z"
+    },
+    {
+      "id": "article-12",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Nigeria travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/nigeria",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T10:43:21.000Z"
+    },
+    {
+      "id": "article-13",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Policy paper: Future market arrangements for gas supply and power generation",
+      "url": "https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T12:21:31.000Z"
+    },
+    {
+      "id": "article-14",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Accredited official statistics: Quarterly Energy Prices: December 2026",
+      "url": "https://www.gov.uk/government/statistics/quarterly-energy-prices-december-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T09:30:16.000Z"
+    },
+    {
+      "id": "article-15",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Monthly and annual prices of road fuels and petroleum products",
+      "url": "https://www.gov.uk/government/statistical-data-sets/oil-and-petroleum-products-monthly-statistics",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T09:30:16.000Z"
+    },
+    {
+      "id": "article-16",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Research: ​​Evaluation of the 5G Testbeds and Trials programme​",
+      "url": "https://www.gov.uk/government/publications/evaluation-of-the-5g-testbeds-and-trials-programme",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T11:32:56.000Z"
+    },
+    {
+      "id": "article-17",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Impact assessment: Banning the sale of high-caffeine energy drinks to children: final impact assessment",
+      "url": "https://www.gov.uk/government/publications/banning-the-sale-of-high-caffeine-energy-drinks-to-children-final-impact-assessment",
+      "sourceType": "official",
+      "publishedAt": "2026-12-16T17:46:51.000Z"
+    },
+    {
+      "id": "article-18",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Gas and electricity prices in the non-domestic sector",
+      "url": "https://www.gov.uk/government/statistical-data-sets/gas-and-electricity-prices-in-the-non-domestic-sector",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T09:30:17.000Z"
+    },
+    {
+      "id": "article-19",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: DUS testing lists for agricultural, vegetable and ornamental plants",
+      "url": "https://www.gov.uk/government/publications/dus-testing-lists-for-agricultural-vegetable-and-ornamental-plants",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T11:50:34.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
