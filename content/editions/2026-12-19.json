@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "editionVersion": 1,
+  "status": "published",
+  "reviewMode": "automated",
+  "publishedAt": "2026-12-19T05:37:15.924Z",
+  "updatedAt": "2026-12-19T05:37:15.924Z",
+  "estimatedMinutes": 3,
+  "coreStoryIds": [
+    "s-cluster-b994b1e9581e367d",
+    "s-cluster-26c4337d034ca6cf",
+    "s-cluster-3c39ca5c932e65cf",
+    "s-cluster-1afdf511617fceec",
+    "s-cluster-0edc64095acc3902",
+    "s-cluster-f35fe12d2f3de3b7",
+    "s-cluster-2884634cb0a280bd",
+    "s-cluster-628918efe98458a2"
+  ],
+  "interestPools": {
+    "science-health-climate": [
+      "s-cluster-8feb159164b2baeb",
+      "s-cluster-27a759353d23a349",
+      "s-cluster-295e1e7110338ae0"
+    ],
+    "business-economy": [
+      "s-cluster-c8bfdce7e8c755a6",
+      "s-cluster-bf15b147a2e0af3a",
+      "s-cluster-d226441e30eff21a"
+    ],
+    "policy-geopolitics": [
+      "s-cluster-2eb9709cae3ad464",
+      "s-cluster-7c0011157a58db1e"
+    ]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-b994b1e9581e367d",
+      "slug": "india-s-cluster-b994b1e9581e367d",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Bird flu (avian influenza): latest situation in England",
+      "deck": "Find out about the latest bird flu situation in England and guidance for bird keepers and the public.",
+      "whatChanged": [
+        "Find out about the latest bird flu situation in England and guidance for bird keepers and the public."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-1"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-18T18:43:34.000Z",
+      "updatedAt": "2026-12-18T18:43:34.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-26c4337d034ca6cf",
+      "slug": "india-s-cluster-26c4337d034ca6cf",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Data Use and Access Act 2025: plans for commencement",
+      "deck": "A summary of the government’s plans for bringing into force provisions in the Data (Use and Access) Act 2025.",
+      "whatChanged": [
+        "A summary of the government’s plans for bringing into force provisions in the Data (Use and Access) Act 2025."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-2"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-18T17:15:17.000Z",
+      "updatedAt": "2026-12-18T17:15:17.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3c39ca5c932e65cf",
+      "slug": "policy-geopolitics-s-cluster-3c39ca5c932e65cf",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Hungary travel advice",
+      "deck": "FCDO travel advice for Hungary. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Hungary. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-3"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-18T16:29:26.000Z",
+      "updatedAt": "2026-12-18T18:44:41.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1afdf511617fceec",
+      "slug": "india-s-cluster-1afdf511617fceec",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Transparency data: MenB vaccination programme: eligible residential further education settings",
+      "deck": "List of residential further education settings whose students may be eligible for the one-off MenB vaccination programme.",
+      "whatChanged": [
+        "List of residential further education settings whose students may be eligible for the one-off MenB vaccination programme."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-4"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-18T16:33:20.000Z",
+      "updatedAt": "2026-12-18T16:33:20.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-0edc64095acc3902",
+      "slug": "policy-geopolitics-s-cluster-0edc64095acc3902",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "This resolution provides clarity on the timeline for UNIFIL’s withdrawal: UK Explanation of Vote at the UN Security Council",
+      "deck": "UK Explanation of Vote delivered by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, following the UN Security Council vote on UNIFIL.",
+      "whatChanged": [
+        "UK Explanation of Vote delivered by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, following the UN Security Council vote on UNIFIL."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-5"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-18T18:12:35.000Z",
+      "updatedAt": "2026-12-18T18:12:35.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-f35fe12d2f3de3b7",
+      "slug": "policy-geopolitics-s-cluster-f35fe12d2f3de3b7",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Decision: Fisheries: bilateral agreement with Norway for 2027",
+      "deck": "Agreed record of the annual consultations between the UK and Norway for fishing opportunities in 2027.",
+      "whatChanged": [
+        "Agreed record of the annual consultations between the UK and Norway for fishing opportunities in 2027."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-6"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-18T14:58:37.000Z",
+      "updatedAt": "2026-12-18T16:45:25.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2884634cb0a280bd",
+      "slug": "science-health-climate-s-cluster-2884634cb0a280bd",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Independent report: Independent review into mental health conditions, ADHD and autism: final report",
+      "deck": "Final report detailing the findings of the independent review into the prevalence and support for mental health conditions, ADHD and autism.",
+      "whatChanged": [
+        "Final report detailing the findings of the independent review into the prevalence and support for mental health conditions, ADHD and autism."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-7"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-18T14:34:53.000Z",
+      "updatedAt": "2026-12-18T14:34:53.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-628918efe98458a2",
+      "slug": "world-s-cluster-628918efe98458a2",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
+      "deck": "European Commission News Brussels, 18 Dec 2026 Commission President von der Leyen and European Council President António Costa met with Indian Prime Minister Modi in Brussels on Wednesday, 16 December, wher...",
+      "whatChanged": [
+        "European Commission News Brussels, 18 Dec 2026 Commission President von der Leyen and European Council President António Costa met with Indian Prime Minister Modi in Brussels on Wednesday, 16 December, wher..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-8"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-18T09:59:05.000Z",
+      "updatedAt": "2026-12-18T09:59:05.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-8feb159164b2baeb",
+      "slug": "science-health-climate-s-cluster-8feb159164b2baeb",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: Epizootic haemorrhagic disease in Spain",
+      "deck": "Preliminary outbreak assessment for epizootic haemorrhagic disease in Spain.",
+      "whatChanged": [
+        "Preliminary outbreak assessment for epizootic haemorrhagic disease in Spain."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-9"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-18T16:15:39.000Z",
+      "updatedAt": "2026-12-18T16:15:39.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-27a759353d23a349",
+      "slug": "science-health-climate-s-cluster-27a759353d23a349",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: Wastewater treatment in England: data for 2024",
+      "deck": "Implementation of the Urban Waste Water Treatment (England and Wales) Regulations 1994.",
+      "whatChanged": [
+        "Implementation of the Urban Waste Water Treatment (England and Wales) Regulations 1994."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-10"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-18T15:00:06.000Z",
+      "updatedAt": "2026-12-18T15:00:06.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-295e1e7110338ae0",
+      "slug": "science-health-climate-s-cluster-295e1e7110338ae0",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: Environmental Indicator Framework: recent updates",
+      "deck": "Recent updates to the Environmental Indicator Framework.",
+      "whatChanged": [
+        "Recent updates to the Environmental Indicator Framework."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-11"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-18T14:45:20.000Z",
+      "updatedAt": "2026-12-18T14:54:13.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-c8bfdce7e8c755a6",
+      "slug": "business-economy-s-cluster-c8bfdce7e8c755a6",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "2027 rate published as government saves from off-patent medicines",
+      "deck": "Government publishes the 2027 VPAG payment rate for branded medicines.",
+      "whatChanged": [
+        "Government publishes the 2027 VPAG payment rate for branded medicines."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-12"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T17:59:00.000Z",
+      "updatedAt": "2026-12-17T17:59:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-bf15b147a2e0af3a",
+      "slug": "business-economy-s-cluster-bf15b147a2e0af3a",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Policy paper: Future market arrangements for gas supply and power generation",
+      "deck": "Problems with current market arrangements for gas supply and power generation and the government's plans on how it will make changes.",
+      "whatChanged": [
+        "Problems with current market arrangements for gas supply and power generation and the government's plans on how it will make changes."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-13"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T12:21:31.000Z",
+      "updatedAt": "2026-12-17T12:21:31.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-d226441e30eff21a",
+      "slug": "business-economy-s-cluster-d226441e30eff21a",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Accredited official statistics: Energy Trends and Prices statistical release: 17 December 2026",
+      "deck": "The latest provisional monthly energy production, trade, electricity generation, consumption and prices statistics produced by the Department for Energy Security and Net Zero.",
+      "whatChanged": [
+        "The latest provisional monthly energy production, trade, electricity generation, consumption and prices statistics produced by the Department for Energy Security and Net Zero."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-14"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T11:22:20.000Z",
+      "updatedAt": "2026-12-17T11:22:31.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2eb9709cae3ad464",
+      "slug": "policy-geopolitics-s-cluster-2eb9709cae3ad464",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
+      "deck": "European Commission Press release Brussels, 17 Dec 2026 Today, the European Commission adopted the tentative allocation under the second call for the Security Action for Europe (SAFE) instrument. The financial support provided under the...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 17 Dec 2026 Today, the European Commission adopted the tentative allocation under the second call for the Security Action for Europe (SAFE) instrument. The financial support provided under the second call will help Member States to further boost the EU's defence capabilities, address critical capability gaps and to purchase defence products together."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-15"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T14:35:50.000Z",
+      "updatedAt": "2026-12-17T14:35:50.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-7c0011157a58db1e",
+      "slug": "policy-geopolitics-s-cluster-7c0011157a58db1e",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "EU adopts 22nd package of sanctions against Russia*",
+      "deck": "European Commission Press release Brussels, 17 Dec 2026 The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia.",
+      "whatChanged": [
+        "European Commission Press release Brussels, 17 Dec 2026 The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-16"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-17T08:28:44.000Z",
+      "updatedAt": "2026-12-17T08:34:49.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "article-1",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Bird flu (avian influenza): latest situation in England",
+      "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
+      "sourceType": "official",
+      "publishedAt": "2026-12-18T18:43:34.000Z"
+    },
+    {
+      "id": "article-2",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Data Use and Access Act 2025: plans for commencement",
+      "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+      "sourceType": "official",
+      "publishedAt": "2026-12-18T17:15:17.000Z"
+    },
+    {
+      "id": "article-3",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Hungary travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/hungary",
+      "sourceType": "official",
+      "publishedAt": "2026-12-18T16:29:26.000Z"
+    },
+    {
+      "id": "article-4",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: MenB vaccination programme: eligible residential further education settings",
+      "url": "https://www.gov.uk/government/publications/menb-vaccination-eligible-residential-further-education-settings",
+      "sourceType": "official",
+      "publishedAt": "2026-12-18T16:33:20.000Z"
+    },
+    {
+      "id": "article-5",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "This resolution provides clarity on the timeline for UNIFIL’s withdrawal: UK Explanation of Vote at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/this-resolution-provides-clarity-on-the-timeline-for-unifils-withdrawal-uk-explanation-of-vote-at-the-un-security-council",
+      "sourceType": "official",
+      "publishedAt": "2026-12-18T18:12:35.000Z"
+    },
+    {
+      "id": "article-6",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Decision: Fisheries: bilateral agreement with Norway for 2027",
+      "url": "https://www.gov.uk/government/publications/fisheries-bilateral-agreement-with-norway-for-2027",
+      "sourceType": "official",
+      "publishedAt": "2026-12-18T14:58:37.000Z"
+    },
+    {
+      "id": "article-7",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Independent report: Independent review into mental health conditions, ADHD and autism: final report",
+      "url": "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report",
+      "sourceType": "official",
+      "publishedAt": "2026-12-18T14:34:53.000Z"
+    },
+    {
+      "id": "article-8",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
+      "sourceType": "official",
+      "publishedAt": "2026-12-18T09:59:05.000Z"
+    },
+    {
+      "id": "article-9",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Research: Epizootic haemorrhagic disease in Spain",
+      "url": "https://www.gov.uk/government/publications/epizootic-haemorrhagic-disease-in-spain",
+      "sourceType": "official",
+      "publishedAt": "2026-12-18T16:15:39.000Z"
+    },
+    {
+      "id": "article-10",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Research: Wastewater treatment in England: data for 2024",
+      "url": "https://www.gov.uk/government/publications/wastewater-treatment-in-england-data-for-2024",
+      "sourceType": "official",
+      "publishedAt": "2026-12-18T15:00:06.000Z"
+    },
+    {
+      "id": "article-11",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Research: Environmental Indicator Framework: recent updates",
+      "url": "https://www.gov.uk/government/publications/environmental-indicator-framework-recent-updates",
+      "sourceType": "official",
+      "publishedAt": "2026-12-18T14:45:20.000Z"
+    },
+    {
+      "id": "article-12",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "2027 rate published as government saves from off-patent medicines",
+      "url": "https://www.gov.uk/government/news/2027-rate-published-as-government-saves-from-off-patent-medicines",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T17:59:00.000Z"
+    },
+    {
+      "id": "article-13",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Policy paper: Future market arrangements for gas supply and power generation",
+      "url": "https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T12:21:31.000Z"
+    },
+    {
+      "id": "article-14",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Accredited official statistics: Energy Trends and Prices statistical release: 17 December 2026",
+      "url": "https://www.gov.uk/government/statistics/energy-trends-and-prices-statistical-release-17-december-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T11:22:20.000Z"
+    },
+    {
+      "id": "article-15",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T14:35:50.000Z"
+    },
+    {
+      "id": "article-16",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "EU adopts 22nd package of sanctions against Russia*",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867",
+      "sourceType": "official",
+      "publishedAt": "2026-12-17T08:28:44.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
