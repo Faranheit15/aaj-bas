@@ -1,6 +1,7 @@
 import { describe, expect, it } from "bun:test";
 import { validateEdition } from "@aaj-bas/domain";
 import { validEdition } from "../packages/test-fixtures/src/index";
+import { autoEditionWindow, isEligibleFeedItem } from "./auto-edition-window";
 import { prepareAutoEdition } from "./prepare-auto-edition";
 
 const now = new Date("2026-08-31T06:00:00Z");
@@ -132,5 +133,101 @@ describe("automatic edition release", () => {
       const candidate = prepareAutoEdition(evidence(), now);
       await Bun.write(output, `${JSON.stringify(candidate, null, 2)}\n`);
     }
+  });
+});
+
+describe("automatic edition dates and diagnostics", () => {
+  const cron = "30 0 * * *";
+  const delayed = new Date("2026-12-15T19:46:48Z");
+
+  it("keeps the intended India date when the run arrives after midnight", () => {
+    const window = autoEditionWindow(delayed, {
+      cron,
+      createdAt: "2026-12-15T19:46:00Z",
+    });
+    expect(window.date).toBe("2026-12-15");
+    expect(new Date(window.latest).toISOString()).toBe(
+      "2026-12-15T18:29:59.999Z",
+    );
+    expect(delayed.getTime() - window.earliest).toBe(48 * 60 * 60 * 1000);
+    expect(autoEditionWindow(delayed).date).toBe("2026-12-16");
+  });
+
+  it("uses the cron occurrence and original creation time, even after queuing", () => {
+    const nextMorning = new Date("2026-12-16T04:00:00Z");
+    expect(
+      autoEditionWindow(nextMorning, {
+        cron,
+        createdAt: "2026-12-15T19:46:00Z",
+      }).date,
+    ).toBe("2026-12-15");
+    expect(
+      autoEditionWindow(nextMorning, {
+        cron,
+        createdAt: "2026-12-16T00:30:00Z",
+      }).date,
+    ).toBe("2026-12-16");
+    expect(
+      autoEditionWindow(nextMorning, {
+        cron: "47 3 * * *",
+        createdAt: "2026-12-16T03:47:00Z",
+      }).date,
+    ).toBe("2026-12-16");
+    expect(() =>
+      autoEditionWindow(nextMorning, {
+        cron,
+        createdAt: "2026-12-14T00:30:00Z",
+      }),
+    ).toThrow(/older than yesterday/);
+    expect(() =>
+      autoEditionWindow(nextMorning, {
+        cron,
+        createdAt: "",
+      }),
+    ).toThrow(/invalid scheduled-run metadata/);
+  });
+
+  it("does not reuse source text updated after the selected edition cutoff", () => {
+    const window = autoEditionWindow(delayed, {
+      cron,
+      createdAt: "2026-12-15T19:46:00Z",
+    });
+    const item = { publishedAt: "2026-12-15T15:00:00Z", updatedAt: null };
+    expect(isEligibleFeedItem(item, window)).toBe(true);
+    expect(
+      isEligibleFeedItem(
+        { ...item, updatedAt: "2026-12-15T19:00:00Z" },
+        window,
+      ),
+    ).toBe(false);
+    expect(
+      isEligibleFeedItem(
+        { ...item, publishedAt: "2026-12-13T17:00:00Z" },
+        window,
+      ),
+    ).toBe(false);
+  });
+
+  it("reports blocking rule IDs and inventory rather than publishing an undersupplied draft", () => {
+    const draft = evidence();
+    const validation = validateEdition({
+      file: "content/drafts/2026-08-31.json",
+      text: JSON.stringify({ ...draft.edition, coreStoryIds: [] }),
+    });
+    expect(() =>
+      prepareAutoEdition(
+        {
+          ...draft,
+          editionValidation: validation,
+          diagnostics: {
+            totalNormalizedItems: 3,
+            totalClusters: 3,
+            coreStoriesCount: 3,
+            poolStoriesCount: 0,
+          },
+        },
+        now,
+      ),
+    ).toThrow(/edition\/schema.*eligible items=3.*core=3/);
   });
 });

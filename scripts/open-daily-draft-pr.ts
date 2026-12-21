@@ -10,29 +10,30 @@
  */
 
 import {
+  composePrBody,
+  createSummarizer,
   type DailyDraftPrOptions,
   type DraftEditionPipelineResult,
   type EditionPipelineInput,
-  type IngestionDiagnostics,
-  type NormalizedFeedItem,
-  type SourceIngestionDiagnostic,
-  GOLDEN_PROMPT_DATASET_FULL,
-  PIPELINE_EXIT_CODES,
-  type SourceRegistry,
-  composePrBody,
-  createSummarizer,
-  fetchFeed,
   fetchableSourcesOf,
+  fetchFeed,
   formatPrBranchName,
   formatPrTitle,
-  getFixtureModeUsageError,
+  GOLDEN_PROMPT_DATASET_FULL,
   generateDraftEditionPipeline,
+  getFixtureModeUsageError,
+  type IngestionDiagnostics,
+  type NormalizedFeedItem,
   normalizeFeedItems,
+  PIPELINE_EXIT_CODES,
   parseDailyDraftPrArgs,
   parseRawFeed,
+  type SourceIngestionDiagnostic,
+  type SourceRegistry,
   sourceRegistrySchema,
   validateSourceRegistries,
 } from "@aaj-bas/domain";
+import { isEligibleFeedItem } from "./auto-edition-window";
 import { PRODUCTION_ENVIRONMENT } from "./fetch-environment";
 
 async function fileExists(path: string): Promise<boolean> {
@@ -250,15 +251,7 @@ export async function runDailyDraftWorkflow(
   const pipelineInput: EditionPipelineInput = {
     date: options.date,
     normalizedItems: sourceWindow
-      ? normalizedItems.filter((item) => {
-          const timestamp = item.publishedAt
-            ? Date.parse(item.publishedAt)
-            : Number.NaN;
-          return (
-            timestamp >= sourceWindow.earliest &&
-            timestamp <= sourceWindow.latest
-          );
-        })
+      ? normalizedItems.filter((item) => isEligibleFeedItem(item, sourceWindow))
       : normalizedItems,
     sourceRegistry,
     ingestionDiagnostics,

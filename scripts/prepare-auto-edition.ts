@@ -1,10 +1,7 @@
 /** Prepare a dated production candidate without using AI or a write token. */
-import {
-  editorialDateInIndia,
-  parseDailyDraftPrArgs,
-  validateEdition,
-} from "@aaj-bas/domain";
+import { parseDailyDraftPrArgs, validateEdition } from "@aaj-bas/domain";
 import { type Edition, editionSchema } from "@aaj-bas/schemas";
+import { autoEditionContext, autoEditionWindow } from "./auto-edition-window";
 import { runDailyDraftWorkflow } from "./open-daily-draft-pr";
 
 type PipelineResult = Awaited<
@@ -21,16 +18,26 @@ interface DraftEvidence
         "fixtureMode" | "successfulSources"
       >
     | undefined;
-  readonly factualReport: Pick<PipelineResult["factualReport"], "passed">;
+  readonly factualReport: Pick<PipelineResult["factualReport"], "passed"> &
+    Partial<Pick<PipelineResult["factualReport"], "stories">>;
   readonly editionValidation: Pick<
     PipelineResult["editionValidation"],
     "publishable"
+  > &
+    Partial<Pick<PipelineResult["editionValidation"], "findings">>;
+  readonly diagnostics?: Pick<
+    PipelineResult["diagnostics"],
+    | "totalNormalizedItems"
+    | "totalClusters"
+    | "coreStoriesCount"
+    | "poolStoriesCount"
   >;
 }
 
 export function prepareAutoEdition(
   evidence: DraftEvidence,
   now: Date,
+  window = autoEditionWindow(now),
 ): Edition {
   const { edition, ingestionDiagnostics } = evidence;
   if (
@@ -42,18 +49,32 @@ export function prepareAutoEdition(
     ingestionDiagnostics.fixtureMode ||
     ingestionDiagnostics.successfulSources === 0
   ) {
+    const rules = new Set([
+      ...(evidence.editionValidation.findings ?? [])
+        .filter((finding) => finding.severity === "blocking")
+        .map((finding) => finding.ruleId),
+      ...(evidence.factualReport.stories ?? [])
+        .flatMap((story) => story.findings)
+        .filter((finding) => finding.severity === "blocking")
+        .map((finding) => finding.ruleId),
+    ]);
+    const d = evidence.diagnostics;
     throw new Error(
-      "Refusing publication: live ingestion or edition validation did not pass.",
+      `Refusing publication for ${window.date}: ${rules.size ? [...rules].sort().join(", ") : "no blocking rule ID reported"}; ` +
+        `live sources=${ingestionDiagnostics?.successfulSources ?? 0}, fixture=${ingestionDiagnostics?.fixtureMode ?? "unknown"}, factual passed=${evidence.factualReport.passed}, edition publishable=${evidence.editionValidation.publishable}` +
+        (d
+          ? `; eligible items=${d.totalNormalizedItems}, clusters=${d.totalClusters}, core=${d.coreStoriesCount}, pool=${d.poolStoriesCount}.`
+          : "."),
     );
   }
   if (
-    edition.date !== editorialDateInIndia(now) ||
+    edition.date !== window.date ||
     edition.status !== "draft" ||
     edition.editionVersion !== 1 ||
     edition.correctionNotes.length !== 0
   ) {
     throw new Error(
-      "Only a new draft for the current editorial date can be published automatically.",
+      "Only a new draft for the selected editorial date can be published automatically.",
     );
   }
   if (
@@ -65,13 +86,12 @@ export function prepareAutoEdition(
       "Automatic publication only accepts deterministic, unreviewed source material.",
     );
   }
-  const cutoff = now.getTime() - 48 * 60 * 60 * 1000;
   const sources = new Map(edition.sources.map((source) => [source.id, source]));
   for (const id of edition.coreStoryIds) {
     const story = edition.stories.find((item) => item.id === id);
     const lead = story ? sources.get(story.sourceIds[0] ?? "") : undefined;
     const publishedAt = lead ? Date.parse(lead.publishedAt) : Number.NaN;
-    if (!(publishedAt >= cutoff && publishedAt <= now.getTime())) {
+    if (!(publishedAt >= window.earliest && publishedAt <= window.latest)) {
       throw new Error(
         `Core story ${id} has no current lead source within 48 hours.`,
       );
@@ -116,8 +136,12 @@ export function prepareAutoEdition(
 }
 
 async function main() {
-  const now = new Date();
-  const date = editorialDateInIndia(now);
+  const { now, window } = autoEditionContext();
+  const { date } = window;
+  if (process.argv.length === 3 && process.argv[2] === "--date") {
+    console.log(date);
+    return;
+  }
   const outPath = process.argv[2];
   if (!outPath || process.argv.length !== 3) {
     throw new Error(
@@ -125,15 +149,17 @@ async function main() {
     );
   }
   const options = parseDailyDraftPrArgs(["--date", date, "--dry-run"]);
-  const outcome = await runDailyDraftWorkflow(options, {
-    earliest: now.getTime() - 48 * 60 * 60 * 1000,
-    latest: now.getTime(),
-  });
+  if (outPath.split("/").at(-1) !== `${date}.json`) {
+    throw new Error(
+      `Candidate filename must match the selected date: ${date}.json.`,
+    );
+  }
+  const outcome = await runDailyDraftWorkflow(options, window);
   const summaryPath = process.env.GITHUB_STEP_SUMMARY;
   if (summaryPath) {
     await Bun.write(summaryPath, outcome.result.summaryMarkdown);
   }
-  const candidate = prepareAutoEdition(outcome.result, now);
+  const candidate = prepareAutoEdition(outcome.result, now, window);
   await Bun.write(outPath, `${JSON.stringify(candidate, null, 2)}\n`);
   console.log(`Validated automated edition for ${date}.`);
 }
