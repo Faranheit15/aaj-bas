@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "editionVersion": 1,
+  "status": "published",
+  "reviewMode": "automated",
+  "publishedAt": "2026-12-22T06:56:50.000Z",
+  "updatedAt": "2026-12-22T06:56:50.000Z",
+  "estimatedMinutes": 3,
+  "coreStoryIds": [
+    "s-cluster-fe15fe9dcfad2d29",
+    "s-cluster-80b70fa9c9bcd5d6",
+    "s-cluster-206f7b1bd661973e",
+    "s-cluster-507db777417b03bc",
+    "s-cluster-cf9dae6cec49c75b",
+    "s-cluster-c011a1d2af16ffed",
+    "s-cluster-616a38339b5de780",
+    "s-cluster-20ac8454a6a92ad9"
+  ],
+  "interestPools": {
+    "policy-geopolitics": [
+      "s-cluster-0d5e79214c30f4ae",
+      "s-cluster-209bbb1b39c015d2",
+      "s-cluster-a22fc46c01e4a2d8"
+    ],
+    "science-health-climate": [
+      "s-cluster-ee5d1c3e3b20cd1b",
+      "s-cluster-a453e44f4bb0347f",
+      "s-cluster-891f3987b6e48890"
+    ]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-fe15fe9dcfad2d29",
+      "slug": "india-s-cluster-fe15fe9dcfad2d29",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Statement by the Commission on the adoption by the US Congress of the MATCH Act",
+      "deck": "European Commission Statement Brussels, 21 Dec 2026 The EU regrets the adoption by the US Congress of the MATCH Act (Multilateral Alignment of Technology Controls on Hardware Act). The EU and the US are strong pa...",
+      "whatChanged": [
+        "European Commission Statement Brussels, 21 Dec 2026 The EU regrets the adoption by the US Congress of the MATCH Act (Multilateral Alignment of Technology Controls on Hardware Act). The EU and the US are strong pa..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-1"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T16:36:54.000Z",
+      "updatedAt": "2026-12-21T16:36:54.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-80b70fa9c9bcd5d6",
+      "slug": "india-s-cluster-80b70fa9c9bcd5d6",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Sweden: information for victims of rape and sexual assault",
+      "deck": "Information to help British nationals make informed decisions following a rape or other form of sexual assault abroad.",
+      "whatChanged": [
+        "Information to help British nationals make informed decisions following a rape or other form of sexual assault abroad."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-2"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T20:10:51.000Z",
+      "updatedAt": "2026-12-21T20:10:51.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-206f7b1bd661973e",
+      "slug": "india-s-cluster-206f7b1bd661973e",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Decision: Coastal access: Section 52 notice for Silverdale to Cleveleys",
+      "deck": "This notice sets out the Secretary of State’s decision to approve the proposals for improving coastal access between Silverdale to Cleveleys.",
+      "whatChanged": [
+        "This notice sets out the Secretary of State’s decision to approve the proposals for improving coastal access between Silverdale to Cleveleys."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-3"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T15:25:16.000Z",
+      "updatedAt": "2026-12-21T17:05:55.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-507db777417b03bc",
+      "slug": "science-health-climate-s-cluster-507db777417b03bc",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: List of medical facilities in China",
+      "deck": "This list of hospitals has been prepared for the convenience of British nationals who may require medical services in China.",
+      "whatChanged": [
+        "This list of hospitals has been prepared for the convenience of British nationals who may require medical services in China."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-4"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T18:37:43.000Z",
+      "updatedAt": "2026-12-21T18:37:43.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-cf9dae6cec49c75b",
+      "slug": "science-health-climate-s-cluster-cf9dae6cec49c75b",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: Bluetongue: epidemiology reports",
+      "deck": "Investigations carried out to describe and explain cases of bluetongue.",
+      "whatChanged": [
+        "Investigations carried out to describe and explain cases of bluetongue."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-5"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T14:09:10.000Z",
+      "updatedAt": "2026-12-21T14:09:10.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-c011a1d2af16ffed",
+      "slug": "world-s-cluster-c011a1d2af16ffed",
+      "topic": "world",
+      "reportingType": "reporting",
+      "headline": "EU natural gas storage levels are the lowest since 2012",
+      "deck": "EU natural gas inventories are the lowest they've been at this time of year since 2012. Slow injection rates during the refill season are contributing to the low inventories, with EU-wide storage beginning the winter season about 75% ful...",
+      "whatChanged": [
+        "EU natural gas inventories are the lowest they've been at this time of year since 2012. Slow injection rates during the refill season are contributing to the low inventories, with EU-wide storage beginning the winter season about 75% full as of October 31 compared with 81% at the same time in 2025, according to data from Gas Infrastructure Europe."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-6"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T14:00:00.000Z",
+      "updatedAt": "2026-12-21T14:00:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-616a38339b5de780",
+      "slug": "technology-ai-s-cluster-616a38339b5de780",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Guidance: Cyber Resilience Pledge - list of signatories",
+      "deck": "A list of organisations which have signed the Cyber Resilience Pledge.",
+      "whatChanged": [
+        "A list of organisations which have signed the Cyber Resilience Pledge."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-7"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T12:12:08.000Z",
+      "updatedAt": "2026-12-21T12:12:08.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-20ac8454a6a92ad9",
+      "slug": "technology-ai-s-cluster-20ac8454a6a92ad9",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Enabling interoperable electric vehicle (EV) smart charging and vehicle-to-grid (V2G) technology",
+      "deck": "We're seeking views on a proposal to mandate the ISO 15118-20 EV to charge point communication standard and free and real-time access to EV battery data for authorised third parties.",
+      "whatChanged": [
+        "We're seeking views on a proposal to mandate the ISO 15118-20 EV to charge point communication standard and free and real-time access to EV battery data for authorised third parties."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-8"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T09:30:00.000Z",
+      "updatedAt": "2026-12-21T09:30:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-0d5e79214c30f4ae",
+      "slug": "policy-geopolitics-s-cluster-0d5e79214c30f4ae",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Drones have transformed the war in Sudan, bringing death and destruction to civilians far beyond the conflict’s front lines: UK statement at the UN Security...",
+      "deck": "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on Sudan.",
+      "whatChanged": [
+        "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on Sudan."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-9"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T17:05:37.000Z",
+      "updatedAt": "2026-12-21T17:05:37.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-209bbb1b39c015d2",
+      "slug": "policy-geopolitics-s-cluster-209bbb1b39c015d2",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Papua New Guinea travel advice",
+      "deck": "FCDO travel advice for Papua New Guinea. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Papua New Guinea. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-10"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T09:59:35.000Z",
+      "updatedAt": "2026-12-21T16:56:29.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a22fc46c01e4a2d8",
+      "slug": "policy-geopolitics-s-cluster-a22fc46c01e4a2d8",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "International treaty: Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships, 2009 [MS No.12/2026]",
+      "deck": "This treaty was presented to Parliament in November 2026.",
+      "whatChanged": [
+        "This treaty was presented to Parliament in November 2026."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-11"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T14:44:37.000Z",
+      "updatedAt": "2026-12-21T14:44:37.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-ee5d1c3e3b20cd1b",
+      "slug": "science-health-climate-s-cluster-ee5d1c3e3b20cd1b",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: Avian influenza (bird flu) and Newcastle disease compartment scheme: approved flock farms and hatcheries",
+      "deck": "Find out which premises are approved to Great Britain standards in the compartmentalisation scheme and get their approval numbers.",
+      "whatChanged": [
+        "Find out which premises are approved to Great Britain standards in the compartmentalisation scheme and get their approval numbers."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-12"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T11:38:44.000Z",
+      "updatedAt": "2026-12-21T11:38:44.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a453e44f4bb0347f",
+      "slug": "science-health-climate-s-cluster-a453e44f4bb0347f",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Environment Secretary hails British farmers and food producers at the “heart of Christmas”",
+      "deck": "Dame Angela Eagle pays tribute to the 4 million people working in food and farming who put Christmas dinner on our tables every year",
+      "whatChanged": [
+        "Dame Angela Eagle pays tribute to the 4 million people working in food and farming who put Christmas dinner on our tables every year"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-13"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T11:35:07.000Z",
+      "updatedAt": "2026-12-21T11:35:07.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-891f3987b6e48890",
+      "slug": "science-health-climate-s-cluster-891f3987b6e48890",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "People across England can help shape how local waterways are protected",
+      "deck": "Two consultations are now open on plans to improve the water environment in each region",
+      "whatChanged": [
+        "Two consultations are now open on plans to improve the water environment in each region"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-14"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T11:26:33.000Z",
+      "updatedAt": "2026-12-21T11:26:33.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "article-1",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Statement by the Commission on the adoption by the US Congress of the MATCH Act",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T16:36:54.000Z"
+    },
+    {
+      "id": "article-2",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Sweden: information for victims of rape and sexual assault",
+      "url": "https://www.gov.uk/guidance/sweden-information-for-victims-of-rape-and-sexual-assault",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T20:10:51.000Z"
+    },
+    {
+      "id": "article-3",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Decision: Coastal access: Section 52 notice for Silverdale to Cleveleys",
+      "url": "https://www.gov.uk/government/publications/coastal-access-section-52-notice-for-silverdale-to-cleveleys",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T15:25:16.000Z"
+    },
+    {
+      "id": "article-4",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: List of medical facilities in China",
+      "url": "https://www.gov.uk/government/publications/list-of-hospitals-in-china",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T18:37:43.000Z"
+    },
+    {
+      "id": "article-5",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Research: Bluetongue: epidemiology reports",
+      "url": "https://www.gov.uk/government/publications/bluetongue-epidemiology-reports",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T14:09:10.000Z"
+    },
+    {
+      "id": "article-6",
+      "publisher": "U.S. Energy Information Administration",
+      "attribution": "Source: U.S. Energy Information Administration.",
+      "termsUrl": "https://www.eia.gov/about/copyrights_reuse.php",
+      "title": "EU natural gas storage levels are the lowest since 2012",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+      "sourceType": "research",
+      "publishedAt": "2026-12-21T14:00:00.000Z"
+    },
+    {
+      "id": "article-7",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Cyber Resilience Pledge - list of signatories",
+      "url": "https://www.gov.uk/government/publications/cyber-resilience-pledge-list-of-signatories",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T12:12:08.000Z"
+    },
+    {
+      "id": "article-8",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Enabling interoperable electric vehicle (EV) smart charging and vehicle-to-grid (V2G) technology",
+      "url": "https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T09:30:00.000Z"
+    },
+    {
+      "id": "article-9",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Drones have transformed the war in Sudan, bringing death and destruction to civilians far beyond the conflict’s front lines: UK statement at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/drones-have-transformed-the-war-in-sudan-bringing-death-and-destruction-to-civilians-far-beyond-the-conflicts-front-lines-uk-statement-at-the-un-secur",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T17:05:37.000Z"
+    },
+    {
+      "id": "article-10",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Papua New Guinea travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T09:59:35.000Z"
+    },
+    {
+      "id": "article-11",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "International treaty: Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships, 2009 [MS No.12/2026]",
+      "url": "https://www.gov.uk/government/publications/hong-kong-international-convention-for-the-safe-and-environmentally-sound-recycling-of-ships-2009-ms-no122026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T14:44:37.000Z"
+    },
+    {
+      "id": "article-12",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Avian influenza (bird flu) and Newcastle disease compartment scheme: approved flock farms and hatcheries",
+      "url": "https://www.gov.uk/government/publications/avian-influenza-bird-flu-and-newcastle-disease-compartment-scheme-approved-flock-farms-and-hatcheries",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T11:38:44.000Z"
+    },
+    {
+      "id": "article-13",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Environment Secretary hails British farmers and food producers at the “heart of Christmas”",
+      "url": "https://www.gov.uk/government/news/environment-secretary-hails-british-farmers-and-food-producers-at-the-heart-of-christmas",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T11:35:07.000Z"
+    },
+    {
+      "id": "article-14",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "People across England can help shape how local waterways are protected",
+      "url": "https://www.gov.uk/government/news/people-across-england-can-help-shape-how-local-waterways-are-protected",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T11:26:33.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
