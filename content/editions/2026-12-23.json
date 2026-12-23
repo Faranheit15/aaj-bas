@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "editionVersion": 1,
+  "status": "published",
+  "reviewMode": "automated",
+  "publishedAt": "2026-12-23T06:25:26.000Z",
+  "updatedAt": "2026-12-23T06:25:26.000Z",
+  "estimatedMinutes": 3,
+  "coreStoryIds": [
+    "s-cluster-3867fe28c8754ab5",
+    "s-cluster-da1fe2c24ee2a717",
+    "s-cluster-963e4c962c66bf3a",
+    "s-cluster-e102977d8ac11af1",
+    "s-cluster-5dcfb2078c4e9931",
+    "s-cluster-7b8da84bff6af93e",
+    "s-cluster-14511d87631ceb63",
+    "s-cluster-c0a0b6bdc6fed06d"
+  ],
+  "interestPools": {
+    "science-health-climate": [
+      "s-cluster-4a7131cde61db6fc",
+      "s-cluster-8c128e22671c803b",
+      "s-cluster-9ef50b4f4fb8dce2"
+    ],
+    "policy-geopolitics": [
+      "s-cluster-4334a247725d03ca",
+      "s-cluster-8b7fda32fa2c5cbc",
+      "s-cluster-9d48eb292c7b2068"
+    ],
+    "sports": ["s-cluster-11e5f94076b63271"],
+    "technology-ai": [
+      "s-cluster-616a38339b5de780",
+      "s-cluster-20ac8454a6a92ad9"
+    ]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-3867fe28c8754ab5",
+      "slug": "india-s-cluster-3867fe28c8754ab5",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Independent report: Vaccination of poultry against highly pathogenic avian influenza (HPAI): taskforce update 2026",
+      "deck": "An update on the work of the joint industry and cross-government taskforce, following its 2025 report on vaccination of poultry against highly pathogenic avian influenza (HPAI).",
+      "whatChanged": [
+        "An update on the work of the joint industry and cross-government taskforce, following its 2025 report on vaccination of poultry against highly pathogenic avian influenza (HPAI)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-1"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-23T00:01:03.000Z",
+      "updatedAt": "2026-12-23T00:01:03.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-da1fe2c24ee2a717",
+      "slug": "science-health-climate-s-cluster-da1fe2c24ee2a717",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "ENVIRONMENT SECRETARY SAVES CHRISTMAS: big progress on new bird flu vaccine to protect turkeys",
+      "deck": "Christmas cheer for nation's favourite festive meat – as Government and industry reveal “encouraging” poultry trial",
+      "whatChanged": [
+        "Christmas cheer for nation's favourite festive meat – as Government and industry reveal “encouraging” poultry trial"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-2"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-23T00:01:03.000Z",
+      "updatedAt": "2026-12-23T00:01:03.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-963e4c962c66bf3a",
+      "slug": "india-s-cluster-963e4c962c66bf3a",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Notice: UK ETS allocation table for operators of installations",
+      "deck": "These tables contain a list of each installation’s free allocation for the 2021 to 2026 allocation period, and the 2027 year of the 2027 to 2030 allocation period.",
+      "whatChanged": [
+        "These tables contain a list of each installation’s free allocation for the 2021 to 2026 allocation period, and the 2027 year of the 2027 to 2030 allocation period."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-3"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-22T17:15:00.000Z",
+      "updatedAt": "2026-12-22T17:15:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-e102977d8ac11af1",
+      "slug": "india-s-cluster-e102977d8ac11af1",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Guidance: UK ETS: Activity level report template",
+      "deck": "For operators to use to submit activity level reports to their regulator.",
+      "whatChanged": [
+        "For operators to use to submit activity level reports to their regulator."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-4"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-22T17:15:00.000Z",
+      "updatedAt": "2026-12-22T17:15:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-5dcfb2078c4e9931",
+      "slug": "policy-geopolitics-s-cluster-5dcfb2078c4e9931",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Georgia travel advice",
+      "deck": "FCDO travel advice for Georgia. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Georgia. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-5"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T10:46:01.000Z",
+      "updatedAt": "2026-12-22T15:12:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-7b8da84bff6af93e",
+      "slug": "world-s-cluster-7b8da84bff6af93e",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "The International Residual Mechanism for Criminal Tribunals must transition towards a substantially smaller, more efficient framework: UK Explanation of Vote...",
+      "deck": "UK Explanation of Vote delivered by Legal Adviser Colin McIntyre following the UN Security Council vote on the International Residual Mechanism for Criminal Tribunals.",
+      "whatChanged": [
+        "UK Explanation of Vote delivered by Legal Adviser Colin McIntyre following the UN Security Council vote on the International Residual Mechanism for Criminal Tribunals."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-6"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-22T14:15:38.000Z",
+      "updatedAt": "2026-12-22T14:15:38.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-14511d87631ceb63",
+      "slug": "science-health-climate-s-cluster-14511d87631ceb63",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: Adult social care client level data, England: background quality and methodology",
+      "deck": "How the Department of Health and Social Care (DHSC) puts together the statistics in its quarterly reports.",
+      "whatChanged": [
+        "How the Department of Health and Social Care (DHSC) puts together the statistics in its quarterly reports."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-7"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-22T09:30:05.000Z",
+      "updatedAt": "2026-12-22T09:30:05.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-c0a0b6bdc6fed06d",
+      "slug": "world-s-cluster-c0a0b6bdc6fed06d",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Daily News 21 / 12 / 2026",
+      "deck": "European Commission Daily news Brussels, 21 Dec 2026 Simplified EU rules on deforestation to enter into application On 30 December 2026, the revised, simplified EU Deforestation Regulation (EUDR) will enter into ...",
+      "whatChanged": [
+        "European Commission Daily news Brussels, 21 Dec 2026 Simplified EU rules on deforestation to enter into application On 30 December 2026, the revised, simplified EU Deforestation Regulation (EUDR) will enter into ..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-8"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T10:24:02.000Z",
+      "updatedAt": "2026-12-22T10:37:35.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-4a7131cde61db6fc",
+      "slug": "science-health-climate-s-cluster-4a7131cde61db6fc",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: African swine fever in pigs and wild boars in Europe",
+      "deck": "Updated outbreak assessment for African swine fever in wild boar and domestic pigs in Europe.",
+      "whatChanged": [
+        "Updated outbreak assessment for African swine fever in wild boar and domestic pigs in Europe."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-9"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-22T14:59:21.000Z",
+      "updatedAt": "2026-12-22T14:59:21.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-8c128e22671c803b",
+      "slug": "science-health-climate-s-cluster-8c128e22671c803b",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: Precision bred organism marketing notice (reference: PBM/26/SOLY/003)",
+      "deck": "Information on a precision breeding marketing notice submitted for three tomato plants and their precision bred status.",
+      "whatChanged": [
+        "Information on a precision breeding marketing notice submitted for three tomato plants and their precision bred status."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-10"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-22T14:57:10.000Z",
+      "updatedAt": "2026-12-22T14:58:20.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9ef50b4f4fb8dce2",
+      "slug": "science-health-climate-s-cluster-9ef50b4f4fb8dce2",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Transparency data: UK biennial transparency report and national communication to the UNFCCC, 2026",
+      "deck": "Report to the United Nations Framework Convention on Climate Change (UNFCCC) on the UK’s progress towards its climate commitments.",
+      "whatChanged": [
+        "Report to the United Nations Framework Convention on Climate Change (UNFCCC) on the UK’s progress towards its climate commitments."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-11"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-22T12:46:44.000Z",
+      "updatedAt": "2026-12-22T12:46:44.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-4334a247725d03ca",
+      "slug": "policy-geopolitics-s-cluster-4334a247725d03ca",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Guidance: The UK Sanctions List",
+      "deck": "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why.",
+      "whatChanged": [
+        "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-12"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-22T10:34:27.000Z",
+      "updatedAt": "2026-12-22T10:34:27.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-8b7fda32fa2c5cbc",
+      "slug": "policy-geopolitics-s-cluster-8b7fda32fa2c5cbc",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Syria: list of designations and sanctions notices",
+      "deck": "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List.",
+      "whatChanged": [
+        "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-13"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-22T10:34:08.000Z",
+      "updatedAt": "2026-12-22T10:34:08.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9d48eb292c7b2068",
+      "slug": "policy-geopolitics-s-cluster-9d48eb292c7b2068",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Transparency data: Department for Energy Security and Net Zero major projects: accounting officer assessments",
+      "deck": "Accounting officer assessment summaries for the Department for Energy Security and Net Zero programmes and projects.",
+      "whatChanged": [
+        "Accounting officer assessment summaries for the Department for Energy Security and Net Zero programmes and projects."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-14"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-22T10:30:05.000Z",
+      "updatedAt": "2026-12-22T10:30:05.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-11e5f94076b63271",
+      "slug": "sports-s-cluster-11e5f94076b63271",
+      "topic": "sports",
+      "reportingType": "official",
+      "headline": "Submit tuberculosis (TB) test results using Sam",
+      "deck": "Use Sam to submit TB test results online if you are an Official Veterinarian (OV) or Approved TB Tester (ATT).",
+      "whatChanged": [
+        "Use Sam to submit TB test results online if you are an Official Veterinarian (OV) or Approved TB Tester (ATT)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-15"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-22T14:56:34.000Z",
+      "updatedAt": "2026-12-22T14:56:34.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-616a38339b5de780",
+      "slug": "technology-ai-s-cluster-616a38339b5de780",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Guidance: Cyber Resilience Pledge - list of signatories",
+      "deck": "A list of organisations which have signed the Cyber Resilience Pledge.",
+      "whatChanged": [
+        "A list of organisations which have signed the Cyber Resilience Pledge."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-16"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T12:12:08.000Z",
+      "updatedAt": "2026-12-21T12:12:08.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-20ac8454a6a92ad9",
+      "slug": "technology-ai-s-cluster-20ac8454a6a92ad9",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Enabling interoperable electric vehicle (EV) smart charging and vehicle-to-grid (V2G) technology",
+      "deck": "We're seeking views on a proposal to mandate the ISO 15118-20 EV to charge point communication standard and free and real-time access to EV battery data for authorised third parties.",
+      "whatChanged": [
+        "We're seeking views on a proposal to mandate the ISO 15118-20 EV to charge point communication standard and free and real-time access to EV battery data for authorised third parties."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-17"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-21T09:30:00.000Z",
+      "updatedAt": "2026-12-21T09:30:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "article-1",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Independent report: Vaccination of poultry against highly pathogenic avian influenza (HPAI): taskforce update 2026",
+      "url": "https://www.gov.uk/government/publications/vaccination-of-poultry-against-highly-pathogenic-avian-influenza-hpai-taskforce-update-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-23T00:01:03.000Z"
+    },
+    {
+      "id": "article-2",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "ENVIRONMENT SECRETARY SAVES CHRISTMAS: big progress on new bird flu vaccine to protect turkeys",
+      "url": "https://www.gov.uk/government/news/environment-secretary-saves-christmas-big-progress-on-new-bird-flu-vaccine-to-protect-turkeys",
+      "sourceType": "official",
+      "publishedAt": "2026-12-23T00:01:03.000Z"
+    },
+    {
+      "id": "article-3",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Notice: UK ETS allocation table for operators of installations",
+      "url": "https://www.gov.uk/government/publications/uk-ets-allocation-table-for-operators-of-installations",
+      "sourceType": "official",
+      "publishedAt": "2026-12-22T17:15:00.000Z"
+    },
+    {
+      "id": "article-4",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: UK ETS: Activity level report template",
+      "url": "https://www.gov.uk/government/publications/uk-ets-activity-level-report-template",
+      "sourceType": "official",
+      "publishedAt": "2026-12-22T17:15:00.000Z"
+    },
+    {
+      "id": "article-5",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Georgia travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/georgia",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T10:46:01.000Z"
+    },
+    {
+      "id": "article-6",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "The International Residual Mechanism for Criminal Tribunals must transition towards a substantially smaller, more efficient framework: UK Explanation of Vote at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of",
+      "sourceType": "official",
+      "publishedAt": "2026-12-22T14:15:38.000Z"
+    },
+    {
+      "id": "article-7",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Adult social care client level data, England: background quality and methodology",
+      "url": "https://www.gov.uk/government/publications/adult-social-care-client-level-data-england-background-quality-and-methodology",
+      "sourceType": "official",
+      "publishedAt": "2026-12-22T09:30:05.000Z"
+    },
+    {
+      "id": "article-8",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Daily News 21 / 12 / 2026",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T10:24:02.000Z"
+    },
+    {
+      "id": "article-9",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Research: African swine fever in pigs and wild boars in Europe",
+      "url": "https://www.gov.uk/government/publications/african-swine-fever-in-pigs-and-boars-in-europe",
+      "sourceType": "official",
+      "publishedAt": "2026-12-22T14:59:21.000Z"
+    },
+    {
+      "id": "article-10",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Research: Precision bred organism marketing notice (reference: PBM/26/SOLY/003)",
+      "url": "https://www.gov.uk/government/publications/precision-bred-organism-marketing-notice-reference-pbm26soly003",
+      "sourceType": "official",
+      "publishedAt": "2026-12-22T14:57:10.000Z"
+    },
+    {
+      "id": "article-11",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: UK biennial transparency report and national communication to the UNFCCC, 2026",
+      "url": "https://www.gov.uk/government/publications/uk-biennial-transparency-report-and-national-communication-to-the-unfccc-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-22T12:46:44.000Z"
+    },
+    {
+      "id": "article-12",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: The UK Sanctions List",
+      "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "sourceType": "official",
+      "publishedAt": "2026-12-22T10:34:27.000Z"
+    },
+    {
+      "id": "article-13",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Syria: list of designations and sanctions notices",
+      "url": "https://www.gov.uk/guidance/syria-list-of-designations-and-sanctions-notices",
+      "sourceType": "official",
+      "publishedAt": "2026-12-22T10:34:08.000Z"
+    },
+    {
+      "id": "article-14",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: Department for Energy Security and Net Zero major projects: accounting officer assessments",
+      "url": "https://www.gov.uk/government/publications/department-for-energy-security-and-net-zero-major-projects-accounting-officer-assessments",
+      "sourceType": "official",
+      "publishedAt": "2026-12-22T10:30:05.000Z"
+    },
+    {
+      "id": "article-15",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Submit tuberculosis (TB) test results using Sam",
+      "url": "https://www.gov.uk/guidance/sam-enrol-or-sign-in-to-submit-tuberculosis-tb-test-results",
+      "sourceType": "official",
+      "publishedAt": "2026-12-22T14:56:34.000Z"
+    },
+    {
+      "id": "article-16",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Cyber Resilience Pledge - list of signatories",
+      "url": "https://www.gov.uk/government/publications/cyber-resilience-pledge-list-of-signatories",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T12:12:08.000Z"
+    },
+    {
+      "id": "article-17",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Enabling interoperable electric vehicle (EV) smart charging and vehicle-to-grid (V2G) technology",
+      "url": "https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology",
+      "sourceType": "official",
+      "publishedAt": "2026-12-21T09:30:00.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
