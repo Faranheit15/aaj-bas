@@ -46,8 +46,18 @@ export function rankAndComposeCandidates(
 
   const scoredCandidates: RankedStoryCandidate[] = [];
 
+  const getSourceRegion =
+    options?.getSourceRegion ??
+    ((id: string) =>
+      options?.sourceRegistry?.sources.find((source) => source.id === id)
+        ?.region);
+
   for (const cluster of clusters) {
-    const topic = classifyStoryTopic(cluster, options?.sourceRegistry);
+    const topic = classifyStoryTopic(
+      cluster,
+      options?.sourceRegistry,
+      getSourceRegion,
+    );
     const recency = calculateRecencyScore(
       cluster.lastPublishedAt,
       referenceDate,
@@ -60,7 +70,7 @@ export function rankAndComposeCandidates(
     );
     const indiaRelevance = calculateIndiaRelevanceScore(
       cluster,
-      options?.getSourceRegion,
+      getSourceRegion,
     );
     const repetitionPenalty = calculateRepetitionPenalty(
       cluster.representativeTitle,

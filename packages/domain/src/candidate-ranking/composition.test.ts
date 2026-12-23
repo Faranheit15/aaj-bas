@@ -1,5 +1,5 @@
-import { describe, expect, it } from "vitest";
 import type { TopicSlug } from "@aaj-bas/schemas";
+import { describe, expect, it } from "vitest";
 import type { StoryCluster } from "../clustering";
 import { composeEditionCandidates } from "./composition";
 import type { RankedStoryCandidate } from "./types";
@@ -113,5 +113,40 @@ describe("Edition candidate composition", () => {
       (c) => c.primarySourceId === "the-hindu",
     );
     expect(hinduCore.length).toBe(2);
+  });
+
+  it("restores publisher coverage through an existing pool slot without changing core or caps", () => {
+    const candidates = [
+      makeCandidate("c1", "science-health-climate", "a", 0.99),
+      makeCandidate("c2", "science-health-climate", "a", 0.98),
+      makeCandidate("c3", "science-health-climate", "b", 0.97),
+      makeCandidate("c4", "policy-geopolitics", "b", 0.96),
+      makeCandidate("c5", "policy-geopolitics", "c", 0.95),
+      makeCandidate("c6", "policy-geopolitics", "c", 0.94),
+      makeCandidate("c7", "world", "d", 0.93),
+      makeCandidate("c8", "technology-ai", "e", 0.92),
+      makeCandidate("p1", "science-health-climate", "a", 0.91),
+      makeCandidate("p2", "science-health-climate", "b", 0.9),
+      makeCandidate("p3", "science-health-climate", "c", 0.89),
+      makeCandidate("p4", "science-health-climate", "f", 0.88),
+    ];
+    const result = composeEditionCandidates(candidates, {
+      maxPoolStoriesPerTopic: 3,
+    });
+    expect(result.coreCandidates.map((c) => c.cluster.id)).toEqual(
+      candidates.slice(0, 8).map((c) => c.cluster.id),
+    );
+    expect(
+      result.topicPools["science-health-climate"]?.map((c) => c.cluster.id),
+    ).toEqual(["p1", "p2", "p4"]);
+    expect(result.rejectedCandidates.map((c) => c.cluster.id)).toEqual(["p3"]);
+    expect(result.diagnostics.indiaContextCountInCore).toBe(0);
+    expect(result.diagnostics.poolCount).toBe(3);
+    const impossible = composeEditionCandidates(candidates.slice(0, -1), {
+      maxPoolStoriesPerTopic: 3,
+    });
+    expect(
+      impossible.topicPools["science-health-climate"]?.map((c) => c.cluster.id),
+    ).toEqual(["p1", "p2", "p3"]);
   });
 });
