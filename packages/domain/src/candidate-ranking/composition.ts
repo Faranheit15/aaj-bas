@@ -117,6 +117,118 @@ export function composeEditionCandidates(
     }
   }
 
+  // Only repair an underfilled core; preserve the ordinary ranked selection
+  // whenever it already fills the quota. An augmenting path can exchange
+  // selected edges for unselected ones while respecting both diversity caps.
+  if (coreCandidates.length < coreStoryCount) {
+    const selected = new Set(
+      allRanked.flatMap((candidate, i) =>
+        candidate.decision === "selected_core" ? [i] : [],
+      ),
+    );
+    const publishers = [...new Set(allRanked.map(publisherOf))];
+    const publisherNode = (publisher: string) => `publisher:${publisher}`;
+    const topicNode = (topic: TopicSlug) => `topic:${topic}`;
+    while (selected.size < coreStoryCount) {
+      const publisherCounts = new Map<string, number>();
+      const topicCounts = new Map<TopicSlug, number>();
+      for (const i of selected) {
+        const c = allRanked[i];
+        if (!c) continue;
+        const pub = publisherOf(c);
+        publisherCounts.set(pub, (publisherCounts.get(pub) ?? 0) + 1);
+        topicCounts.set(c.topic, (topicCounts.get(c.topic) ?? 0) + 1);
+      }
+      const queue = publishers
+        .filter(
+          (pub) =>
+            (publisherCounts.get(pub) ?? 0) < maxCoreStoriesPerPrimaryPublisher,
+        )
+        .map(publisherNode);
+      const previous = new Map<string, { from: string; index: number } | null>(
+        queue.map((node) => [node, null]),
+      );
+      let end: string | undefined;
+      for (let q = 0; q < queue.length && end === undefined; q += 1) {
+        const node = queue[q];
+        if (node === undefined) continue;
+        // Forward edges in rank order, reverse edges lowest-ranked first.
+        const forward = node.startsWith("publisher:");
+        for (let offset = 0; offset < allRanked.length; offset += 1) {
+          const i = forward ? offset : allRanked.length - offset - 1;
+          const c = allRanked[i];
+          if (!c) continue;
+          const pub = publisherNode(publisherOf(c));
+          const topic = topicNode(c.topic);
+          if (
+            forward
+              ? pub !== node || selected.has(i)
+              : topic !== node || !selected.has(i)
+          )
+            continue;
+          const next = forward ? topic : pub;
+          if (previous.has(next)) continue;
+          previous.set(next, { from: node, index: i });
+          if (
+            forward &&
+            (topicCounts.get(c.topic) ?? 0) < maxCoreStoriesPerTopic
+          ) {
+            end = next;
+            break;
+          }
+          queue.push(next);
+        }
+      }
+      if (end === undefined) break; // No feasible augmentation; fail closed.
+      for (let node = end; ; ) {
+        const edge = previous.get(node);
+        if (!edge) break;
+        if (selected.has(edge.index)) selected.delete(edge.index);
+        else selected.add(edge.index);
+        node = edge.from;
+      }
+    }
+    if (selected.size > coreCandidates.length) {
+      coreCandidates.length = 0;
+      for (const topic of Object.keys(coreTopicCounts) as TopicSlug[])
+        delete coreTopicCounts[topic];
+      corePublisherCounts.clear();
+      for (let i = 0; i < allRanked.length; i += 1) {
+        const c = allRanked[i];
+        if (!c) continue;
+        if (selected.has(i)) {
+          const candidate: RankedStoryCandidate =
+            c.decision === "selected_core"
+              ? c
+              : {
+                  ...c,
+                  decision: "selected_core",
+                  decisionReason: {
+                    code: "core_selection",
+                    details:
+                      "selected to fill the core within the existing topic and publisher caps",
+                  },
+                };
+          allRanked[i] = candidate;
+          coreCandidates.push(candidate);
+          coreTopicCounts[c.topic] = (coreTopicCounts[c.topic] ?? 0) + 1;
+          const pub = publisherOf(c);
+          corePublisherCounts.set(pub, (corePublisherCounts.get(pub) ?? 0) + 1);
+        } else if (c.decision === "selected_core") {
+          allRanked[i] = {
+            ...c,
+            decision: "rejected",
+            decisionReason: {
+              code: "below_score_threshold",
+              details:
+                "core slot reassigned to fill quota without exceeding diversity caps",
+            },
+          };
+        }
+      }
+    }
+  }
+
   // 2. Topic Pool Partitioning Pass
   for (let i = 0; i < allRanked.length; i += 1) {
     const candidate = allRanked[i];

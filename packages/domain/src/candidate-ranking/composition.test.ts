@@ -115,6 +115,108 @@ describe("Edition candidate composition", () => {
     expect(hinduCore.length).toBe(2);
   });
 
+  it("fills a feasible underfilled core by reassigning a greedy choice", () => {
+    const candidates = [
+      makeCandidate("a-world", "world", "a", 0.99),
+      makeCandidate("b-world", "world", "b", 0.98),
+      makeCandidate("a-business", "business-economy", "a", 0.97),
+    ];
+    const options = {
+      coreStoryCount: 2,
+      referenceDate: "2026-12-25T10:00:00Z",
+      maxCoreStoriesPerTopic: 1,
+      maxCoreStoriesPerPrimaryPublisher: 1,
+    };
+    const result = composeEditionCandidates(candidates, options);
+    expect(result.coreCandidates.map((c) => c.cluster.id)).toEqual([
+      "b-world",
+      "a-business",
+    ]);
+    expect(result.diagnostics.coreCount).toBe(2);
+    expect(result.diagnostics.distinctPublishersInCore).toBe(2);
+    expect(new Set(result.allRanked.map((c) => c.cluster.id)).size).toBe(3);
+    expect(composeEditionCandidates(candidates, options)).toEqual(result);
+    expect(
+      composeEditionCandidates(candidates.slice(0, 2), options).diagnostics
+        .coreCount,
+    ).toBe(1);
+  });
+
+  it("repairs an eight-story shortlist with multiple topic and publisher constraints", () => {
+    const candidates = [
+      makeCandidate("gv", "india", "gv", 0.99),
+      makeCandidate("f1", "policy-geopolitics", "fcdo", 0.98),
+      makeCandidate("f2", "science-health-climate", "fcdo", 0.97),
+      makeCandidate("d1", "world", "defra", 0.96),
+      makeCandidate("d2", "world", "defra", 0.95),
+      makeCandidate("h1", "science-health-climate", "dhsc", 0.94),
+      makeCandidate("ec", "world", "ec", 0.93),
+      makeCandidate("h2", "world", "dhsc", 0.92),
+      makeCandidate("d3", "science-health-climate", "defra", 0.91),
+      makeCandidate("d4", "business-economy", "defra", 0.9),
+    ];
+    const result = composeEditionCandidates(candidates);
+    expect(result.coreCandidates).toHaveLength(8);
+    const counts = result.diagnostics.topicDistributionInCore;
+    expect(Object.values(counts).every((n) => n <= 3)).toBe(true);
+    const publishers = new Map<string, number>();
+    for (const c of result.coreCandidates)
+      publishers.set(
+        c.primarySourceId,
+        (publishers.get(c.primarySourceId) ?? 0) + 1,
+      );
+    expect([...publishers.values()].every((n) => n <= 2)).toBe(true);
+    expect(publishers.size).toBe(5); // The separate six-publisher gate must still fail.
+  });
+
+  it("matches exhaustive feasible core size for small publisher/topic graphs", () => {
+    const topics = ["world", "india", "business-economy"] as const;
+    const universe = [0, 1, 2].flatMap((publisher) =>
+      topics.map((topic, t) =>
+        makeCandidate(
+          `c-${publisher}-${t}`,
+          topic,
+          `p-${publisher}`,
+          1 - (publisher * 3 + t) / 100,
+        ),
+      ),
+    );
+    for (let graph = 0; graph < 1 << universe.length; graph += 1) {
+      const candidates = universe.filter((_, i) => (graph & (1 << i)) !== 0);
+      for (const cap of [1, 2]) {
+        let best = 0;
+        for (let subset = 0; subset < 1 << candidates.length; subset += 1) {
+          const chosen = candidates.filter((_, i) => (subset & (1 << i)) !== 0);
+          if (chosen.length <= best || chosen.length > 5) continue;
+          const valid = chosen.every(
+            (c) =>
+              chosen.filter((x) => x.topic === c.topic).length <= cap &&
+              chosen.filter((x) => x.primarySourceId === c.primarySourceId)
+                .length <= cap,
+          );
+          if (valid) best = chosen.length;
+        }
+        const result = composeEditionCandidates(candidates, {
+          coreStoryCount: 5,
+          maxCoreStoriesPerTopic: cap,
+          maxCoreStoriesPerPrimaryPublisher: cap,
+          referenceDate: "2026-12-25T10:00:00Z",
+        });
+        expect(result.coreCandidates.length).toBe(best);
+        expect(
+          result.coreCandidates.every(
+            (c) =>
+              result.coreCandidates.filter((x) => x.topic === c.topic).length <=
+                cap &&
+              result.coreCandidates.filter(
+                (x) => x.primarySourceId === c.primarySourceId,
+              ).length <= cap,
+          ),
+        ).toBe(true);
+      }
+    }
+  });
+
   it("restores publisher coverage through an existing pool slot without changing core or caps", () => {
     const candidates = [
       makeCandidate("c1", "science-health-climate", "a", 0.99),
