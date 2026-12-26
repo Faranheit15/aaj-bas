@@ -45,6 +45,12 @@ describe("Draft edition generation pipeline (AB-701)", () => {
       2,
     );
 
+    expect(
+      result.diagnostics.eligiblePrimaryPublishersCount,
+    ).toBeGreaterThanOrEqual(
+      result.rankingResult.diagnostics.distinctPublishersInCore,
+    );
+
     // Referential integrity: every story in coreStoryIds is in stories
     for (const coreId of result.edition.coreStoryIds) {
       expect(result.edition.stories.some((s) => s.id === coreId)).toBe(true);
@@ -186,7 +192,7 @@ describe("Draft edition generation pipeline (AB-701)", () => {
   it("ingests distinct active source items across beats into candidate clustering, ranking, and draft generation", async () => {
     const beats = [
       {
-        title: "Parliament Passes Clean Air Standards Bill 2026",
+        title: "India Parliament Passes Clean Air Standards Bill 2026",
       },
       {
         title: "RBI Monetary Policy Committee Holds Benchmark Repo Rate",
@@ -204,7 +210,7 @@ describe("Draft edition generation pipeline (AB-701)", () => {
         title: "National Quantum Mission Telecom Hub Inaugurated",
       },
       {
-        title: "Supreme Court Guidelines Clarify Digital Evidence Rules",
+        title: "India Supreme Court Guidelines Clarify Digital Evidence Rules",
       },
       {
         title: "National Athletics Championship Sports Meet Concludes",
@@ -252,6 +258,9 @@ describe("Draft edition generation pipeline (AB-701)", () => {
     );
     expect(result.factualReport.passed).toBe(true);
     expect(result.isPublishable).toBe(true);
+    expect(
+      result.rankingResult.diagnostics.indiaContextCountInCore,
+    ).toBeGreaterThan(0);
   });
 
   it("passes only generated-summary-permitted source items to summarizers", async () => {
@@ -348,6 +357,8 @@ describe("Draft edition generation pipeline (AB-701)", () => {
     });
 
     expect(observedSourceIds).toEqual(["summary-source"]);
+    expect(result.diagnostics.eligiblePrimaryPublishersCount).toBe(1);
+    expect(result.diagnostics.distinctPublishersCount).toBe(1);
     const storyText = result.edition.stories
       .flatMap((story) => [story.headline, story.deck, ...story.whatChanged])
       .join(" ");
@@ -420,6 +431,8 @@ describe("Draft edition generation pipeline (AB-701)", () => {
     });
 
     expect(calls).toBe(0);
+    expect(result.diagnostics.eligiblePrimaryPublishersCount).toBe(0);
+    expect(result.diagnostics.distinctPublishersCount).toBe(0);
     expect(result.edition.stories).toEqual([]);
     expect(result.hasBlockingIssues).toBe(true);
   });

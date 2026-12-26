@@ -59,6 +59,7 @@ describe("formatDraftEditionSummaryMarkdown & composePrBody diagnostic rendering
     ],
     diagnostics: {
       totalEvaluated: 1,
+      indiaContextCountInCore: 0,
       coreCount: 1,
       poolCount: 0,
       distinctPublishersInCore: 1,
@@ -202,6 +203,9 @@ describe("formatDraftEditionSummaryMarkdown & composePrBody diagnostic rendering
     );
     expect(markdown).toContain(
       "| **Distinct Publishers** | ≥ 6 | 7 | ✅ PASS |",
+    );
+    expect(markdown).toContain(
+      "| **Core stories with India context** | Diagnostic only | 0 | ⚠️ NO INDIA CONTEXT |",
     );
     expect(markdown).toContain(
       "| **Evaluated Feed Items** | — | 42 | ℹ️ INFO |",

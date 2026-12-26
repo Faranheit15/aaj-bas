@@ -10,55 +10,14 @@ import type { StoryCluster } from "../clustering";
 import { calculateDiceCoefficient, tokenizeTitle } from "../deduplication";
 import type { SourceRegion } from "../source-registry";
 import {
+  hasForeignHeadlineContext,
+  hasIndiaHeadlineContext,
+} from "./india-context";
+import {
   type CandidateFeatureScores,
   type FeatureWeights,
   RANKING_DEFAULTS,
 } from "./types";
-
-const INDIAN_ENTITY_KEYWORDS = new Set([
-  "india",
-  "indian",
-  "delhi",
-  "mumbai",
-  "bengaluru",
-  "bangalore",
-  "chennai",
-  "kolkata",
-  "hyderabad",
-  "pune",
-  "ahmedabad",
-  "rbi",
-  "isro",
-  "sebi",
-  "cbi",
-  "parliament",
-  "lok sabha",
-  "rajya sabha",
-  "supreme court",
-  "high court",
-  "modi",
-  "rupee",
-  "sensex",
-  "nifty",
-  "crore",
-  "lakh",
-  "bjp",
-  "congress",
-  "maharashtra",
-  "karnataka",
-  "tamil nadu",
-  "kerala",
-  "gujarat",
-  "punjab",
-  "bengal",
-  "uttar pradesh",
-  "bihar",
-  "rajasthan",
-  "kashmir",
-  "ladakh",
-  "assam",
-  "odisha",
-]);
 
 const TOPIC_EDITORIAL_WEIGHTS: Record<TopicSlug, number> = {
   india: 1.0,
@@ -148,32 +107,22 @@ export function calculateIndiaRelevanceScore(
         break;
       }
     }
-  } else {
-    isIndianSource = true;
   }
 
-  let baseScore = isIndianSource ? 0.8 : 0.35;
-
+  const relevantRegionalSource =
+    isIndianSource &&
+    (!hasForeignHeadlineContext(cluster) || hasIndiaHeadlineContext(cluster));
+  let baseScore = relevantRegionalSource ? 0.8 : 0.35;
   const titleTokens = tokenizeTitle(cluster.representativeTitle);
-  let entityMatch = false;
+  // Generic governance markers can reinforce a known Indian source but
+  // cannot boost an otherwise foreign/unknown cluster.
+  const localGovernance =
+    relevantRegionalSource &&
+    ["parliament", "congress", "supreme court", "high court"].some(
+      (term) => titleTokens.unigrams.has(term) || titleTokens.bigrams.has(term),
+    );
 
-  for (const token of titleTokens.unigrams) {
-    if (INDIAN_ENTITY_KEYWORDS.has(token)) {
-      entityMatch = true;
-      break;
-    }
-  }
-
-  if (!entityMatch) {
-    for (const bigram of titleTokens.bigrams) {
-      if (INDIAN_ENTITY_KEYWORDS.has(bigram)) {
-        entityMatch = true;
-        break;
-      }
-    }
-  }
-
-  if (entityMatch) {
+  if (hasIndiaHeadlineContext(cluster) || localGovernance) {
     baseScore = Math.min(1.0, baseScore + 0.25);
   }
 

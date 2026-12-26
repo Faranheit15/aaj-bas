@@ -13,11 +13,13 @@ import {
   type InterestSlug,
   type TopicSlug,
 } from "@aaj-bas/schemas";
+import { MIN_DISTINCT_PUBLISHERS } from "../editorial-diversity";
+import { hasIndiaContext } from "./india-context";
 import {
   type CandidateRankingResult,
+  RANKING_DEFAULTS,
   type RankedStoryCandidate,
   type RankingOptions,
-  RANKING_DEFAULTS,
 } from "./types";
 
 const VALID_INTERESTS = new Set<string>(INTEREST_SLUGS);
@@ -42,7 +44,6 @@ export function composeEditionCandidates(
 
   const coreCandidates: RankedStoryCandidate[] = [];
   const topicPools: Partial<Record<InterestSlug, RankedStoryCandidate[]>> = {};
-  const rejectedCandidates: RankedStoryCandidate[] = [];
   const allRanked: RankedStoryCandidate[] = [];
 
   const coreTopicCounts: Partial<Record<TopicSlug, number>> = {};
@@ -54,12 +55,14 @@ export function composeEditionCandidates(
     ]),
   );
 
+  const publisherOf = (candidate: RankedStoryCandidate) =>
+    publisherBySource.get(candidate.primarySourceId) ??
+    candidate.primarySourceId;
+
   // 1. Core Selection Pass (Greedy with hard diversity constraints)
   for (const candidate of scoredCandidates) {
     const currentTopicCount = coreTopicCounts[candidate.topic] ?? 0;
-    const publisher =
-      publisherBySource.get(candidate.primarySourceId) ??
-      candidate.primarySourceId;
+    const publisher = publisherOf(candidate);
     const currentPublisherCount = corePublisherCounts.get(publisher) ?? 0;
 
     if (coreCandidates.length < coreStoryCount) {
@@ -114,6 +117,118 @@ export function composeEditionCandidates(
     }
   }
 
+  // Only repair an underfilled core; preserve the ordinary ranked selection
+  // whenever it already fills the quota. An augmenting path can exchange
+  // selected edges for unselected ones while respecting both diversity caps.
+  if (coreCandidates.length < coreStoryCount) {
+    const selected = new Set(
+      allRanked.flatMap((candidate, i) =>
+        candidate.decision === "selected_core" ? [i] : [],
+      ),
+    );
+    const publishers = [...new Set(allRanked.map(publisherOf))];
+    const publisherNode = (publisher: string) => `publisher:${publisher}`;
+    const topicNode = (topic: TopicSlug) => `topic:${topic}`;
+    while (selected.size < coreStoryCount) {
+      const publisherCounts = new Map<string, number>();
+      const topicCounts = new Map<TopicSlug, number>();
+      for (const i of selected) {
+        const c = allRanked[i];
+        if (!c) continue;
+        const pub = publisherOf(c);
+        publisherCounts.set(pub, (publisherCounts.get(pub) ?? 0) + 1);
+        topicCounts.set(c.topic, (topicCounts.get(c.topic) ?? 0) + 1);
+      }
+      const queue = publishers
+        .filter(
+          (pub) =>
+            (publisherCounts.get(pub) ?? 0) < maxCoreStoriesPerPrimaryPublisher,
+        )
+        .map(publisherNode);
+      const previous = new Map<string, { from: string; index: number } | null>(
+        queue.map((node) => [node, null]),
+      );
+      let end: string | undefined;
+      for (let q = 0; q < queue.length && end === undefined; q += 1) {
+        const node = queue[q];
+        if (node === undefined) continue;
+        // Forward edges in rank order, reverse edges lowest-ranked first.
+        const forward = node.startsWith("publisher:");
+        for (let offset = 0; offset < allRanked.length; offset += 1) {
+          const i = forward ? offset : allRanked.length - offset - 1;
+          const c = allRanked[i];
+          if (!c) continue;
+          const pub = publisherNode(publisherOf(c));
+          const topic = topicNode(c.topic);
+          if (
+            forward
+              ? pub !== node || selected.has(i)
+              : topic !== node || !selected.has(i)
+          )
+            continue;
+          const next = forward ? topic : pub;
+          if (previous.has(next)) continue;
+          previous.set(next, { from: node, index: i });
+          if (
+            forward &&
+            (topicCounts.get(c.topic) ?? 0) < maxCoreStoriesPerTopic
+          ) {
+            end = next;
+            break;
+          }
+          queue.push(next);
+        }
+      }
+      if (end === undefined) break; // No feasible augmentation; fail closed.
+      for (let node = end; ; ) {
+        const edge = previous.get(node);
+        if (!edge) break;
+        if (selected.has(edge.index)) selected.delete(edge.index);
+        else selected.add(edge.index);
+        node = edge.from;
+      }
+    }
+    if (selected.size > coreCandidates.length) {
+      coreCandidates.length = 0;
+      for (const topic of Object.keys(coreTopicCounts) as TopicSlug[])
+        delete coreTopicCounts[topic];
+      corePublisherCounts.clear();
+      for (let i = 0; i < allRanked.length; i += 1) {
+        const c = allRanked[i];
+        if (!c) continue;
+        if (selected.has(i)) {
+          const candidate: RankedStoryCandidate =
+            c.decision === "selected_core"
+              ? c
+              : {
+                  ...c,
+                  decision: "selected_core",
+                  decisionReason: {
+                    code: "core_selection",
+                    details:
+                      "selected to fill the core within the existing topic and publisher caps",
+                  },
+                };
+          allRanked[i] = candidate;
+          coreCandidates.push(candidate);
+          coreTopicCounts[c.topic] = (coreTopicCounts[c.topic] ?? 0) + 1;
+          const pub = publisherOf(c);
+          corePublisherCounts.set(pub, (corePublisherCounts.get(pub) ?? 0) + 1);
+        } else if (c.decision === "selected_core") {
+          allRanked[i] = {
+            ...c,
+            decision: "rejected",
+            decisionReason: {
+              code: "below_score_threshold",
+              details:
+                "core slot reassigned to fill quota without exceeding diversity caps",
+            },
+          };
+        }
+      }
+    }
+  }
+
   // 2. Topic Pool Partitioning Pass
   for (let i = 0; i < allRanked.length; i += 1) {
     const candidate = allRanked[i];
@@ -135,13 +250,90 @@ export function composeEditionCandidates(
         existingPool.push(poolCandidate);
         topicPools[candidate.topic] = existingPool;
         allRanked[i] = poolCandidate;
-        continue;
       }
     }
-
-    rejectedCandidates.push(candidate);
   }
 
+  // 3. Preserve publisher diversity in the stories readers can actually see.
+  // If the initial selection falls short of the existing edition-wide floor,
+  // prefer an underrepresented publisher in an already-full interest pool.
+  // Only exchange a duplicated primary publisher; never alter core selection,
+  // pool size, permissions, freshness, or the final fail-closed validator.
+  const selectedPublisherCounts = new Map(corePublisherCounts);
+  for (const pool of Object.values(topicPools)) {
+    for (const candidate of pool ?? []) {
+      const publisher = publisherOf(candidate);
+      selectedPublisherCounts.set(
+        publisher,
+        (selectedPublisherCounts.get(publisher) ?? 0) + 1,
+      );
+    }
+  }
+
+  for (
+    let i = 0;
+    i < allRanked.length &&
+    selectedPublisherCounts.size < MIN_DISTINCT_PUBLISHERS;
+    i += 1
+  ) {
+    const candidate = allRanked[i];
+    if (candidate?.decision !== "rejected" || !isInterestSlug(candidate.topic))
+      continue;
+    const publisher = publisherOf(candidate);
+    if (selectedPublisherCounts.has(publisher)) continue;
+
+    const pool = topicPools[candidate.topic];
+    if (!pool) continue;
+    // The lowest-ranked replaceable story is at the end of the ranked pool.
+    let replaceIndex = pool.length - 1;
+    while (replaceIndex >= 0) {
+      const existing = pool[replaceIndex];
+      if (
+        existing &&
+        (selectedPublisherCounts.get(publisherOf(existing)) ?? 0) > 1
+      )
+        break;
+      replaceIndex -= 1;
+    }
+    const replaced = pool[replaceIndex];
+    if (!replaced) continue;
+
+    const replacedPublisher = publisherOf(replaced);
+    const oldIndex = allRanked.indexOf(replaced);
+    if (oldIndex < 0) continue;
+
+    const selected: RankedStoryCandidate = {
+      ...candidate,
+      decision: "selected_topic_pool",
+      decisionReason: {
+        code: "topic_pool_selection",
+        details:
+          "selected to improve distinct publisher coverage within the existing pool cap",
+      },
+    };
+    allRanked[oldIndex] = {
+      ...replaced,
+      decision: "rejected",
+      decisionReason: {
+        code: "below_score_threshold",
+        details:
+          "pool place assigned to a publisher not yet represented in the edition",
+      },
+    };
+    pool.splice(replaceIndex, 1);
+    pool.push(selected);
+    allRanked[i] = selected;
+    pool.sort((a, b) => allRanked.indexOf(a) - allRanked.indexOf(b));
+    selectedPublisherCounts.set(
+      replacedPublisher,
+      (selectedPublisherCounts.get(replacedPublisher) ?? 1) - 1,
+    );
+    selectedPublisherCounts.set(publisher, 1);
+  }
+
+  const rejectedCandidates = allRanked.filter(
+    (candidate) => candidate.decision === "rejected",
+  );
   const distinctPublishers = corePublisherCounts.size;
   const topicDistribution: Record<TopicSlug, number> = {
     india: coreTopicCounts.india ?? 0,
@@ -170,6 +362,16 @@ export function composeEditionCandidates(
       poolCount,
       distinctPublishersInCore: distinctPublishers,
       topicDistributionInCore: topicDistribution,
+      indiaContextCountInCore: coreCandidates.filter((candidate) =>
+        hasIndiaContext(
+          candidate.cluster,
+          options?.getSourceRegion ??
+            ((id) =>
+              options?.sourceRegistry?.sources.find(
+                (source) => source.id === id,
+              )?.region),
+        ),
+      ).length,
       referenceDate:
         options?.referenceDate instanceof Date
           ? Number.isFinite(options.referenceDate.getTime())

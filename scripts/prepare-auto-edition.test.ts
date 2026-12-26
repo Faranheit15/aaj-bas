@@ -224,10 +224,14 @@ describe("automatic edition dates and diagnostics", () => {
             totalClusters: 3,
             coreStoriesCount: 3,
             poolStoriesCount: 0,
+            distinctPublishersCount: 3,
+            eligiblePrimaryPublishersCount: 3,
           },
         },
         now,
       ),
-    ).toThrow(/edition\/schema.*eligible items=3.*core=3/);
+    ).toThrow(
+      /edition\/schema.*eligible items=3.*core=3.*eligible primary publishers=3.*cited publishers=3.*schema paths=coreStoryIds/,
+    );
   });
 });
