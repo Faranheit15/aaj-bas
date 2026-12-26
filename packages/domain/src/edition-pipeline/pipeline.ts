@@ -296,6 +296,15 @@ export async function generateDraftEditionPipeline(
     [...sourceReferences.values()].map((s) => s.publisher),
   );
 
+  const eligiblePrimaryPublishers = new Set(
+    rankingResult.allRanked.map(
+      (candidate) =>
+        input.sourceRegistry?.sources.find(
+          (source) => source.id === candidate.primarySourceId,
+        )?.publisher ?? formatSourceIdToName(candidate.primarySourceId),
+    ),
+  );
+
   const diagnostics = {
     editionDate,
     totalRawItems,
@@ -304,6 +313,7 @@ export async function generateDraftEditionPipeline(
     coreStoriesCount: coreStories.length,
     poolStoriesCount: poolStories.length,
     distinctPublishersCount: distinctPublishers.size,
+    eligiblePrimaryPublishersCount: eligiblePrimaryPublishers.size,
     durationMs: fixtureMode ? 0 : Date.now() - startTime,
   };
 

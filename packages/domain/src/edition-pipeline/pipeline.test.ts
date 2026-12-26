@@ -45,6 +45,12 @@ describe("Draft edition generation pipeline (AB-701)", () => {
       2,
     );
 
+    expect(
+      result.diagnostics.eligiblePrimaryPublishersCount,
+    ).toBeGreaterThanOrEqual(
+      result.rankingResult.diagnostics.distinctPublishersInCore,
+    );
+
     // Referential integrity: every story in coreStoryIds is in stories
     for (const coreId of result.edition.coreStoryIds) {
       expect(result.edition.stories.some((s) => s.id === coreId)).toBe(true);
@@ -351,6 +357,8 @@ describe("Draft edition generation pipeline (AB-701)", () => {
     });
 
     expect(observedSourceIds).toEqual(["summary-source"]);
+    expect(result.diagnostics.eligiblePrimaryPublishersCount).toBe(1);
+    expect(result.diagnostics.distinctPublishersCount).toBe(1);
     const storyText = result.edition.stories
       .flatMap((story) => [story.headline, story.deck, ...story.whatChanged])
       .join(" ");
@@ -423,6 +431,8 @@ describe("Draft edition generation pipeline (AB-701)", () => {
     });
 
     expect(calls).toBe(0);
+    expect(result.diagnostics.eligiblePrimaryPublishersCount).toBe(0);
+    expect(result.diagnostics.distinctPublishersCount).toBe(0);
     expect(result.edition.stories).toEqual([]);
     expect(result.hasBlockingIssues).toBe(true);
   });
