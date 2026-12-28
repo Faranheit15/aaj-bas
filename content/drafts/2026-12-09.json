@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "editionVersion": 1,
+  "status": "draft",
+  "publishedAt": "2026-12-09T11:47:37.597Z",
+  "updatedAt": "2026-12-09T11:47:37.597Z",
+  "estimatedMinutes": 3,
+  "coreStoryIds": [
+    "s-cluster-69aec8bd783a7e18",
+    "s-cluster-015b6ec79c07e797",
+    "s-cluster-06173062c41f3e26",
+    "s-cluster-1ba66be4a1a6e657",
+    "s-cluster-4334a247725d03ca",
+    "s-cluster-779fba0f7938c9d2",
+    "s-cluster-81411283b4182cf4",
+    "s-cluster-9dcd102d940bb9bb"
+  ],
+  "interestPools": {
+    "policy-geopolitics": [
+      "s-cluster-9294dce3b8bbf983",
+      "s-cluster-d15c98ccd161f2b5",
+      "s-cluster-edbd9731dd4f1b4d"
+    ],
+    "science-health-climate": [
+      "s-cluster-a5421821aa978888",
+      "s-cluster-f9aac53aac16532d",
+      "s-cluster-bc436d4082f69e7f"
+    ],
+    "business-economy": [
+      "s-cluster-b708f5d2a9de197b",
+      "s-cluster-178094d98c3654f9",
+      "s-cluster-8172cbf82efc0d39"
+    ],
+    "technology-ai": [
+      "s-cluster-037b229c95c178bb",
+      "s-cluster-03618dc37a577c8a",
+      "s-cluster-0f37ae2ac216caf6"
+    ],
+    "culture-entertainment": [
+      "s-cluster-9dd08e2d940ec5ac",
+      "s-cluster-b09a9a70e00e1257",
+      "s-cluster-fa4cf99c9068a1a5"
+    ]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-69aec8bd783a7e18",
+      "slug": "science-health-climate-s-cluster-69aec8bd783a7e18",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: 2026 resident doctors deal: implementation update",
+      "deck": "Progress update on the implementation of the 2026 resident doctors deal.",
+      "whatChanged": [
+        "Progress update on the implementation of the 2026 resident doctors deal."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo", "uk-dhsc"],
+      "sourceCount": 2,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-08T08:51:33.000Z",
+      "updatedAt": "2026-12-09T08:31:44.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-015b6ec79c07e797",
+      "slug": "india-s-cluster-015b6ec79c07e797",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Guidance: Denmark: translators",
+      "deck": "List of translators and interpreters for British nationals in Denmark.",
+      "whatChanged": [
+        "List of translators and interpreters for British nationals in Denmark."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T10:03:48.000Z",
+      "updatedAt": "2026-12-09T10:03:48.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-06173062c41f3e26",
+      "slug": "india-s-cluster-06173062c41f3e26",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Official Statistics: Capital Grants 2026: applications, agreements and uptake statistics",
+      "deck": "This statistical release provides information on the Capital Grants 2026 application round, including the number of applications received, applicant characteristics and applications for individual grant items. The application statistics...",
+      "whatChanged": [
+        "This statistical release provides information on the Capital Grants 2026 application round, including the number of applications received, applicant characteristics and applications for individual grant items. The application statistics relate to the Capital Grants 2026 window reported in the blog \"Capital Grants 2026 now closed'. The release also includes an update on the number of live agreements as at 1 December 2026, providing additional transparency on progress from application to agreement."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T11:42:00.000Z",
+      "updatedAt": "2026-12-09T11:42:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1ba66be4a1a6e657",
+      "slug": "india-s-cluster-1ba66be4a1a6e657",
+      "topic": "india",
+      "reportingType": "official",
+      "headline": "Policy paper: Radioactive substances: common framework",
+      "deck": "The collaboration between the UK government and devolved administrations on radioactive substances policy.",
+      "whatChanged": [
+        "The collaboration between the UK government and devolved administrations on radioactive substances policy."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T10:04:29.000Z",
+      "updatedAt": "2026-12-09T10:04:29.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-4334a247725d03ca",
+      "slug": "policy-geopolitics-s-cluster-4334a247725d03ca",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Guidance: The UK Sanctions List",
+      "deck": "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why.",
+      "whatChanged": [
+        "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T11:06:17.000Z",
+      "updatedAt": "2026-12-09T11:06:17.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-779fba0f7938c9d2",
+      "slug": "science-health-climate-s-cluster-779fba0f7938c9d2",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Research: Estimate of Data Centre Capacity: Great Britain 2024",
+      "deck": "Estimates of data centre capacity by region, measured in megawatts",
+      "whatChanged": [
+        "Estimates of data centre capacity by region, measured in megawatts"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dsit"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T11:34:22.000Z",
+      "updatedAt": "2026-12-09T11:34:22.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-81411283b4182cf4",
+      "slug": "business-economy-s-cluster-81411283b4182cf4",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Policy paper: Action Plan on Illegal Imports of Products of Animal Origin",
+      "deck": "A plan to protect animal health, human health and legitimate trade.",
+      "whatChanged": [
+        "A plan to protect animal health, human health and legitimate trade."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T11:38:31.000Z",
+      "updatedAt": "2026-12-09T11:38:31.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9dcd102d940bb9bb",
+      "slug": "science-health-climate-s-cluster-9dcd102d940bb9bb",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Commissioner Roswall's speech at the event ‘Beyond Conventional Supply: Alternative Water Sources as a Climate Resilience Strategy'",
+      "deck": "European Commission Speech Abu Dhabi, 09 Dec 2026 Ladies and gentlemen, Water is no longer abundant, predictable, or guaranteed. Across Europe, water scarcity is a growing structural challenge – driven by clima...",
+      "whatChanged": [
+        "European Commission Speech Abu Dhabi, 09 Dec 2026 Ladies and gentlemen, Water is no longer abundant, predictable, or guaranteed. Across Europe, water scarcity is a growing structural challenge – driven by clima..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T10:04:52.000Z",
+      "updatedAt": "2026-12-09T10:04:52.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9294dce3b8bbf983",
+      "slug": "policy-geopolitics-s-cluster-9294dce3b8bbf983",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "The Gambia travel advice",
+      "deck": "FCDO travel advice for The Gambia. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for The Gambia. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-08T09:23:40.000Z",
+      "updatedAt": "2026-12-09T10:33:38.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-d15c98ccd161f2b5",
+      "slug": "policy-geopolitics-s-cluster-d15c98ccd161f2b5",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Russia: list of designations and sanctions notices",
+      "deck": "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List.",
+      "whatChanged": [
+        "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T11:06:26.000Z",
+      "updatedAt": "2026-12-09T11:06:26.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-edbd9731dd4f1b4d",
+      "slug": "policy-geopolitics-s-cluster-edbd9731dd4f1b4d",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Foreign Secretary Statement on an individual charged for surveillance of FCDO staff in the UK",
+      "deck": "The Foreign, Commonwealth and Development Office has today summoned the Ambassador of the Islamic Republic of Iran to the United Kingdom following the Counter Terrorism Policing announcement that a man has been charged under the National...",
+      "whatChanged": [
+        "The Foreign, Commonwealth and Development Office has today summoned the Ambassador of the Islamic Republic of Iran to the United Kingdom following the Counter Terrorism Policing announcement that a man has been charged under the National Security Act in connection with alleged surveillance of FCDO staff for Iran."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T08:05:00.000Z",
+      "updatedAt": "2026-12-09T08:05:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a5421821aa978888",
+      "slug": "science-health-climate-s-cluster-a5421821aa978888",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Government targets illegal meat imports to protect human and animal health and strengthen national security",
+      "deck": "A new intelligence unit will bring together government agencies, ports and local authorities to crack down on illegal meat and dairy imports",
+      "whatChanged": [
+        "A new intelligence unit will bring together government agencies, ports and local authorities to crack down on illegal meat and dairy imports"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T11:36:34.000Z",
+      "updatedAt": "2026-12-09T11:36:34.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-f9aac53aac16532d",
+      "slug": "science-health-climate-s-cluster-f9aac53aac16532d",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Mental health support for British nationals in the Maldives",
+      "deck": "Information about support for British nationals experiencing mental health difficulties in the Maldives.",
+      "whatChanged": [
+        "Information about support for British nationals experiencing mental health difficulties in the Maldives."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["fcdo"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-09T07:27:16.000Z",
+      "updatedAt": "2026-12-09T07:27:16.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-bc436d4082f69e7f",
+      "slug": "science-health-climate-s-cluster-bc436d4082f69e7f",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Export ungulates and captive-bred birds to the EU and Northern Ireland",
+      "deck": "How to export or move ungulates (hooved animals) and captive-bred birds to the EU and Northern Ireland for conservation, display, education or research.",
+      "whatChanged": [
+        "How to export or move ungulates (hooved animals) and captive-bred birds to the EU and Northern Ireland for conservation, display, education or research."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-defra"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-08T12:24:48.000Z",
+      "updatedAt": "2026-12-08T12:24:48.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-b708f5d2a9de197b",
+      "slug": "business-economy-s-cluster-b708f5d2a9de197b",
+      "topic": "business-economy",
+      "reportingType": "reporting",
+      "headline": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "deck": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via...",
+      "whatChanged": [
+        "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["eia-today-in-energy"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-08T14:00:00.000Z",
+      "updatedAt": "2026-12-08T14:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-178094d98c3654f9",
+      "slug": "business-economy-s-cluster-178094d98c3654f9",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Research: UK software market analysis",
+      "deck": "An analysis of the UK software market, including details of the number and type of firms within the sector and the products and services they offer.",
+      "whatChanged": [
+        "An analysis of the UK software market, including details of the number and type of firms within the sector and the products and services they offer."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dsit"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-18T16:25:41.000Z",
+      "updatedAt": "2026-11-18T16:25:41.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-8172cbf82efc0d39",
+      "slug": "business-economy-s-cluster-8172cbf82efc0d39",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "Accredited official statistics: Economic Estimates: Digital Sector Regional Gross Value Added (2010 to 2024)",
+      "deck": "Accredited Official Statistics estimating the contribution of the Digital Sector to the UK economy and each UK International Territorial Level 1 (ITL1) region, measured by Gross Value Added (GVA).",
+      "whatChanged": [
+        "Accredited Official Statistics estimating the contribution of the Digital Sector to the UK economy and each UK International Territorial Level 1 (ITL1) region, measured by Gross Value Added (GVA)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dsit"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-26T09:30:18.000Z",
+      "updatedAt": "2026-11-26T09:30:18.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-037b229c95c178bb",
+      "slug": "technology-ai-s-cluster-037b229c95c178bb",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+      "deck": "European Commission Press release Brussels, 08 Dec 2026 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 08 Dec 2026 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-07T23:00:00.000Z",
+      "updatedAt": "2026-12-07T23:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-03618dc37a577c8a",
+      "slug": "technology-ai-s-cluster-03618dc37a577c8a",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Cyber Essentials management information",
+      "deck": "Figures showing the number of Cyber Essentials certificates awarded, by quarter.",
+      "whatChanged": [
+        "Figures showing the number of Cyber Essentials certificates awarded, by quarter."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-dsit"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-11-25T10:00:03.000Z",
+      "updatedAt": "2026-11-25T10:00:03.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-0f37ae2ac216caf6",
+      "slug": "technology-ai-s-cluster-0f37ae2ac216caf6",
+      "topic": "technology-ai",
+      "reportingType": "reporting",
+      "headline": "Why gender diversity matters in technology",
+      "deck": "In the face of widespread oppression and commodification of the global south, our hope rests on the strength of our diversity as we move together imperfectly towards our collective liberations.",
+      "whatChanged": [
+        "In the face of widespread oppression and commodification of the global south, our hope rests on the strength of our diversity as we move together imperfectly towards our collective liberations."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["global-voices-india"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-06-30T17:33:41.000Z",
+      "updatedAt": "2026-06-30T17:33:41.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9dd08e2d940ec5ac",
+      "slug": "culture-entertainment-s-cluster-9dd08e2d940ec5ac",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Speech by Commissioner Lahbib at the Access City Awards",
+      "deck": "European Commission Speech Brussels, 04 Dec 2026 Welcome to this day of celebration. Today is about you and what your cities have achieved. On your way in this morning, maybe you used a ramp or took the lift. ...",
+      "whatChanged": [
+        "European Commission Speech Brussels, 04 Dec 2026 Welcome to this day of celebration. Today is about you and what your cities have achieved. On your way in this morning, maybe you used a ramp or took the lift. ..."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T09:50:04.000Z",
+      "updatedAt": "2026-12-04T09:50:04.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-b09a9a70e00e1257",
+      "slug": "culture-entertainment-s-cluster-b09a9a70e00e1257",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Britain backs super batteries and first pumped hydro in 40 years",
+      "deck": "First new pumped hydro since 1984 and state-of the art batteries to help Britain store more of its clean, cheap, homegrown power.",
+      "whatChanged": [
+        "First new pumped hydro since 1984 and state-of the art batteries to help Britain store more of its clean, cheap, homegrown power."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["uk-desnz"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T07:55:49.000Z",
+      "updatedAt": "2026-12-04T07:55:49.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-fa4cf99c9068a1a5",
+      "slug": "culture-entertainment-s-cluster-fa4cf99c9068a1a5",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Madrid wins 2027 Access City Award for leading the way in accessibility for persons with disabilities",
+      "deck": "European Commission Press release Brussels, 04 Dec 2026 Madrid, Spain's capital, won the 2027 Access City Award, for its outstanding efforts to make the city accessible for persons with disabilities, backed by significant planning and in...",
+      "whatChanged": [
+        "European Commission Press release Brussels, 04 Dec 2026 Madrid, Spain's capital, won the 2027 Access City Award, for its outstanding efforts to make the city accessible for persons with disabilities, backed by significant planning and investment. Through its Accessibility 3.0 model and Strategic Plan for Universal Accessibility, Madrid embeds accessibility across municipal policies and services with a dedicated department to oversee coordination. The city invested almost €1 billion in accessibility between 2020 and 2025."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["european-commission-press-corner"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-04T09:15:30.000Z",
+      "updatedAt": "2026-12-04T09:15:30.000Z",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "fcdo",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Russia: list of designations and sanctions notices",
+      "url": "https://www.gov.uk/guidance/russia-list-of-designations-and-sanctions-notices",
+      "sourceType": "official",
+      "publishedAt": "2026-12-08T08:23:25.000Z"
+    },
+    {
+      "id": "uk-dhsc",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: DHSC public appointments: 2026 to 2027",
+      "url": "https://www.gov.uk/government/publications/dhsc-public-appointments-2026-to-2027",
+      "sourceType": "official",
+      "publishedAt": "2026-11-30T09:30:00.000Z"
+    },
+    {
+      "id": "uk-defra",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Official Statistics: Capital Grants 2026: applications, agreements and uptake statistics",
+      "url": "https://www.gov.uk/government/statistics/announcements/capital-grants-2026-applications-agreements-and-uptake-statistics",
+      "sourceType": "official",
+      "publishedAt": "2026-12-08T11:58:45.000Z"
+    },
+    {
+      "id": "uk-desnz",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Policy paper: Radioactive substances: common framework",
+      "url": "https://www.gov.uk/government/publications/radioactive-substances-common-framework--2",
+      "sourceType": "official",
+      "publishedAt": "2026-12-03T10:21:24.000Z"
+    },
+    {
+      "id": "uk-dsit",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Research: Estimate of Data Centre Capacity: Great Britain 2024",
+      "url": "https://www.gov.uk/government/publications/estimate-of-data-centre-capacity-great-britain-2024",
+      "sourceType": "official",
+      "publishedAt": "2026-10-29T16:00:07.000Z"
+    },
+    {
+      "id": "european-commission-press-corner",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commissioner Roswall's speech at the event ‘100 Parties Initiative - Celebrating New Parties to the UN 1992 Water Convention'",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2781",
+      "sourceType": "official",
+      "publishedAt": "2026-12-03T11:35:51.000Z"
+    },
+    {
+      "id": "eia-today-in-energy",
+      "publisher": "U.S. Energy Information Administration",
+      "attribution": "Source: U.S. Energy Information Administration.",
+      "termsUrl": "https://www.eia.gov/about/copyrights_reuse.php",
+      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "sourceType": "research",
+      "publishedAt": "2026-11-03T14:00:00.000Z"
+    },
+    {
+      "id": "global-voices-india",
+      "publisher": "Global Voices",
+      "attribution": "Global Voices; adapted from the linked original under CC BY 3.0.",
+      "authors": ["Association for Progressive Communications"],
+      "termsUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
+      "url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
+      "sourceType": "publisher",
+      "publishedAt": "2026-06-01T08:00:15.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
