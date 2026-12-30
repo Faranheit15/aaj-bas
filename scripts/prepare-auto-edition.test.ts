@@ -187,6 +187,63 @@ describe("automatic edition dates and diagnostics", () => {
     ).toThrow(/invalid scheduled-run metadata/);
   });
 
+  it("keeps all workflow cron slots aligned with the India date resolver", async () => {
+    const workflow = await Bun.file(
+      new URL("../.github/workflows/auto-edition.yml", import.meta.url)
+        .pathname,
+    ).text();
+    const crons = [...workflow.matchAll(/^\s*- cron: "([^"]+)"/gm)].map(
+      (match) => match[1],
+    );
+    expect(crons).toEqual(["30 0 * * *", "47 3 * * *", "23 8 * * *"]);
+    for (const slot of crons) {
+      if (!slot) throw new Error("Missing cron");
+      const window = autoEditionWindow(new Date("2026-12-30T14:21:00Z"), {
+        cron: slot,
+        createdAt: "2026-12-30T14:20:00Z",
+      });
+      expect(window.date).toBe("2026-12-30");
+      expect(new Date(window.latest).toISOString()).toBe(
+        "2026-12-30T14:21:00.000Z",
+      );
+    }
+  });
+
+  it("keeps a late third retry on its original date and preserves freshness", () => {
+    const slot = {
+      cron: "23 8 * * *",
+      createdAt: "2026-12-30T14:20:00Z",
+    };
+    const queued = new Date("2026-12-31T09:00:00Z");
+    const window = autoEditionWindow(queued, slot);
+    expect(window.date).toBe("2026-12-30");
+    expect(new Date(window.latest).toISOString()).toBe(
+      "2026-12-30T18:29:59.999Z",
+    );
+    expect(queued.getTime() - window.earliest).toBe(48 * 60 * 60 * 1000);
+    expect(
+      isEligibleFeedItem(
+        { publishedAt: "2026-12-30T18:00:00Z", updatedAt: null },
+        window,
+      ),
+    ).toBe(true);
+    expect(
+      isEligibleFeedItem(
+        { publishedAt: "2026-12-30T18:31:00Z", updatedAt: null },
+        window,
+      ),
+    ).toBe(false);
+    expect(
+      isEligibleFeedItem(
+        { publishedAt: "2026-12-29T08:59:59Z", updatedAt: null },
+        window,
+      ),
+    ).toBe(false);
+    expect(() =>
+      autoEditionWindow(new Date("2027-01-01T00:00:00Z"), slot),
+    ).toThrow(/older than yesterday/);
+  });
+
   it("does not reuse source text updated after the selected edition cutoff", () => {
     const window = autoEditionWindow(delayed, {
       cron,
