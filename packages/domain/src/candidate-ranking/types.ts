@@ -69,6 +69,8 @@ export interface CandidateRankingResult {
     readonly poolCount: number;
     readonly distinctPublishersInCore: number;
     readonly topicDistributionInCore: Readonly<Record<TopicSlug, number>>;
+    /** Core stories with India headline or primary-source context, across all topics. */
+    readonly indiaContextCountInCore: number;
     readonly referenceDate: string;
   };
 }

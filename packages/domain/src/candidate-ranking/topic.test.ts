@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import type { StoryCluster } from "../clustering";
 import { sourceRegistrySchema } from "../source-registry";
+import { calculateIndiaRelevanceScore } from "./features";
+import { hasIndiaContext } from "./india-context";
 import { classifyStoryTopic } from "./topic";
 
 describe("Deterministic topic classification", () => {
@@ -96,6 +98,71 @@ describe("Deterministic topic classification", () => {
         makeCluster("Parliament passes digital governance bill in Lok Sabha"),
       ),
     ).toBe("india");
+  });
+
+  // Regression fixtures: false India labels in the Dec 22–23 editions.
+  it.each([
+    [
+      "Statement by the Commission on the adoption by the US Congress of the MATCH Act",
+      "world",
+    ],
+    ["Sweden: information for victims of rape and sexual assault", "world"],
+    [
+      "Decision: Coastal access: Section 52 notice for Silverdale to Cleveleys",
+      "world",
+    ],
+    [
+      "Independent report: Vaccination of poultry against highly pathogenic avian influenza (HPAI): taskforce update 2026",
+      "science-health-climate",
+    ],
+    [
+      "Notice: UK ETS allocation table for operators of installations",
+      "science-health-climate",
+    ],
+    [
+      "Guidance: UK ETS: Activity level report template",
+      "science-health-climate",
+    ],
+    [
+      "Submit tuberculosis (TB) test results using Sam",
+      "science-health-climate",
+    ],
+    ["US Supreme Court issues new ruling", "world"],
+    ["European Parliament passes Digital Services Act", "world"],
+  ])("does not mislabel foreign coverage: %s", (title, expected) => {
+    const cluster = makeCluster(title);
+    expect(classifyStoryTopic(cluster, undefined, () => "world")).toBe(
+      expected,
+    );
+    expect(hasIndiaContext(cluster, () => "world")).toBe(false);
+    expect(calculateIndiaRelevanceScore(cluster, () => "world")).toBe(0.35);
+  });
+
+  it("recognizes Indian and bilateral coverage from a foreign publisher", () => {
+    const domestic = makeCluster("India Cabinet passes new Bill");
+    expect(classifyStoryTopic(domestic, undefined, () => "world")).toBe(
+      "india",
+    );
+    expect(hasIndiaContext(domestic, () => "world")).toBe(true);
+    const bilateral = makeCluster("EU-India bilateral trade treaty signed");
+    expect(classifyStoryTopic(bilateral, undefined, () => "world")).toBe(
+      "policy-geopolitics",
+    );
+    expect(hasIndiaContext(bilateral, () => "world")).toBe(true);
+    expect(
+      calculateIndiaRelevanceScore(bilateral, () => "world"),
+    ).toBeGreaterThan(0.35);
+  });
+
+  it("uses reviewed India source context without mistaking generic governance for India", () => {
+    const cluster = makeCluster("Supreme Court issues guidelines");
+    expect(classifyStoryTopic(cluster)).toBe("world");
+    expect(classifyStoryTopic(cluster, undefined, () => "india")).toBe("india");
+    expect(calculateIndiaRelevanceScore(cluster)).toBe(0.35);
+    const foreign = makeCluster("US Supreme Court issues guidelines");
+    expect(classifyStoryTopic(foreign, undefined, () => "india")).toBe("world");
+    expect(hasIndiaContext(foreign, () => "india")).toBe(false);
+    expect(calculateIndiaRelevanceScore(foreign, () => "india")).toBe(0.35);
   });
 
   it("does not classify from a description the registry does not permit", () => {

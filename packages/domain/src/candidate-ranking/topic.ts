@@ -7,8 +7,14 @@
 
 import type { TopicSlug } from "@aaj-bas/schemas";
 import type { StoryCluster } from "../clustering";
-import { tokenizeTitle } from "../deduplication";
-import { sourcePermitsUse, type SourceRegistry } from "../source-registry";
+import { cleanTitle, tokenizeTitle } from "../deduplication";
+import {
+  type SourceRegion,
+  type SourceRegistry,
+  sourcePermitsUse,
+} from "../source-registry";
+
+import { hasIndiaContext } from "./india-context";
 
 const TOPIC_KEYWORDS: Record<TopicSlug, readonly string[]> = {
   "business-economy": [
@@ -51,6 +57,11 @@ const TOPIC_KEYWORDS: Record<TopicSlug, readonly string[]> = {
     "health",
     "disease",
     "vaccine",
+    "vaccination",
+    "influenza",
+    "tuberculosis",
+    "uk ets",
+    "emissions",
     "hospital",
     "medical",
     "virus",
@@ -92,10 +103,9 @@ const TOPIC_KEYWORDS: Record<TopicSlug, readonly string[]> = {
   ],
   sports: [
     "cricket",
+    "test match",
     "bcci",
     "ipl",
-    "test",
-    "match",
     "football",
     "fifa",
     "olympics",
@@ -152,6 +162,8 @@ const TOPIC_KEYWORDS: Record<TopicSlug, readonly string[]> = {
     "brics",
   ],
   india: [
+    "india",
+    "indian",
     "parliament",
     "lok sabha",
     "rajya sabha",
@@ -175,7 +187,6 @@ const TOPIC_KEYWORDS: Record<TopicSlug, readonly string[]> = {
     "global",
     "international",
     "un",
-    "us",
     "china",
     "russia",
     "ukraine",
@@ -188,8 +199,15 @@ const TOPIC_KEYWORDS: Record<TopicSlug, readonly string[]> = {
 export function classifyStoryTopic(
   cluster: StoryCluster,
   sourceRegistry?: SourceRegistry,
+  getSourceRegion?: (sourceId: string) => SourceRegion | undefined,
 ): TopicSlug {
   const titleTokens = tokenizeTitle(cluster.representativeTitle);
+  const indiaContext = hasIndiaContext(
+    cluster,
+    getSourceRegion ??
+      ((id) =>
+        sourceRegistry?.sources.find((source) => source.id === id)?.region),
+  );
 
   // Tokenize descriptions as additional context
   const descriptionText = cluster.items
@@ -201,7 +219,7 @@ export function classifyStoryTopic(
     .join(" ");
   const descTokens = tokenizeTitle(descriptionText);
 
-  let bestTopic: TopicSlug = "india";
+  let bestTopic: TopicSlug = indiaContext ? "india" : "world";
   let maxScore = -1;
 
   // Evaluate each topic
@@ -209,7 +227,13 @@ export function classifyStoryTopic(
     TopicSlug,
     readonly string[],
   ][]) {
-    let score = 0;
+    if (topic === "india" && !indiaContext) continue;
+    // US is a country code here, not the pronoun stripped by the shared tokenizer.
+    let score =
+      topic === "world" &&
+      /(?:\bUS\b|\bU\.S\.(?!\w))/.test(cleanTitle(cluster.representativeTitle))
+        ? 3
+        : 0;
     for (const kw of keywords) {
       if (titleTokens.unigrams.has(kw) || titleTokens.bigrams.has(kw)) {
         score += 3;
@@ -224,9 +248,9 @@ export function classifyStoryTopic(
     }
   }
 
-  // If no strong keyword matches found, default to general national coverage
+  // Only default to national coverage when there is India context.
   if (maxScore <= 0) {
-    return "india";
+    return indiaContext ? "india" : "world";
   }
 
   return bestTopic;

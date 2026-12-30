@@ -31,6 +31,8 @@ interface DraftEvidence
     | "totalClusters"
     | "coreStoriesCount"
     | "poolStoriesCount"
+    | "distinctPublishersCount"
+    | "eligiblePrimaryPublishersCount"
   >;
 }
 
@@ -58,12 +60,34 @@ export function prepareAutoEdition(
         .filter((finding) => finding.severity === "blocking")
         .map((finding) => finding.ruleId),
     ]);
+    // Log schema field paths, not publisher text, feed contents or messages.
+    const schemaPaths = [
+      ...new Set(
+        (evidence.editionValidation.findings ?? [])
+          .filter(
+            (finding) =>
+              finding.severity === "blocking" &&
+              finding.ruleId === "edition/schema",
+          )
+          .map((finding) => finding.path)
+          .filter(
+            (path): path is string =>
+              typeof path === "string" &&
+              /^[A-Za-z][A-Za-z0-9._[\]-]{0,79}$/.test(path),
+          ),
+      ),
+    ]
+      .sort()
+      .slice(0, 8);
     const d = evidence.diagnostics;
     throw new Error(
       `Refusing publication for ${window.date}: ${rules.size ? [...rules].sort().join(", ") : "no blocking rule ID reported"}; ` +
         `live sources=${ingestionDiagnostics?.successfulSources ?? 0}, fixture=${ingestionDiagnostics?.fixtureMode ?? "unknown"}, factual passed=${evidence.factualReport.passed}, edition publishable=${evidence.editionValidation.publishable}` +
         (d
-          ? `; eligible items=${d.totalNormalizedItems}, clusters=${d.totalClusters}, core=${d.coreStoriesCount}, pool=${d.poolStoriesCount}.`
+          ? `; eligible items=${d.totalNormalizedItems}, clusters=${d.totalClusters}, core=${d.coreStoriesCount}, pool=${d.poolStoriesCount}, eligible primary publishers=${d.eligiblePrimaryPublishersCount}, cited publishers=${d.distinctPublishersCount}`
+          : "") +
+        (schemaPaths.length
+          ? `; schema paths=${schemaPaths.join(", ")}.`
           : "."),
     );
   }

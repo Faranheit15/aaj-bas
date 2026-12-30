@@ -139,6 +139,7 @@ export function formatDraftEditionSummaryMarkdown(
     `| **Core Stories Count** | Exactly 8 | ${coreStories.length} | ${coreStories.length === 8 ? "✅ PASS" : "❌ FAIL"} |`,
     `| **Topic Pool Stories** | ≥ 2 | ${poolStories.length} | ${poolStories.length >= 2 ? "✅ PASS" : "⚠️ LOW"} |`,
     `| **Distinct Publishers** | ≥ 6 | ${diagnostics.distinctPublishersCount} | ${diagnostics.distinctPublishersCount >= 6 ? "✅ PASS" : "⚠️ CAPPED"} |`,
+    `| **Core stories with India context** | Diagnostic only | ${rankingResult.diagnostics.indiaContextCountInCore} | ${rankingResult.diagnostics.indiaContextCountInCore === 0 ? "⚠️ NO INDIA CONTEXT" : "ℹ️ INFO"} |`,
     `| **Evaluated Feed Items** | — | ${diagnostics.totalNormalizedItems} | ℹ️ INFO |`,
     `| **Discovered Story Clusters** | — | ${diagnostics.totalClusters} | ℹ️ INFO |`,
     `| **Factual Grounding Check** | 100% | ${factualReport.passed ? "100%" : "FAIL"} | ${factualReport.passed ? "✅ PASS" : "❌ BLOCK"} |`,

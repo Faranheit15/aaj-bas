@@ -19,6 +19,7 @@
  * which rule it is or quietly downgrade itself.
  */
 import type { Edition, SourceReference, Story } from "@aaj-bas/schemas";
+import { MIN_DISTINCT_PUBLISHERS } from "../editorial-diversity";
 import { classifyHostname } from "../public-address";
 import { HARD_NEWS_TERMS } from "./hard-news-terms";
 import type { FindingSeverity } from "./report";
@@ -40,7 +41,6 @@ export interface EditionRule {
 const WORDS_PER_MINUTE = 220;
 
 /** PRD section 5.4 diversity floors and caps. */
-const MIN_DISTINCT_PUBLISHERS = 6;
 const MAX_CORE_STORIES_PER_PRIMARY_PUBLISHER = 2;
 const MAX_CORE_STORIES_PER_PUBLISHER = 2;
 const MAX_CORE_STORIES_PER_TOPIC = 3;

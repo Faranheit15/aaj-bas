@@ -8,18 +8,18 @@
 
 import {
   type Edition,
+  editionSchema,
   type InterestSlug,
   type SourceReference,
   type Story,
-  editionSchema,
 } from "@aaj-bas/schemas";
 import { rankAndComposeCandidates } from "../candidate-ranking";
-import { type StoryCluster, clusterFeedItems } from "../clustering";
+import { clusterFeedItems, type StoryCluster } from "../clustering";
 import { validateEdition } from "../edition-validation";
 import { validateFactualSupport } from "../factual-validation";
 import {
-  type NormalizedFeedItem,
   deduplicateFeedItems,
+  type NormalizedFeedItem,
   normalizeFeedItems,
 } from "../feed-normalization";
 import {
@@ -91,6 +91,10 @@ export async function generateDraftEditionPipeline(
     referenceDate: editionDate,
     ...input.rankingOptions,
     sourceRegistry: input.sourceRegistry,
+    maxPoolStoriesPerTopic: Math.min(
+      3,
+      input.rankingOptions?.maxPoolStoriesPerTopic ?? 3,
+    ),
   });
 
   // 5. Story Summarization
@@ -133,7 +137,7 @@ export async function generateDraftEditionPipeline(
     if (!poolCandidates || poolCandidates.length === 0) continue;
     const interest = topic as InterestSlug;
     interestPools[interest] = [];
-    for (const candidate of poolCandidates.slice(0, 3)) {
+    for (const candidate of poolCandidates) {
       const summaryCluster = clusterForGeneratedSummary(
         candidate.cluster,
         input.sourceRegistry,
@@ -292,6 +296,15 @@ export async function generateDraftEditionPipeline(
     [...sourceReferences.values()].map((s) => s.publisher),
   );
 
+  const eligiblePrimaryPublishers = new Set(
+    rankingResult.allRanked.map(
+      (candidate) =>
+        input.sourceRegistry?.sources.find(
+          (source) => source.id === candidate.primarySourceId,
+        )?.publisher ?? formatSourceIdToName(candidate.primarySourceId),
+    ),
+  );
+
   const diagnostics = {
     editionDate,
     totalRawItems,
@@ -300,6 +313,7 @@ export async function generateDraftEditionPipeline(
     coreStoriesCount: coreStories.length,
     poolStoriesCount: poolStories.length,
     distinctPublishersCount: distinctPublishers.size,
+    eligiblePrimaryPublishersCount: eligiblePrimaryPublishers.size,
     durationMs: fixtureMode ? 0 : Date.now() - startTime,
   };
 

@@ -90,6 +90,8 @@ export interface DraftEditionPipelineResult {
     readonly coreStoriesCount: number;
     readonly poolStoriesCount: number;
     readonly distinctPublishersCount: number;
+    /** Publishers leading at least one eligible ranked cluster, before composition. */
+    readonly eligiblePrimaryPublishersCount: number;
     readonly durationMs: number;
   };
 }
