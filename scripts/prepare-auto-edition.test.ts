@@ -189,7 +189,8 @@ describe("automatic edition dates and diagnostics", () => {
 
   it("keeps all workflow cron slots aligned with the India date resolver", async () => {
     const workflow = await Bun.file(
-      new URL("../.github/workflows/auto-edition.yml", import.meta.url).pathname,
+      new URL("../.github/workflows/auto-edition.yml", import.meta.url)
+        .pathname,
     ).text();
     const crons = [...workflow.matchAll(/^\s*- cron: "([^"]+)"/gm)].map(
       (match) => match[1],
