@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "editionVersion": 1,
+  "status": "published",
+  "reviewMode": "automated",
+  "publishedAt": "2026-12-30T14:20:36.000Z",
+  "updatedAt": "2026-12-30T14:20:36.000Z",
+  "estimatedMinutes": 4,
+  "coreStoryIds": [
+    "s-cluster-26114b9192301865",
+    "s-cluster-4334a247725d03ca",
+    "s-cluster-a9a014711db46a19",
+    "s-cluster-b4a3cff2d39b9562",
+    "s-cluster-bfe910d2aef4b776",
+    "s-cluster-3770859cb32e6319",
+    "s-cluster-3998a2e17ad860d7",
+    "s-cluster-70968e74a8f5837d"
+  ],
+  "interestPools": {
+    "policy-geopolitics": [
+      "s-cluster-60c462a8e418ed4a",
+      "s-cluster-a8d87c6d9d83d5f4",
+      "s-cluster-02066011baef9804"
+    ],
+    "science-health-climate": [
+      "s-cluster-1ab320d744c2313b",
+      "s-cluster-b994b1e9581e367d",
+      "s-cluster-11e5f94076b63271"
+    ],
+    "technology-ai": ["s-cluster-f591853791f5913f"]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-26114b9192301865",
+      "slug": "policy-geopolitics-s-cluster-26114b9192301865",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Bangladesh travel advice",
+      "deck": "FCDO travel advice for Bangladesh. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Bangladesh. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-1"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-28T18:13:36.000Z",
+      "updatedAt": "2026-12-30T14:09:09.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-4334a247725d03ca",
+      "slug": "policy-geopolitics-s-cluster-4334a247725d03ca",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Guidance: The UK Sanctions List",
+      "deck": "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why.",
+      "whatChanged": [
+        "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-2"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T10:29:03.000Z",
+      "updatedAt": "2026-12-30T10:29:03.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a9a014711db46a19",
+      "slug": "science-health-climate-s-cluster-a9a014711db46a19",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Fish health checks: before moving fish into inland waters",
+      "deck": "When fishery owners and suppliers of live fish must get a fish health check. How to arrange the check and how to report the results.",
+      "whatChanged": [
+        "When fishery owners and suppliers of live fish must get a fish health check. How to arrange the check and how to report the results."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-3"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T13:17:26.000Z",
+      "updatedAt": "2026-12-30T13:17:26.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-b4a3cff2d39b9562",
+      "slug": "science-health-climate-s-cluster-b4a3cff2d39b9562",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: Bird flu: table of key dates for when control zones are declared",
+      "deck": "This table of key dates shows the dates for when an avian influenza control zone is declared around a premises.",
+      "whatChanged": [
+        "This table of key dates shows the dates for when an avian influenza control zone is declared around a premises."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-4"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T12:11:23.000Z",
+      "updatedAt": "2026-12-30T12:11:23.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-bfe910d2aef4b776",
+      "slug": "business-economy-s-cluster-bfe910d2aef4b776",
+      "topic": "business-economy",
+      "reportingType": "reporting",
+      "headline": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "deck": "Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several...",
+      "whatChanged": [
+        "Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several pipelines move crude oil to the ports of Yanbu, Saudi Arabia; Fujairah, United Arab Emirates; and Ceyhan, T�rkiye. Shipments from these ports more than doubled from about 2.4 million barrels per day (b/d) in 2025 to an average of about 5.5 million b/d from March through November 2026, according to data from Vortexa. Several countries are expanding options to move petroleum out of the region while avoiding the Strait of Hormuz."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-5"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T14:00:00.000Z",
+      "updatedAt": "2026-12-30T14:00:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3770859cb32e6319",
+      "slug": "world-s-cluster-3770859cb32e6319",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+      "deck": "European Commission Press release Brussels, 30 Dec 2026 On 1 January 2027 the European Union will celebrate the 20th anniversary of Bulgaria's and Romania's EU membership.",
+      "whatChanged": [
+        "European Commission Press release Brussels, 30 Dec 2026 On 1 January 2027 the European Union will celebrate the 20th anniversary of Bulgaria's and Romania's EU membership."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-6"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-29T23:00:00.000Z",
+      "updatedAt": "2026-12-29T23:00:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3998a2e17ad860d7",
+      "slug": "world-s-cluster-3998a2e17ad860d7",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
+      "deck": "European Commission Factsheet Brussels, 30 Dec 2026 Factsheet on the 20th anniversary of Bulgaria's membership in the European Union Factsheet on the 20th anniversary of Bulgaria's membership in the EU",
+      "whatChanged": [
+        "European Commission Factsheet Brussels, 30 Dec 2026 Factsheet on the 20th anniversary of Bulgaria's membership in the European Union Factsheet on the 20th anniversary of Bulgaria's membership in the EU"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-7"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-29T23:00:00.000Z",
+      "updatedAt": "2026-12-29T23:00:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-70968e74a8f5837d",
+      "slug": "world-s-cluster-70968e74a8f5837d",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Great British Energy solar panels cut bills for NHS",
+      "deck": "More NHS sites across England to cut bills with Great British Energy solar panels.",
+      "whatChanged": [
+        "More NHS sites across England to cut bills with Great British Energy solar panels."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-8", "article-9"],
+      "sourceCount": 2,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-29T11:51:51.000Z",
+      "updatedAt": "2026-12-29T11:51:51.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-60c462a8e418ed4a",
+      "slug": "policy-geopolitics-s-cluster-60c462a8e418ed4a",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "ISIL (Da’esh) and Al-Qaida: list of designations and sanctions notices",
+      "deck": "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List.",
+      "whatChanged": [
+        "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-10"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T10:29:15.000Z",
+      "updatedAt": "2026-12-30T10:29:15.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a8d87c6d9d83d5f4",
+      "slug": "policy-geopolitics-s-cluster-a8d87c6d9d83d5f4",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Foreign Secretary statement on the Rapid Support Forces offensive into Sudan from Ethiopian territory",
+      "deck": "Foreign Secretary Ed Miliband has expressed his concern at the ongoing offensive by the Rapid Support Forces into Sudan’s Gedaref State from Ethiopian territory.",
+      "whatChanged": [
+        "Foreign Secretary Ed Miliband has expressed his concern at the ongoing offensive by the Rapid Support Forces into Sudan’s Gedaref State from Ethiopian territory."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-11"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T09:35:43.000Z",
+      "updatedAt": "2026-12-30T09:35:43.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-02066011baef9804",
+      "slug": "policy-geopolitics-s-cluster-02066011baef9804",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "The United Kingdom is concerned by developments in Cuba: UK statement at the UN Security Council",
+      "deck": "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on Cuba.",
+      "whatChanged": [
+        "Statement by Ambassador Sarah MacIntosh, UK Permanent Representative to the UN, at the UN Security Council meeting on Cuba."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-12"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-29T16:25:00.000Z",
+      "updatedAt": "2026-12-29T16:25:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1ab320d744c2313b",
+      "slug": "science-health-climate-s-cluster-1ab320d744c2313b",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "British nationals hospitalised in Dominica",
+      "deck": "What to do if you need emergency medical treatment or are admitted to hospital in Dominica, including costs and consular support",
+      "whatChanged": [
+        "What to do if you need emergency medical treatment or are admitted to hospital in Dominica, including costs and consular support"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-13"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T10:16:19.000Z",
+      "updatedAt": "2026-12-30T10:16:19.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-b994b1e9581e367d",
+      "slug": "science-health-climate-s-cluster-b994b1e9581e367d",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Bird flu (avian influenza): latest situation in England",
+      "deck": "Find out about the latest bird flu situation in England and guidance for bird keepers and the public.",
+      "whatChanged": [
+        "Find out about the latest bird flu situation in England and guidance for bird keepers and the public."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-14"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-29T17:21:16.000Z",
+      "updatedAt": "2026-12-29T17:21:16.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-11e5f94076b63271",
+      "slug": "science-health-climate-s-cluster-11e5f94076b63271",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Submit tuberculosis (TB) test results using Sam",
+      "deck": "Use Sam to submit TB test results online if you are an Official Veterinarian (OV) or Approved TB Tester (ATT).",
+      "whatChanged": [
+        "Use Sam to submit TB test results online if you are an Official Veterinarian (OV) or Approved TB Tester (ATT)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-15"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-29T16:19:50.000Z",
+      "updatedAt": "2026-12-29T16:19:50.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-f591853791f5913f",
+      "slug": "technology-ai-s-cluster-f591853791f5913f",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Guidance: Report receipt of waste: choose a software provider",
+      "deck": "You can use software to automatically upload your waste records into the report receipt of waste service.",
+      "whatChanged": [
+        "You can use software to automatically upload your waste records into the report receipt of waste service."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-16"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-29T10:38:22.000Z",
+      "updatedAt": "2026-12-29T10:38:22.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "article-1",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Bangladesh travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh",
+      "sourceType": "official",
+      "publishedAt": "2026-12-28T18:13:36.000Z"
+    },
+    {
+      "id": "article-2",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: The UK Sanctions List",
+      "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T10:29:03.000Z"
+    },
+    {
+      "id": "article-3",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Fish health checks: before moving fish into inland waters",
+      "url": "https://www.gov.uk/guidance/fish-health-checks",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T13:17:26.000Z"
+    },
+    {
+      "id": "article-4",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Bird flu: table of key dates for when control zones are declared",
+      "url": "https://www.gov.uk/government/publications/bird-flu-table-of-key-dates-for-when-control-zones-are-declared",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T12:11:23.000Z"
+    },
+    {
+      "id": "article-5",
+      "publisher": "U.S. Energy Information Administration",
+      "attribution": "Source: U.S. Energy Information Administration.",
+      "termsUrl": "https://www.eia.gov/about/copyrights_reuse.php",
+      "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+      "sourceType": "research",
+      "publishedAt": "2026-12-30T14:00:00.000Z"
+    },
+    {
+      "id": "article-6",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
+      "sourceType": "official",
+      "publishedAt": "2026-12-29T23:00:00.000Z"
+    },
+    {
+      "id": "article-7",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
+      "sourceType": "official",
+      "publishedAt": "2026-12-29T23:00:00.000Z"
+    },
+    {
+      "id": "article-8",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Great British Energy solar panels cut bills for NHS",
+      "url": "https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs",
+      "sourceType": "official",
+      "publishedAt": "2026-12-29T11:51:51.000Z"
+    },
+    {
+      "id": "article-9",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Great British Energy solar panels cut bills for NHS",
+      "url": "https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs",
+      "sourceType": "official",
+      "publishedAt": "2026-12-29T11:51:51.000Z"
+    },
+    {
+      "id": "article-10",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "ISIL (Da’esh) and Al-Qaida: list of designations and sanctions notices",
+      "url": "https://www.gov.uk/guidance/isil-daesh-and-al-qaida-list-of-designations-and-sanctions-notices",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T10:29:15.000Z"
+    },
+    {
+      "id": "article-11",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Foreign Secretary statement on the Rapid Support Forces offensive into Sudan from Ethiopian territory",
+      "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T09:35:43.000Z"
+    },
+    {
+      "id": "article-12",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "The United Kingdom is concerned by developments in Cuba: UK statement at the UN Security Council",
+      "url": "https://www.gov.uk/government/speeches/the-united-kingdom-is-concerned-by-developments-in-cuba-uk-statement-at-the-un-security-council",
+      "sourceType": "official",
+      "publishedAt": "2026-12-29T16:25:00.000Z"
+    },
+    {
+      "id": "article-13",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "British nationals hospitalised in Dominica",
+      "url": "https://www.gov.uk/guidance/british-nationals-hospitalised-in-dominica",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T10:16:19.000Z"
+    },
+    {
+      "id": "article-14",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Bird flu (avian influenza): latest situation in England",
+      "url": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
+      "sourceType": "official",
+      "publishedAt": "2026-12-29T17:21:16.000Z"
+    },
+    {
+      "id": "article-15",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Submit tuberculosis (TB) test results using Sam",
+      "url": "https://www.gov.uk/guidance/sam-enrol-or-sign-in-to-submit-tuberculosis-tb-test-results",
+      "sourceType": "official",
+      "publishedAt": "2026-12-29T16:19:50.000Z"
+    },
+    {
+      "id": "article-16",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Report receipt of waste: choose a software provider",
+      "url": "https://www.gov.uk/government/publications/report-receipt-of-waste-choose-a-software-provider",
+      "sourceType": "official",
+      "publishedAt": "2026-12-29T10:38:22.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
