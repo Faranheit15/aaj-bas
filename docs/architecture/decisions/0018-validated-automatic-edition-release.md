@@ -58,8 +58,9 @@ sources with adequate editorial permissions rather than lowering the gates.
 
 ## Delayed runs and retry
 
-The primary schedule requests 06:00 IST, with a second attempt at 09:17 IST.
-GitHub Actions may delay or drop either trigger. Scheduled runs use the most
+The primary schedule requests 06:00 IST, with retries at 09:17 and 13:53 IST.
+The later retry gives reviewed feeds more time to publish when morning inventory
+was insufficient. GitHub Actions may delay or drop any trigger. Scheduled runs use the most
 recent occurrence of their triggering cron at the workflow run's creation
 time, not the runner wall-clock date. GitHub does not expose the original
 intended occurrence: a delay spanning an entire cron interval is ambiguous.
@@ -75,4 +76,4 @@ already served, the retry skips release. If it is archived but not live,
 the retry can re-release the validated archive. Blocking rule IDs and
 eligible-item, cluster, and story counts appear in the prepare log; the
 existing job summary retains details. A thin news day remains a valid
-reason not to publish. Neither retry bypasses editorial validation.
+reason not to publish. No retry bypasses editorial validation.

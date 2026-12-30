@@ -4,6 +4,7 @@ const dayMs = 24 * 60 * 60 * 1000;
 const schedules: Readonly<Record<string, number>> = {
   "30 0 * * *": 30,
   "47 3 * * *": 3 * 60 + 47,
+  "23 8 * * *": 8 * 60 + 23,
 };
 
 export function autoEditionWindow(

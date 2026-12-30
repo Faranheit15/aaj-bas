@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "30 0 * * *"
     - cron: "47 3 * * *" # Retry at 09:17 IST without weakening validation.
+    - cron: "23 8 * * *" # Later retry at 13:53 IST if the edition is still missing.
   workflow_dispatch:
     inputs:
       dry_run:
