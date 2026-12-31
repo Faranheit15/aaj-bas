@@ -13,7 +13,11 @@ direct uploads. No new service, model, token, runtime or paid dependency.
 At 06:00 IST the default branch can build the current day's edition from
 reviewed feeds using only deterministic source text and explicitly mark it as
 not human reviewed. The automatic lane never calls Workers AI. The existing
-draft workflow remains available for human-edited and model-generated drafts.
+GitHub draft workflow remains available for deterministic, human-reviewed
+drafts, including manual dry runs. It does not receive Cloudflare credentials
+or opt into Workers AI. Model-generated drafts remain a separate explicit
+local CLI option for a maintainer who has approved the provider and cost;
+they still require human review and cannot enter the automatic release lane.
 
 Factual support, citations taken from each actual article, source permissions,
 freshness, structural/content validation, the production build and smoke tests
