@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "editionVersion": 1,
+  "status": "published",
+  "reviewMode": "automated",
+  "publishedAt": "2026-12-31T07:05:57.000Z",
+  "updatedAt": "2026-12-31T07:05:57.000Z",
+  "estimatedMinutes": 4,
+  "coreStoryIds": [
+    "s-cluster-2f95a5c9ced16c0d",
+    "s-cluster-1e494140f634ef46",
+    "s-cluster-833f5cf1f70a0271",
+    "s-cluster-11e5f94076b63271",
+    "s-cluster-bfe910d2aef4b776",
+    "s-cluster-70968e74a8f5837d",
+    "s-cluster-3770859cb32e6319",
+    "s-cluster-c00b0cd2af119710"
+  ],
+  "interestPools": {
+    "policy-geopolitics": [
+      "s-cluster-26114b9192301865",
+      "s-cluster-60c462a8e418ed4a",
+      "s-cluster-4334a247725d03ca"
+    ],
+    "science-health-climate": [
+      "s-cluster-1ab320d744c2313b",
+      "s-cluster-140446b5907ec725",
+      "s-cluster-a9a014711db46a19"
+    ],
+    "technology-ai": ["s-cluster-f591853791f5913f"]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-2f95a5c9ced16c0d",
+      "slug": "culture-entertainment-s-cluster-2f95a5c9ced16c0d",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Transparency data: Honorary British awards to foreign nationals 2026",
+      "deck": "This page lists the Honorary British awards for foreign nationals that His Majesty The King approved during 2026.",
+      "whatChanged": [
+        "This page lists the Honorary British awards for foreign nationals that His Majesty The King approved during 2026."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-1"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T22:30:00.000Z",
+      "updatedAt": "2026-12-30T22:30:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1e494140f634ef46",
+      "slug": "science-health-climate-s-cluster-1e494140f634ef46",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Bird flu (avian influenza): how to spot and report it in poultry or other captive birds",
+      "deck": "The signs of bird flu and how to report it in poultry and other captive birds.",
+      "whatChanged": [
+        "The signs of bird flu and how to report it in poultry and other captive birds."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-2"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T15:39:53.000Z",
+      "updatedAt": "2026-12-30T17:51:57.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-833f5cf1f70a0271",
+      "slug": "science-health-climate-s-cluster-833f5cf1f70a0271",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: Chile: lawyers",
+      "deck": "List of lawyers for UK nationals in Chile.",
+      "whatChanged": ["List of lawyers for UK nationals in Chile."],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-3"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T16:42:27.000Z",
+      "updatedAt": "2026-12-30T16:56:33.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-11e5f94076b63271",
+      "slug": "science-health-climate-s-cluster-11e5f94076b63271",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Submit tuberculosis (TB) test results using Sam",
+      "deck": "Use Sam to submit TB test results online if you are an Official Veterinarian (OV) or Approved TB Tester (ATT).",
+      "whatChanged": [
+        "Use Sam to submit TB test results online if you are an Official Veterinarian (OV) or Approved TB Tester (ATT)."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-4"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T15:39:34.000Z",
+      "updatedAt": "2026-12-30T15:39:34.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-bfe910d2aef4b776",
+      "slug": "business-economy-s-cluster-bfe910d2aef4b776",
+      "topic": "business-economy",
+      "reportingType": "reporting",
+      "headline": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "deck": "Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several...",
+      "whatChanged": [
+        "Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several pipelines move crude oil to the ports of Yanbu, Saudi Arabia; Fujairah, United Arab Emirates; and Ceyhan, T�rkiye. Shipments from these ports more than doubled from about 2.4 million barrels per day (b/d) in 2025 to an average of about 5.5 million b/d from March through November 2026, according to data from Vortexa. Several countries are expanding options to move petroleum out of the region while avoiding the Strait of Hormuz."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-5"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T14:00:00.000Z",
+      "updatedAt": "2026-12-30T14:00:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-70968e74a8f5837d",
+      "slug": "world-s-cluster-70968e74a8f5837d",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Great British Energy solar panels cut bills for NHS",
+      "deck": "More NHS sites across England to cut bills with Great British Energy solar panels.",
+      "whatChanged": [
+        "More NHS sites across England to cut bills with Great British Energy solar panels."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-6", "article-7"],
+      "sourceCount": 2,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-29T11:51:51.000Z",
+      "updatedAt": "2026-12-29T11:51:51.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3770859cb32e6319",
+      "slug": "world-s-cluster-3770859cb32e6319",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+      "deck": "European Commission Press release Brussels, 30 Dec 2026 On 1 January 2027 the European Union will celebrate the 20th anniversary of Bulgaria's and Romania's EU membership.",
+      "whatChanged": [
+        "European Commission Press release Brussels, 30 Dec 2026 On 1 January 2027 the European Union will celebrate the 20th anniversary of Bulgaria's and Romania's EU membership."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-8"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-29T23:00:00.000Z",
+      "updatedAt": "2026-12-29T23:00:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-c00b0cd2af119710",
+      "slug": "world-s-cluster-c00b0cd2af119710",
+      "topic": "world",
+      "reportingType": "reporting",
+      "headline": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+      "deck": "U.S. natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day (Bcf/d) in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record. Rising natural gas consumption in Me...",
+      "whatChanged": [
+        "U.S. natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day (Bcf/d) in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record. Rising natural gas consumption in Mexico, particularly in the electric power sector, and declining domestic production have increased Mexico's reliance on U.S. natural gas."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-9"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-29T14:00:00.000Z",
+      "updatedAt": "2026-12-29T14:00:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-26114b9192301865",
+      "slug": "policy-geopolitics-s-cluster-26114b9192301865",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Japan travel advice",
+      "deck": "FCDO travel advice for Japan. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Japan. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-10"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-29T11:03:48.000Z",
+      "updatedAt": "2026-12-30T15:25:59.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-60c462a8e418ed4a",
+      "slug": "policy-geopolitics-s-cluster-60c462a8e418ed4a",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "ISIL (Da’esh) and Al-Qaida: list of designations and sanctions notices",
+      "deck": "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List.",
+      "whatChanged": [
+        "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-11"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T10:29:15.000Z",
+      "updatedAt": "2026-12-30T10:29:15.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-4334a247725d03ca",
+      "slug": "policy-geopolitics-s-cluster-4334a247725d03ca",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Guidance: The UK Sanctions List",
+      "deck": "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why.",
+      "whatChanged": [
+        "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-12"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T10:29:03.000Z",
+      "updatedAt": "2026-12-30T10:29:03.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1ab320d744c2313b",
+      "slug": "science-health-climate-s-cluster-1ab320d744c2313b",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "British nationals hospitalised in Dominica",
+      "deck": "What to do if you need emergency medical treatment or are admitted to hospital in Dominica, including costs and consular support",
+      "whatChanged": [
+        "What to do if you need emergency medical treatment or are admitted to hospital in Dominica, including costs and consular support"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-13"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T16:07:26.000Z",
+      "updatedAt": "2026-12-30T16:07:26.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-140446b5907ec725",
+      "slug": "science-health-climate-s-cluster-140446b5907ec725",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Disease prevention for livestock keepers",
+      "deck": "How to prevent the introduction and spread of animal disease by following good hygiene and biosecurity standards.",
+      "whatChanged": [
+        "How to prevent the introduction and spread of animal disease by following good hygiene and biosecurity standards."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-14"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T14:35:58.000Z",
+      "updatedAt": "2026-12-30T14:35:58.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a9a014711db46a19",
+      "slug": "science-health-climate-s-cluster-a9a014711db46a19",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Fish health checks: before moving fish into inland waters",
+      "deck": "When fishery owners and suppliers of live fish must get a fish health check. How to arrange the check and how to report the results.",
+      "whatChanged": [
+        "When fishery owners and suppliers of live fish must get a fish health check. How to arrange the check and how to report the results."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-15"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T13:17:26.000Z",
+      "updatedAt": "2026-12-30T13:17:26.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-f591853791f5913f",
+      "slug": "technology-ai-s-cluster-f591853791f5913f",
+      "topic": "technology-ai",
+      "reportingType": "official",
+      "headline": "Guidance: Report receipt of waste: choose a software provider",
+      "deck": "You can use software to automatically upload your waste records into the report receipt of waste service.",
+      "whatChanged": [
+        "You can use software to automatically upload your waste records into the report receipt of waste service."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-16"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-29T10:38:22.000Z",
+      "updatedAt": "2026-12-29T10:38:22.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "article-1",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: Honorary British awards to foreign nationals 2026",
+      "url": "https://www.gov.uk/government/publications/honorary-british-awards-to-foreign-nationals-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T22:30:00.000Z"
+    },
+    {
+      "id": "article-2",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Bird flu (avian influenza): how to spot and report it in poultry or other captive birds",
+      "url": "https://www.gov.uk/guidance/avian-influenza-bird-flu",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T15:39:53.000Z"
+    },
+    {
+      "id": "article-3",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Chile: lawyers",
+      "url": "https://www.gov.uk/government/publications/chile-list-of-lawyers",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T16:42:27.000Z"
+    },
+    {
+      "id": "article-4",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Submit tuberculosis (TB) test results using Sam",
+      "url": "https://www.gov.uk/guidance/sam-enrol-or-sign-in-to-submit-tuberculosis-tb-test-results",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T15:39:34.000Z"
+    },
+    {
+      "id": "article-5",
+      "publisher": "U.S. Energy Information Administration",
+      "attribution": "Source: U.S. Energy Information Administration.",
+      "termsUrl": "https://www.eia.gov/about/copyrights_reuse.php",
+      "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+      "sourceType": "research",
+      "publishedAt": "2026-12-30T14:00:00.000Z"
+    },
+    {
+      "id": "article-6",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Great British Energy solar panels cut bills for NHS",
+      "url": "https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs",
+      "sourceType": "official",
+      "publishedAt": "2026-12-29T11:51:51.000Z"
+    },
+    {
+      "id": "article-7",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Great British Energy solar panels cut bills for NHS",
+      "url": "https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs",
+      "sourceType": "official",
+      "publishedAt": "2026-12-29T11:51:51.000Z"
+    },
+    {
+      "id": "article-8",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
+      "sourceType": "official",
+      "publishedAt": "2026-12-29T23:00:00.000Z"
+    },
+    {
+      "id": "article-9",
+      "publisher": "U.S. Energy Information Administration",
+      "attribution": "Source: U.S. Energy Information Administration.",
+      "termsUrl": "https://www.eia.gov/about/copyrights_reuse.php",
+      "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+      "sourceType": "research",
+      "publishedAt": "2026-12-29T14:00:00.000Z"
+    },
+    {
+      "id": "article-10",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Japan travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/japan",
+      "sourceType": "official",
+      "publishedAt": "2026-12-29T11:03:48.000Z"
+    },
+    {
+      "id": "article-11",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "ISIL (Da’esh) and Al-Qaida: list of designations and sanctions notices",
+      "url": "https://www.gov.uk/guidance/isil-daesh-and-al-qaida-list-of-designations-and-sanctions-notices",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T10:29:15.000Z"
+    },
+    {
+      "id": "article-12",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: The UK Sanctions List",
+      "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T10:29:03.000Z"
+    },
+    {
+      "id": "article-13",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "British nationals hospitalised in Dominica",
+      "url": "https://www.gov.uk/guidance/british-nationals-hospitalised-in-dominica",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T16:07:26.000Z"
+    },
+    {
+      "id": "article-14",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Disease prevention for livestock keepers",
+      "url": "https://www.gov.uk/guidance/disease-prevention-for-livestock-farmers",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T14:35:58.000Z"
+    },
+    {
+      "id": "article-15",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Fish health checks: before moving fish into inland waters",
+      "url": "https://www.gov.uk/guidance/fish-health-checks",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T13:17:26.000Z"
+    },
+    {
+      "id": "article-16",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Report receipt of waste: choose a software provider",
+      "url": "https://www.gov.uk/government/publications/report-receipt-of-waste-choose-a-software-provider",
+      "sourceType": "official",
+      "publishedAt": "2026-12-29T10:38:22.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
