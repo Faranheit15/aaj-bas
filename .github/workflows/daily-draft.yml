@@ -58,8 +58,6 @@ jobs:
       - name: Run daily draft PR workflow
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           GITHUB_STEP_SUMMARY: ${{ env.GITHUB_STEP_SUMMARY }}
           EDITION_DATE: ${{ steps.date.outputs.edition_date }}
           IS_DRY_RUN: ${{ inputs.dry_run }}
@@ -68,4 +66,6 @@ jobs:
           if [ "$IS_DRY_RUN" = "true" ]; then
             DRY_RUN_FLAG="--dry-run"
           fi
-          bun scripts/open-daily-draft-pr.ts --date "$EDITION_DATE" --use-ai --step-summary $DRY_RUN_FLAG
+          # Both scheduled and manually dispatched drafts stay deterministic.
+          # Cloudflare credentials belong to the separate Pages release lane.
+          bun scripts/open-daily-draft-pr.ts --date "$EDITION_DATE" --step-summary $DRY_RUN_FLAG
