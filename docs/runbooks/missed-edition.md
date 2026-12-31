@@ -44,7 +44,7 @@ bun run sources:validate
 
 - **If RSS / Source Outage**: If insufficient active sources were reachable, follow `docs/runbooks/source-outage.md`.
 - **If Factual Validation Failure**: If LLM draft summarization triggered factual trap warnings or number mismatches, inspect the generated findings in `content/drafts/<date>-summary.md` and adjust prompt/inputs or use human editorial summarization.
-- **If Secret / API Key Expiry**: Verify `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in GitHub repository secrets if using Cloudflare Workers AI.
+- **If a Pages release fails due to credentials**: Verify `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` for the separate release workflow. The hosted draft workflow does not use these credentials or Workers AI, including manual dry runs. Do not enable a metered provider to recover a missing edition.
 
 ### Step 3: Manual Draft Generation & Publication
 
