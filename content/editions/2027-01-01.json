@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "editionVersion": 1,
+  "status": "published",
+  "reviewMode": "automated",
+  "publishedAt": "2027-01-01T11:51:19.000Z",
+  "updatedAt": "2027-01-01T11:51:19.000Z",
+  "estimatedMinutes": 4,
+  "coreStoryIds": [
+    "s-cluster-8e83caa61ded6e3b",
+    "s-cluster-cf56120187cfb1fd",
+    "s-cluster-9c588dff66a1a649",
+    "s-cluster-3770849cb32e6166",
+    "s-cluster-28793492d23194ec",
+    "s-cluster-55e9909e2074c267",
+    "s-cluster-a4ff85bd51963c69",
+    "s-cluster-bf8b265c01c2bd96"
+  ],
+  "interestPools": {
+    "science-health-climate": [
+      "s-cluster-b4a3cff2d39b9562",
+      "s-cluster-1e494140f634ef46",
+      "s-cluster-833f5cf1f70a0271"
+    ],
+    "business-economy": ["s-cluster-bfe910d2aef4b776"],
+    "culture-entertainment": ["s-cluster-2f95a5c9ced16c0d"]
+  },
+  "stories": [
+    {
+      "id": "s-cluster-8e83caa61ded6e3b",
+      "slug": "policy-geopolitics-s-cluster-8e83caa61ded6e3b",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Guidance: FCDO consular services abroad: exchange rates",
+      "deck": "Rates of exchange issued by the Foreign, Commonwealth & Development Office (FCDO) for consular services provided at British embassies, high commissions and consulates abroad.",
+      "whatChanged": [
+        "Rates of exchange issued by the Foreign, Commonwealth & Development Office (FCDO) for consular services provided at British embassies, high commissions and consulates abroad."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-1"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2027-01-01T09:30:00.000Z",
+      "updatedAt": "2027-01-01T09:30:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-cf56120187cfb1fd",
+      "slug": "science-health-climate-s-cluster-cf56120187cfb1fd",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Notice: Life Sciences Healthcare Goals",
+      "deck": "The Healthcare Goals programme brings together industry, academia, the third sector and the NHS to tackle healthcare challenges such as dementia, cancer, mental health, obesity and addiction.",
+      "whatChanged": [
+        "The Healthcare Goals programme brings together industry, academia, the third sector and the NHS to tackle healthcare challenges such as dementia, cancer, mental health, obesity and addiction."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-2", "article-3"],
+      "sourceCount": 2,
+      "confidence": "multi-source",
+      "firstPublishedAt": "2026-12-31T15:43:28.000Z",
+      "updatedAt": "2026-12-31T15:43:28.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-9c588dff66a1a649",
+      "slug": "science-health-climate-s-cluster-9c588dff66a1a649",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Support to give millions breathing space comes into force",
+      "deck": "MILLIONS of people will benefit from savings at the pumps, cheaper bus travel and help with rising energy costs as measures to help families come into effect.",
+      "whatChanged": [
+        "MILLIONS of people will benefit from savings at the pumps, cheaper bus travel and help with rising energy costs as measures to help families come into effect."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-4"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2027-01-01T10:22:54.000Z",
+      "updatedAt": "2027-01-01T10:22:54.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-3770849cb32e6166",
+      "slug": "business-economy-s-cluster-3770849cb32e6166",
+      "topic": "business-economy",
+      "reportingType": "official",
+      "headline": "EU-Indonesia trade and investment agreements start applying",
+      "deck": "European Commission Press release Brussels, 01 Jan 2027 Today, 1 January 2027, the EU-Indonesia Comprehensive Economic Partnership Agreement (CEPA) and Investment Protection Agreement (IPA) will start being provisionally applied.",
+      "whatChanged": [
+        "European Commission Press release Brussels, 01 Jan 2027 Today, 1 January 2027, the EU-Indonesia Comprehensive Economic Partnership Agreement (CEPA) and Investment Protection Agreement (IPA) will start being provisionally applied."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-5"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-31T23:00:00.000Z",
+      "updatedAt": "2026-12-31T23:00:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-28793492d23194ec",
+      "slug": "world-s-cluster-28793492d23194ec",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Statutory guidance: Trapping wild birds: standard licence conditions (GL33)",
+      "deck": "The conditions you must follow if you carry out cage trapping and dispatch of wild birds under Defra and Natural England licences.",
+      "whatChanged": [
+        "The conditions you must follow if you carry out cage trapping and dispatch of wild birds under Defra and Natural England licences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-6"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2027-01-01T00:01:06.000Z",
+      "updatedAt": "2027-01-01T00:01:06.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-55e9909e2074c267",
+      "slug": "world-s-cluster-55e9909e2074c267",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Professor Madeleine Campbell reappointed as chair of the Animal Welfare Committee, along with five committee members",
+      "deck": "Professor Madeleine Campbell has been reappointed as the chair of the Animal Welfare Committee for a second term",
+      "whatChanged": [
+        "Professor Madeleine Campbell has been reappointed as the chair of the Animal Welfare Committee for a second term"
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-7"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2027-01-01T00:01:07.000Z",
+      "updatedAt": "2027-01-01T00:01:07.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-a4ff85bd51963c69",
+      "slug": "world-s-cluster-a4ff85bd51963c69",
+      "topic": "world",
+      "reportingType": "official",
+      "headline": "Historic day in fight against harms of smoking",
+      "deck": "Landmark law to create the country’s first smoke-free generation takes effect on 1 January 2027.",
+      "whatChanged": [
+        "Landmark law to create the country’s first smoke-free generation takes effect on 1 January 2027."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-8"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2027-01-01T00:01:08.000Z",
+      "updatedAt": "2027-01-01T00:01:08.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-bf8b265c01c2bd96",
+      "slug": "policy-geopolitics-s-cluster-bf8b265c01c2bd96",
+      "topic": "policy-geopolitics",
+      "reportingType": "official",
+      "headline": "Mongolia travel advice",
+      "deck": "FCDO travel advice for Mongolia. Includes safety and security, insurance, entry requirements and legal differences.",
+      "whatChanged": [
+        "FCDO travel advice for Mongolia. Includes safety and security, insurance, entry requirements and legal differences."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-9"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T14:09:09.000Z",
+      "updatedAt": "2026-12-31T16:28:53.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-b4a3cff2d39b9562",
+      "slug": "science-health-climate-s-cluster-b4a3cff2d39b9562",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: Bird flu: table of key dates for when control zones are declared",
+      "deck": "This table of key dates shows the dates for when an avian influenza control zone is declared around a premises.",
+      "whatChanged": [
+        "This table of key dates shows the dates for when an avian influenza control zone is declared around a premises."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-10"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-31T13:18:31.000Z",
+      "updatedAt": "2026-12-31T13:18:31.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-1e494140f634ef46",
+      "slug": "science-health-climate-s-cluster-1e494140f634ef46",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Bird flu (avian influenza): how to spot and report it in poultry or other captive birds",
+      "deck": "The signs of bird flu and how to report it in poultry and other captive birds.",
+      "whatChanged": [
+        "The signs of bird flu and how to report it in poultry and other captive birds."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-11"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T15:39:53.000Z",
+      "updatedAt": "2026-12-30T17:51:57.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-833f5cf1f70a0271",
+      "slug": "science-health-climate-s-cluster-833f5cf1f70a0271",
+      "topic": "science-health-climate",
+      "reportingType": "official",
+      "headline": "Guidance: Chile: lawyers",
+      "deck": "List of lawyers for UK nationals in Chile.",
+      "whatChanged": ["List of lawyers for UK nationals in Chile."],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-12"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T16:42:27.000Z",
+      "updatedAt": "2026-12-30T16:56:33.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-bfe910d2aef4b776",
+      "slug": "business-economy-s-cluster-bfe910d2aef4b776",
+      "topic": "business-economy",
+      "reportingType": "reporting",
+      "headline": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "deck": "Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several...",
+      "whatChanged": [
+        "Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several pipelines move crude oil to the ports of Yanbu, Saudi Arabia; Fujairah, United Arab Emirates; and Ceyhan, T�rkiye. Shipments from these ports more than doubled from about 2.4 million barrels per day (b/d) in 2025 to an average of about 5.5 million b/d from March through November 2026, according to data from Vortexa. Several countries are expanding options to move petroleum out of the region while avoiding the Strait of Hormuz."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-13"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T14:00:00.000Z",
+      "updatedAt": "2026-12-30T14:00:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    },
+    {
+      "id": "s-cluster-2f95a5c9ced16c0d",
+      "slug": "culture-entertainment-s-cluster-2f95a5c9ced16c0d",
+      "topic": "culture-entertainment",
+      "reportingType": "official",
+      "headline": "Transparency data: Honorary British awards to foreign nationals 2026",
+      "deck": "This page lists the Honorary British awards for foreign nationals that His Majesty The King approved during 2026.",
+      "whatChanged": [
+        "This page lists the Honorary British awards for foreign nationals that His Majesty The King approved during 2026."
+      ],
+      "whyItMatters": "No additional context is included because the reviewed source provided no permitted description material.",
+      "sourceIds": ["article-14"],
+      "sourceCount": 1,
+      "confidence": "single-source",
+      "firstPublishedAt": "2026-12-30T22:30:00.000Z",
+      "updatedAt": "2026-12-30T22:30:00.000Z",
+      "generatedBy": "deterministic-fallback",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "article-1",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: FCDO consular services abroad: exchange rates",
+      "url": "https://www.gov.uk/government/publications/fco-consular-services-abroad-exchange-rates",
+      "sourceType": "official",
+      "publishedAt": "2027-01-01T09:30:00.000Z"
+    },
+    {
+      "id": "article-2",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Notice: Life Sciences Healthcare Goals",
+      "url": "https://www.gov.uk/government/publications/life-sciences-healthcare-goals",
+      "sourceType": "official",
+      "publishedAt": "2026-12-31T15:43:28.000Z"
+    },
+    {
+      "id": "article-3",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Notice: Life Sciences Healthcare Goals",
+      "url": "https://www.gov.uk/government/publications/life-sciences-healthcare-goals",
+      "sourceType": "official",
+      "publishedAt": "2026-12-31T15:43:28.000Z"
+    },
+    {
+      "id": "article-4",
+      "publisher": "UK Department for Energy Security and Net Zero",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Support to give millions breathing space comes into force",
+      "url": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force",
+      "sourceType": "official",
+      "publishedAt": "2027-01-01T10:22:54.000Z"
+    },
+    {
+      "id": "article-5",
+      "publisher": "European Commission Press Corner",
+      "attribution": "European Commission content, licensed under CC BY 4.0.",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "title": "EU-Indonesia trade and investment agreements start applying",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912",
+      "sourceType": "official",
+      "publishedAt": "2026-12-31T23:00:00.000Z"
+    },
+    {
+      "id": "article-6",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Statutory guidance: Trapping wild birds: standard licence conditions (GL33)",
+      "url": "https://www.gov.uk/government/publications/standard-licence-conditions-for-trapping-wild-birds-and-using-decoys-gl33",
+      "sourceType": "official",
+      "publishedAt": "2027-01-01T00:01:06.000Z"
+    },
+    {
+      "id": "article-7",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Professor Madeleine Campbell reappointed as chair of the Animal Welfare Committee, along with five committee members",
+      "url": "https://www.gov.uk/government/news/professor-madeleine-campbell-reappointed-as-chair-of-the-animal-welfare-committee-along-with-five-committee-members",
+      "sourceType": "official",
+      "publishedAt": "2027-01-01T00:01:07.000Z"
+    },
+    {
+      "id": "article-8",
+      "publisher": "UK Department of Health and Social Care",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Historic day in fight against harms of smoking",
+      "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+      "sourceType": "official",
+      "publishedAt": "2027-01-01T00:01:08.000Z"
+    },
+    {
+      "id": "article-9",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Mongolia travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/mongolia",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T14:09:09.000Z"
+    },
+    {
+      "id": "article-10",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Bird flu: table of key dates for when control zones are declared",
+      "url": "https://www.gov.uk/government/publications/bird-flu-table-of-key-dates-for-when-control-zones-are-declared",
+      "sourceType": "official",
+      "publishedAt": "2026-12-31T13:18:31.000Z"
+    },
+    {
+      "id": "article-11",
+      "publisher": "UK Department for Environment, Food and Rural Affairs",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Bird flu (avian influenza): how to spot and report it in poultry or other captive birds",
+      "url": "https://www.gov.uk/guidance/avian-influenza-bird-flu",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T15:39:53.000Z"
+    },
+    {
+      "id": "article-12",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Guidance: Chile: lawyers",
+      "url": "https://www.gov.uk/government/publications/chile-list-of-lawyers",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T16:42:27.000Z"
+    },
+    {
+      "id": "article-13",
+      "publisher": "U.S. Energy Information Administration",
+      "attribution": "Source: U.S. Energy Information Administration.",
+      "termsUrl": "https://www.eia.gov/about/copyrights_reuse.php",
+      "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+      "sourceType": "research",
+      "publishedAt": "2026-12-30T14:00:00.000Z"
+    },
+    {
+      "id": "article-14",
+      "publisher": "UK Foreign, Commonwealth & Development Office",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+      "termsUrl": "https://www.gov.uk/help/reuse-govuk-content",
+      "title": "Transparency data: Honorary British awards to foreign nationals 2026",
+      "url": "https://www.gov.uk/government/publications/honorary-british-awards-to-foreign-nationals-2026",
+      "sourceType": "official",
+      "publishedAt": "2026-12-30T22:30:00.000Z"
+    }
+  ],
+  "correctionNotes": []
+}
